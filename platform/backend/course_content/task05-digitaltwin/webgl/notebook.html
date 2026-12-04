@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0;background:#101820;color:#e5eef5;font:14px system-ui}header{padding:13px 18px;background:#233649}b{font-size:18px}small{color:#b6c9d9}.bar{display:flex;gap:10px;padding:10px 18px;align-items:center;flex-wrap:wrap}button{background:#336d83;color:white;border:0;border-radius:5px;padding:9px 14px;cursor:pointer}canvas{width:100%;aspect-ratio:16/10;display:block}#state,#events{padding:10px 18px}#events{height:80px;overflow:auto;white-space:pre-wrap;font:12px monospace}.warn{color:#e9bf77}</style>
+<header><b>实训5 · 团结引擎三维分拣产线</b><br><small>基于 MIT 开源项目 DigitalTwinUnity · 检测龙门、气缸、剔除滑槽与收料区</small><br><small class="warn">模型接口预留，尚未接入。预设缺陷仅生成教学外观，不能当作模型预测。</small></header>
+<div class="bar"><button id="pause">暂停/继续</button><button id="reset">重置产线</button><button id="export">导出会话事件</button><span>右键旋转 · 滚轮缩放 · 场景内按钮切换工位视角</span></div>
+<canvas id="canvas" width="1440" height="900" tabindex="0"></canvas><div id="state">正在加载团结 WebGL…</div><div id="events"></div>
+<script>
+'use strict';let player=null,state=null,paused=false;const el=id=>document.getElementById(id);
+window.onCellTelemetry=data=>{state=data;el('state').textContent=`上料 ${data.spawned} / 复核 ${data.review} / 判合格 ${data.passed} / 剔除 ${data.rejected} · 模型未接入`;
+el('events').textContent=data.events.slice(-5).map(e=>`${e.time.toFixed(1)}s ${e.productId} ${e.type} → ${e.decision} (${e.status})`).join('\n')};
+el('pause').onclick=()=>{if(player){paused=!paused;player.SendMessage('AutomatedSortingCellTwin','NotebookPause',String(paused))}};
+el('reset').onclick=()=>{if(player&&window.lineConfig){paused=false;player.SendMessage('AutomatedSortingCellTwin','NotebookConfigure',JSON.stringify(window.lineConfig))}};
+el('export').onclick=()=>{if(!state)return;const url=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='digitaltwin-events.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),5000)};
+async function start(){
+ const manifest=await (await fetch('web-assets.json')).json();
+ const configPath=new URL(location.href).searchParams.get('config');let config={sessionId:'preview',speed:1.2,spawnInterval:2.4};
+ if(configPath){config=JSON.parse(configPath);if(typeof config.sessionId!=='string'||config.sessionId.length>100||!Number.isFinite(config.speed)||!Number.isFinite(config.spawnInterval))throw Error('Notebook配置无效')}
+ window.lineConfig=config;
+ const script=document.createElement('script');script.src=manifest.loader;await new Promise((resolve,reject)=>{script.onload=resolve;script.onerror=reject;document.head.append(script)});
+ player=await createUnityInstance(el('canvas'),{dataUrl:manifest.data,frameworkUrl:manifest.framework,codeUrl:manifest.wasm,streamingAssetsUrl:'StreamingAssets',companyName:'Diantuo Education',productName:'DigitalTwin Notebook Cell',productVersion:'1'},p=>el('state').textContent=`加载 ${Math.round(p*100)}%`);
+ player.SendMessage('AutomatedSortingCellTwin','NotebookConfigure',JSON.stringify(config));setInterval(()=>player.SendMessage('AutomatedSortingCellTwin','NotebookExport'),1000);
+}
+start().catch(error=>{el('state').textContent='启动失败：'+error.message;console.error(error)});
+</script></html>

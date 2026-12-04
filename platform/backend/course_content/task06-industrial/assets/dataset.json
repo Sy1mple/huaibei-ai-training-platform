@@ -1,0 +1,1134 @@
+{
+  "dataset": "KolektorSDD teaching subset",
+  "source": "https://www.vicos.si/resources/kolektorsdd/",
+  "download": "https://data.vicos.si/datasets/KSDD/KolektorSDD.zip",
+  "license": "CC BY-NC-SA 4.0",
+  "citation": "Tabernik et al., Segmentation-Based Deep-Learning Approach for Surface-Defect Detection, JIM 2019, DOI:10.1007/s10845-019-01476-x",
+  "resize": [
+    256,
+    640
+  ],
+  "split_policy": "group kosNN: mod5=0 test, mod5=1 validation, other train",
+  "records": [
+    {
+      "id": "kos01-Part0",
+      "group": "kos01",
+      "split": "validation",
+      "defective": false,
+      "image": "kos01-Part0.png",
+      "mask": "kos01-Part0-mask.png",
+      "original_file": "kos01/Part0.jpg",
+      "original_shape": [
+        1263,
+        500
+      ],
+      "original_sha256": "c56bc31a04a9479afc0b043449a10121eddbe4944185ee771467d6d491543fbd"
+    },
+    {
+      "id": "kos01-Part1",
+      "group": "kos01",
+      "split": "validation",
+      "defective": false,
+      "image": "kos01-Part1.png",
+      "mask": "kos01-Part1-mask.png",
+      "original_file": "kos01/Part1.jpg",
+      "original_shape": [
+        1261,
+        500
+      ],
+      "original_sha256": "7790fd2f4c2c215ba90b4b6b1f5dff599facc83e5b66f2d8044b22c79ef8c648"
+    },
+    {
+      "id": "kos01-Part2",
+      "group": "kos01",
+      "split": "validation",
+      "defective": false,
+      "image": "kos01-Part2.png",
+      "mask": "kos01-Part2-mask.png",
+      "original_file": "kos01/Part2.jpg",
+      "original_shape": [
+        1254,
+        500
+      ],
+      "original_sha256": "2123d9b79fab20bc35a3c1a70ffcf7e8835e86498e4d08b24f22f8b50071190a"
+    },
+    {
+      "id": "kos01-Part3",
+      "group": "kos01",
+      "split": "validation",
+      "defective": false,
+      "image": "kos01-Part3.png",
+      "mask": "kos01-Part3-mask.png",
+      "original_file": "kos01/Part3.jpg",
+      "original_shape": [
+        1260,
+        500
+      ],
+      "original_sha256": "04301dba89002bfbc2fac786d2cd6c285da570ad258bd560013f7d2f68fdc9c5"
+    },
+    {
+      "id": "kos01-Part4",
+      "group": "kos01",
+      "split": "validation",
+      "defective": false,
+      "image": "kos01-Part4.png",
+      "mask": "kos01-Part4-mask.png",
+      "original_file": "kos01/Part4.jpg",
+      "original_shape": [
+        1271,
+        500
+      ],
+      "original_sha256": "9214b3f679cea5d2b362e56fc4a80073e3bfd0d55d58cb02a3b322b8a3bfffe7"
+    },
+    {
+      "id": "kos01-Part5",
+      "group": "kos01",
+      "split": "validation",
+      "defective": true,
+      "image": "kos01-Part5.png",
+      "mask": "kos01-Part5-mask.png",
+      "original_file": "kos01/Part5.jpg",
+      "original_shape": [
+        1270,
+        500
+      ],
+      "original_sha256": "eab8b6596d1d0d70303c62ac49d8a6f82ead148ddbe751acafac46020cc375fd"
+    },
+    {
+      "id": "kos01-Part6",
+      "group": "kos01",
+      "split": "validation",
+      "defective": false,
+      "image": "kos01-Part6.png",
+      "mask": "kos01-Part6-mask.png",
+      "original_file": "kos01/Part6.jpg",
+      "original_shape": [
+        1263,
+        500
+      ],
+      "original_sha256": "15cd0d94416df3021c2cd87231b3b421de343fd09b11a43b0f51d6b613ec1b76"
+    },
+    {
+      "id": "kos01-Part7",
+      "group": "kos01",
+      "split": "validation",
+      "defective": false,
+      "image": "kos01-Part7.png",
+      "mask": "kos01-Part7-mask.png",
+      "original_file": "kos01/Part7.jpg",
+      "original_shape": [
+        1270,
+        500
+      ],
+      "original_sha256": "ebec084cdfcd1560213e736c394230ac65a6255bbf537517318eec558106debd"
+    },
+    {
+      "id": "kos02-Part0",
+      "group": "kos02",
+      "split": "train",
+      "defective": false,
+      "image": "kos02-Part0.png",
+      "mask": "kos02-Part0-mask.png",
+      "original_file": "kos02/Part0.jpg",
+      "original_shape": [
+        1267,
+        500
+      ],
+      "original_sha256": "dba96caf1948728760a092b3aadea77e4d979bbf5112ab2c1180b4b4941f4934"
+    },
+    {
+      "id": "kos02-Part1",
+      "group": "kos02",
+      "split": "train",
+      "defective": false,
+      "image": "kos02-Part1.png",
+      "mask": "kos02-Part1-mask.png",
+      "original_file": "kos02/Part1.jpg",
+      "original_shape": [
+        1284,
+        500
+      ],
+      "original_sha256": "33d9042530ffcd5e4bd2d96eda1f07bde113936ae2fb5e3547490b824acca0c5"
+    },
+    {
+      "id": "kos02-Part2",
+      "group": "kos02",
+      "split": "train",
+      "defective": false,
+      "image": "kos02-Part2.png",
+      "mask": "kos02-Part2-mask.png",
+      "original_file": "kos02/Part2.jpg",
+      "original_shape": [
+        1264,
+        500
+      ],
+      "original_sha256": "274023607ad83c4e56c5d8bb2a057c9daba223b33dc0bde03ce8939646dfdc4e"
+    },
+    {
+      "id": "kos02-Part3",
+      "group": "kos02",
+      "split": "train",
+      "defective": false,
+      "image": "kos02-Part3.png",
+      "mask": "kos02-Part3-mask.png",
+      "original_file": "kos02/Part3.jpg",
+      "original_shape": [
+        1270,
+        500
+      ],
+      "original_sha256": "00a9b2eff751cff59c9f4c9c51573f74074de7b2bced60ca005663bea2e9c694"
+    },
+    {
+      "id": "kos02-Part4",
+      "group": "kos02",
+      "split": "train",
+      "defective": false,
+      "image": "kos02-Part4.png",
+      "mask": "kos02-Part4-mask.png",
+      "original_file": "kos02/Part4.jpg",
+      "original_shape": [
+        1262,
+        500
+      ],
+      "original_sha256": "ccedb5451b5b0065edfc097890774a7ce31e35429fd398ea93355e5a97b2a53e"
+    },
+    {
+      "id": "kos02-Part5",
+      "group": "kos02",
+      "split": "train",
+      "defective": false,
+      "image": "kos02-Part5.png",
+      "mask": "kos02-Part5-mask.png",
+      "original_file": "kos02/Part5.jpg",
+      "original_shape": [
+        1249,
+        500
+      ],
+      "original_sha256": "3a0decb56ab71c629774c170c7542fb5946c7114aaa8c9329e6bab5a5bf77e03"
+    },
+    {
+      "id": "kos02-Part6",
+      "group": "kos02",
+      "split": "train",
+      "defective": true,
+      "image": "kos02-Part6.png",
+      "mask": "kos02-Part6-mask.png",
+      "original_file": "kos02/Part6.jpg",
+      "original_shape": [
+        1260,
+        500
+      ],
+      "original_sha256": "506f97b9bdc6c689f09f5c4bcaab63886dc6707f5797385c90c83b08d8573bf6"
+    },
+    {
+      "id": "kos02-Part7",
+      "group": "kos02",
+      "split": "train",
+      "defective": false,
+      "image": "kos02-Part7.png",
+      "mask": "kos02-Part7-mask.png",
+      "original_file": "kos02/Part7.jpg",
+      "original_shape": [
+        1262,
+        500
+      ],
+      "original_sha256": "86fc06cf5b74712adde8e8daf03225048686669c41a803d5043099aa0fc04641"
+    },
+    {
+      "id": "kos03-Part0",
+      "group": "kos03",
+      "split": "train",
+      "defective": false,
+      "image": "kos03-Part0.png",
+      "mask": "kos03-Part0-mask.png",
+      "original_file": "kos03/Part0.jpg",
+      "original_shape": [
+        1270,
+        500
+      ],
+      "original_sha256": "2b2b220f17933bf13127d2850bbcaca04e9ad6b42ad623f63895982606a5ecb8"
+    },
+    {
+      "id": "kos03-Part1",
+      "group": "kos03",
+      "split": "train",
+      "defective": false,
+      "image": "kos03-Part1.png",
+      "mask": "kos03-Part1-mask.png",
+      "original_file": "kos03/Part1.jpg",
+      "original_shape": [
+        1267,
+        500
+      ],
+      "original_sha256": "f4e7d91bcef2b673dbb7c3a1bb7c3ccc1de6c47e720267faf8d053597e8ea737"
+    },
+    {
+      "id": "kos03-Part2",
+      "group": "kos03",
+      "split": "train",
+      "defective": true,
+      "image": "kos03-Part2.png",
+      "mask": "kos03-Part2-mask.png",
+      "original_file": "kos03/Part2.jpg",
+      "original_shape": [
+        1260,
+        500
+      ],
+      "original_sha256": "cd5b7c060a957d6f8e9a3816a3d8acf901cfee49aa4d11e86df9b419f79a6132"
+    },
+    {
+      "id": "kos03-Part3",
+      "group": "kos03",
+      "split": "train",
+      "defective": false,
+      "image": "kos03-Part3.png",
+      "mask": "kos03-Part3-mask.png",
+      "original_file": "kos03/Part3.jpg",
+      "original_shape": [
+        1261,
+        500
+      ],
+      "original_sha256": "d4d0d988758e646d7a20011cc8a89fa7f194fe472f36ab014c472c3444536ffe"
+    },
+    {
+      "id": "kos03-Part4",
+      "group": "kos03",
+      "split": "train",
+      "defective": false,
+      "image": "kos03-Part4.png",
+      "mask": "kos03-Part4-mask.png",
+      "original_file": "kos03/Part4.jpg",
+      "original_shape": [
+        1261,
+        500
+      ],
+      "original_sha256": "b8504b1741d372d60189af0698a4cb5ea5d80839bc86a0d99b3dfc9d3b14a2a5"
+    },
+    {
+      "id": "kos03-Part5",
+      "group": "kos03",
+      "split": "train",
+      "defective": false,
+      "image": "kos03-Part5.png",
+      "mask": "kos03-Part5-mask.png",
+      "original_file": "kos03/Part5.jpg",
+      "original_shape": [
+        1261,
+        500
+      ],
+      "original_sha256": "83c8169214bac3fc58171ef870b29f839186d1423d3da90ed61a91d51d93c9a2"
+    },
+    {
+      "id": "kos03-Part6",
+      "group": "kos03",
+      "split": "train",
+      "defective": false,
+      "image": "kos03-Part6.png",
+      "mask": "kos03-Part6-mask.png",
+      "original_file": "kos03/Part6.jpg",
+      "original_shape": [
+        1259,
+        500
+      ],
+      "original_sha256": "582424764dd6add179f3a7a76973271740c948876bf8aff081861c6e9ef5d607"
+    },
+    {
+      "id": "kos03-Part7",
+      "group": "kos03",
+      "split": "train",
+      "defective": false,
+      "image": "kos03-Part7.png",
+      "mask": "kos03-Part7-mask.png",
+      "original_file": "kos03/Part7.jpg",
+      "original_shape": [
+        1267,
+        500
+      ],
+      "original_sha256": "0c47e59755b89a91cf1de8c0d694ba722f3d9ee2b062554f476605ee0a0e925e"
+    },
+    {
+      "id": "kos04-Part0",
+      "group": "kos04",
+      "split": "train",
+      "defective": false,
+      "image": "kos04-Part0.png",
+      "mask": "kos04-Part0-mask.png",
+      "original_file": "kos04/Part0.jpg",
+      "original_shape": [
+        1265,
+        500
+      ],
+      "original_sha256": "39c79b3a17bed8e6ef85659f8ef47d6f4d1c92ffb45d0a018c8da75ed50ece89"
+    },
+    {
+      "id": "kos04-Part1",
+      "group": "kos04",
+      "split": "train",
+      "defective": false,
+      "image": "kos04-Part1.png",
+      "mask": "kos04-Part1-mask.png",
+      "original_file": "kos04/Part1.jpg",
+      "original_shape": [
+        1260,
+        500
+      ],
+      "original_sha256": "72dfc58f01499be612dd25a52dbcaaba2d5be1a1f6391415588a4d11f9db1bd4"
+    },
+    {
+      "id": "kos04-Part2",
+      "group": "kos04",
+      "split": "train",
+      "defective": false,
+      "image": "kos04-Part2.png",
+      "mask": "kos04-Part2-mask.png",
+      "original_file": "kos04/Part2.jpg",
+      "original_shape": [
+        1268,
+        500
+      ],
+      "original_sha256": "f30ce4b42ce16e3c61e64c09c080c23d803c41875c7b1c0f3ab50de21365ed6b"
+    },
+    {
+      "id": "kos04-Part3",
+      "group": "kos04",
+      "split": "train",
+      "defective": true,
+      "image": "kos04-Part3.png",
+      "mask": "kos04-Part3-mask.png",
+      "original_file": "kos04/Part3.jpg",
+      "original_shape": [
+        1281,
+        500
+      ],
+      "original_sha256": "408247d27ddc44b7d520171ac469ffd491baa733e8709977e01cf39337d9c4c8"
+    },
+    {
+      "id": "kos04-Part4",
+      "group": "kos04",
+      "split": "train",
+      "defective": false,
+      "image": "kos04-Part4.png",
+      "mask": "kos04-Part4-mask.png",
+      "original_file": "kos04/Part4.jpg",
+      "original_shape": [
+        1263,
+        500
+      ],
+      "original_sha256": "2b4223fd6f49e149c571c24ee9ed9ef48970024dfc26f43aab1b06c78d1cbb96"
+    },
+    {
+      "id": "kos04-Part5",
+      "group": "kos04",
+      "split": "train",
+      "defective": false,
+      "image": "kos04-Part5.png",
+      "mask": "kos04-Part5-mask.png",
+      "original_file": "kos04/Part5.jpg",
+      "original_shape": [
+        1263,
+        500
+      ],
+      "original_sha256": "85d3d0a01e7ccbe3f0fb4e4c1d972b4fa307ea9b3aa7507473ec8b63d19483b9"
+    },
+    {
+      "id": "kos04-Part6",
+      "group": "kos04",
+      "split": "train",
+      "defective": false,
+      "image": "kos04-Part6.png",
+      "mask": "kos04-Part6-mask.png",
+      "original_file": "kos04/Part6.jpg",
+      "original_shape": [
+        1264,
+        500
+      ],
+      "original_sha256": "2cde773f368a5f6b156659a6418d7196d88cf29c38fea4cd8e16d0a96d06a413"
+    },
+    {
+      "id": "kos04-Part7",
+      "group": "kos04",
+      "split": "train",
+      "defective": false,
+      "image": "kos04-Part7.png",
+      "mask": "kos04-Part7-mask.png",
+      "original_file": "kos04/Part7.jpg",
+      "original_shape": [
+        1264,
+        500
+      ],
+      "original_sha256": "9194e42982e87ecdd8d52ade78dabc7e503bc535b758bf8c168526f8db8713bc"
+    },
+    {
+      "id": "kos05-Part0",
+      "group": "kos05",
+      "split": "test",
+      "defective": false,
+      "image": "kos05-Part0.png",
+      "mask": "kos05-Part0-mask.png",
+      "original_file": "kos05/Part0.jpg",
+      "original_shape": [
+        1266,
+        500
+      ],
+      "original_sha256": "4f3798a61638135f2d19e3bbe599569c68f9995ac36f7dc8c656a7d1bfad2124"
+    },
+    {
+      "id": "kos05-Part1",
+      "group": "kos05",
+      "split": "test",
+      "defective": false,
+      "image": "kos05-Part1.png",
+      "mask": "kos05-Part1-mask.png",
+      "original_file": "kos05/Part1.jpg",
+      "original_shape": [
+        1260,
+        500
+      ],
+      "original_sha256": "d2cde0d2a8151782bb9eccc00265790d617839490c3f9d3f62d4c43f988768a6"
+    },
+    {
+      "id": "kos05-Part2",
+      "group": "kos05",
+      "split": "test",
+      "defective": false,
+      "image": "kos05-Part2.png",
+      "mask": "kos05-Part2-mask.png",
+      "original_file": "kos05/Part2.jpg",
+      "original_shape": [
+        1258,
+        500
+      ],
+      "original_sha256": "08f2454e6c6387898b43e09fbfcf05d0d0f61bf4f1076c6c21737d93b9099fce"
+    },
+    {
+      "id": "kos05-Part3",
+      "group": "kos05",
+      "split": "test",
+      "defective": false,
+      "image": "kos05-Part3.png",
+      "mask": "kos05-Part3-mask.png",
+      "original_file": "kos05/Part3.jpg",
+      "original_shape": [
+        1260,
+        500
+      ],
+      "original_sha256": "bc681619c159a9935964005addcfaf3e12892738cd30758c1a7681363938e13c"
+    },
+    {
+      "id": "kos05-Part4",
+      "group": "kos05",
+      "split": "test",
+      "defective": false,
+      "image": "kos05-Part4.png",
+      "mask": "kos05-Part4-mask.png",
+      "original_file": "kos05/Part4.jpg",
+      "original_shape": [
+        1258,
+        500
+      ],
+      "original_sha256": "8ac8cb04d864292b8528ec7799c8502a9ba7a7f3baa72b2ba657ab92bd915f31"
+    },
+    {
+      "id": "kos05-Part5",
+      "group": "kos05",
+      "split": "test",
+      "defective": true,
+      "image": "kos05-Part5.png",
+      "mask": "kos05-Part5-mask.png",
+      "original_file": "kos05/Part5.jpg",
+      "original_shape": [
+        1270,
+        500
+      ],
+      "original_sha256": "f23d8a6de6188017e5d8090bc12cb2b87e6a263fc936dcec2fb81ea06244d1b1"
+    },
+    {
+      "id": "kos05-Part6",
+      "group": "kos05",
+      "split": "test",
+      "defective": false,
+      "image": "kos05-Part6.png",
+      "mask": "kos05-Part6-mask.png",
+      "original_file": "kos05/Part6.jpg",
+      "original_shape": [
+        1266,
+        500
+      ],
+      "original_sha256": "39f0555a78368f84bc2f5f0301aa6ae4acdf117f42ac8ab403e69814358d582a"
+    },
+    {
+      "id": "kos05-Part7",
+      "group": "kos05",
+      "split": "test",
+      "defective": false,
+      "image": "kos05-Part7.png",
+      "mask": "kos05-Part7-mask.png",
+      "original_file": "kos05/Part7.jpg",
+      "original_shape": [
+        1270,
+        500
+      ],
+      "original_sha256": "f7b43f531d109c182b300440981c8a4f7cbf4a390ef82ca4c41e3b4ef13f4e7a"
+    },
+    {
+      "id": "kos06-Part0",
+      "group": "kos06",
+      "split": "validation",
+      "defective": false,
+      "image": "kos06-Part0.png",
+      "mask": "kos06-Part0-mask.png",
+      "original_file": "kos06/Part0.jpg",
+      "original_shape": [
+        1276,
+        500
+      ],
+      "original_sha256": "0105507fcc87e50781d019e7677fd5028261cb563323cbc06bee953188199c8f"
+    },
+    {
+      "id": "kos06-Part1",
+      "group": "kos06",
+      "split": "validation",
+      "defective": false,
+      "image": "kos06-Part1.png",
+      "mask": "kos06-Part1-mask.png",
+      "original_file": "kos06/Part1.jpg",
+      "original_shape": [
+        1271,
+        500
+      ],
+      "original_sha256": "4276e85073d6fc4a0fe2bff504ecaa3546841ed0090ff9598edd5484d612d919"
+    },
+    {
+      "id": "kos06-Part2",
+      "group": "kos06",
+      "split": "validation",
+      "defective": false,
+      "image": "kos06-Part2.png",
+      "mask": "kos06-Part2-mask.png",
+      "original_file": "kos06/Part2.jpg",
+      "original_shape": [
+        1265,
+        500
+      ],
+      "original_sha256": "e04f3a94d4321dee84da7a0ae6deda98d62fd97771b5faa2964ba65b8035a147"
+    },
+    {
+      "id": "kos06-Part3",
+      "group": "kos06",
+      "split": "validation",
+      "defective": false,
+      "image": "kos06-Part3.png",
+      "mask": "kos06-Part3-mask.png",
+      "original_file": "kos06/Part3.jpg",
+      "original_shape": [
+        1262,
+        500
+      ],
+      "original_sha256": "359093d9df2441b48394cc111783e800e5b0edf228740dda4c24ff1e5d3c384f"
+    },
+    {
+      "id": "kos06-Part4",
+      "group": "kos06",
+      "split": "validation",
+      "defective": false,
+      "image": "kos06-Part4.png",
+      "mask": "kos06-Part4-mask.png",
+      "original_file": "kos06/Part4.jpg",
+      "original_shape": [
+        1259,
+        500
+      ],
+      "original_sha256": "11a44cfbd2c8b46f5356258e2d13189ec8401aa1c7bc284ce48ec340cefb7bda"
+    },
+    {
+      "id": "kos06-Part7",
+      "group": "kos06",
+      "split": "validation",
+      "defective": true,
+      "image": "kos06-Part7.png",
+      "mask": "kos06-Part7-mask.png",
+      "original_file": "kos06/Part7.jpg",
+      "original_shape": [
+        1261,
+        500
+      ],
+      "original_sha256": "b85cd873f57bdb0415bdd121ee62bd754261fe62d5a2322814795513262350f1"
+    },
+    {
+      "id": "kos07-Part1",
+      "group": "kos07",
+      "split": "train",
+      "defective": true,
+      "image": "kos07-Part1.png",
+      "mask": "kos07-Part1-mask.png",
+      "original_file": "kos07/Part1.jpg",
+      "original_shape": [
+        1274,
+        500
+      ],
+      "original_sha256": "3f654661dc80e2e0af4078604a0642302ae63fb146a1e70930aa1ba9fe1defe2"
+    },
+    {
+      "id": "kos08-Part2",
+      "group": "kos08",
+      "split": "train",
+      "defective": true,
+      "image": "kos08-Part2.png",
+      "mask": "kos08-Part2-mask.png",
+      "original_file": "kos08/Part2.jpg",
+      "original_shape": [
+        1259,
+        500
+      ],
+      "original_sha256": "ef2c2f53751386c6967453981374b88ba71755a1b0ac1b6d0f0049aa670060f9"
+    },
+    {
+      "id": "kos09-Part6",
+      "group": "kos09",
+      "split": "train",
+      "defective": true,
+      "image": "kos09-Part6.png",
+      "mask": "kos09-Part6-mask.png",
+      "original_file": "kos09/Part6.jpg",
+      "original_shape": [
+        1248,
+        500
+      ],
+      "original_sha256": "afe2a62ddb3d8ad15daa17d36e9d5a8ed6cb8bdeb176faae42222fb0cac2fe58"
+    },
+    {
+      "id": "kos10-Part3",
+      "group": "kos10",
+      "split": "test",
+      "defective": true,
+      "image": "kos10-Part3.png",
+      "mask": "kos10-Part3-mask.png",
+      "original_file": "kos10/Part3.jpg",
+      "original_shape": [
+        1273,
+        500
+      ],
+      "original_sha256": "635345dd038b5fdca369e999e1a5d5b082c0fabdb64acc3e4fa1c68bdea7c1fe"
+    },
+    {
+      "id": "kos11-Part4",
+      "group": "kos11",
+      "split": "validation",
+      "defective": true,
+      "image": "kos11-Part4.png",
+      "mask": "kos11-Part4-mask.png",
+      "original_file": "kos11/Part4.jpg",
+      "original_shape": [
+        1281,
+        500
+      ],
+      "original_sha256": "ab9c479db548598ae0d74802911dca0c63b7587fc72b673c3b0cf8a10fd01d95"
+    },
+    {
+      "id": "kos12-Part5",
+      "group": "kos12",
+      "split": "train",
+      "defective": true,
+      "image": "kos12-Part5.png",
+      "mask": "kos12-Part5-mask.png",
+      "original_file": "kos12/Part5.jpg",
+      "original_shape": [
+        1282,
+        500
+      ],
+      "original_sha256": "3c1d0063e4e92a77dcf377e533314444ea56ed329a74a63a719e00fe1af6e5ae"
+    },
+    {
+      "id": "kos13-Part3",
+      "group": "kos13",
+      "split": "train",
+      "defective": true,
+      "image": "kos13-Part3.png",
+      "mask": "kos13-Part3-mask.png",
+      "original_file": "kos13/Part3.jpg",
+      "original_shape": [
+        1257,
+        500
+      ],
+      "original_sha256": "e9e43586d081f479ecc132d83cb4c77779237b3fd2127929aefd942c1186b466"
+    },
+    {
+      "id": "kos14-Part7",
+      "group": "kos14",
+      "split": "train",
+      "defective": true,
+      "image": "kos14-Part7.png",
+      "mask": "kos14-Part7-mask.png",
+      "original_file": "kos14/Part7.jpg",
+      "original_shape": [
+        1264,
+        500
+      ],
+      "original_sha256": "a22b614f2103022c2f3e96da4d8103fbeafb7f4054a070f53c42cf7244630973"
+    },
+    {
+      "id": "kos15-Part3",
+      "group": "kos15",
+      "split": "test",
+      "defective": true,
+      "image": "kos15-Part3.png",
+      "mask": "kos15-Part3-mask.png",
+      "original_file": "kos15/Part3.jpg",
+      "original_shape": [
+        1260,
+        500
+      ],
+      "original_sha256": "4e8a18792516e60e3d86913418a0517c3a315e742e757580462d6fd4540f656a"
+    },
+    {
+      "id": "kos16-Part5",
+      "group": "kos16",
+      "split": "validation",
+      "defective": true,
+      "image": "kos16-Part5.png",
+      "mask": "kos16-Part5-mask.png",
+      "original_file": "kos16/Part5.jpg",
+      "original_shape": [
+        1254,
+        500
+      ],
+      "original_sha256": "b7d1351b72c981a3f708eacd828939a18a8b3ad5c323cdae268f0a58f1290a19"
+    },
+    {
+      "id": "kos17-Part5",
+      "group": "kos17",
+      "split": "train",
+      "defective": true,
+      "image": "kos17-Part5.png",
+      "mask": "kos17-Part5-mask.png",
+      "original_file": "kos17/Part5.jpg",
+      "original_shape": [
+        1260,
+        500
+      ],
+      "original_sha256": "f8634e0a91c8beed29530204733d637d519560c0834b0d0a6a6b431814f58053"
+    },
+    {
+      "id": "kos18-Part3",
+      "group": "kos18",
+      "split": "train",
+      "defective": true,
+      "image": "kos18-Part3.png",
+      "mask": "kos18-Part3-mask.png",
+      "original_file": "kos18/Part3.jpg",
+      "original_shape": [
+        1253,
+        500
+      ],
+      "original_sha256": "73727289e9c12c3594b23982fc215f05970bd89fbb9cfb45d590c2532ae58fd3"
+    },
+    {
+      "id": "kos19-Part5",
+      "group": "kos19",
+      "split": "train",
+      "defective": true,
+      "image": "kos19-Part5.png",
+      "mask": "kos19-Part5-mask.png",
+      "original_file": "kos19/Part5.jpg",
+      "original_shape": [
+        1260,
+        500
+      ],
+      "original_sha256": "e95607344e85b86ce690089386146953b2e1861cbb3d1069e9129305891a628b"
+    },
+    {
+      "id": "kos20-Part4",
+      "group": "kos20",
+      "split": "test",
+      "defective": true,
+      "image": "kos20-Part4.png",
+      "mask": "kos20-Part4-mask.png",
+      "original_file": "kos20/Part4.jpg",
+      "original_shape": [
+        1267,
+        500
+      ],
+      "original_sha256": "116c097aa1c9e17c13aaad8e0dca8970755d5894a403adccf5d5892e6035861a"
+    },
+    {
+      "id": "kos21-Part5",
+      "group": "kos21",
+      "split": "validation",
+      "defective": true,
+      "image": "kos21-Part5.png",
+      "mask": "kos21-Part5-mask.png",
+      "original_file": "kos21/Part5.jpg",
+      "original_shape": [
+        1259,
+        500
+      ],
+      "original_sha256": "bb23b61c6ad6373a760ccb25f5ef863b7480688a3426b78b52af4c6bfd9ef9b6"
+    },
+    {
+      "id": "kos22-Part6",
+      "group": "kos22",
+      "split": "train",
+      "defective": true,
+      "image": "kos22-Part6.png",
+      "mask": "kos22-Part6-mask.png",
+      "original_file": "kos22/Part6.jpg",
+      "original_shape": [
+        1259,
+        500
+      ],
+      "original_sha256": "0a76bf26abae4797e011f899778ec3af2389e33cc0cbbaaf18445e27a9487005"
+    },
+    {
+      "id": "kos23-Part6",
+      "group": "kos23",
+      "split": "train",
+      "defective": true,
+      "image": "kos23-Part6.png",
+      "mask": "kos23-Part6-mask.png",
+      "original_file": "kos23/Part6.jpg",
+      "original_shape": [
+        1260,
+        500
+      ],
+      "original_sha256": "a3c9477dc4c820bce0fe7b144c999e5d5b628e4315f5e9c0052ebda6078f00a9"
+    },
+    {
+      "id": "kos24-Part1",
+      "group": "kos24",
+      "split": "train",
+      "defective": true,
+      "image": "kos24-Part1.png",
+      "mask": "kos24-Part1-mask.png",
+      "original_file": "kos24/Part1.jpg",
+      "original_shape": [
+        1266,
+        500
+      ],
+      "original_sha256": "cca38ac62fc742dae0075e0b2e56622e726635855f95d559b3e67fbcc0c148c6"
+    },
+    {
+      "id": "kos25-Part4",
+      "group": "kos25",
+      "split": "test",
+      "defective": true,
+      "image": "kos25-Part4.png",
+      "mask": "kos25-Part4-mask.png",
+      "original_file": "kos25/Part4.jpg",
+      "original_shape": [
+        1263,
+        500
+      ],
+      "original_sha256": "68f31c064ffb306ea3585e68bc3a81ee9cafc6d2007da68417f78fc207dce412"
+    },
+    {
+      "id": "kos26-Part5",
+      "group": "kos26",
+      "split": "validation",
+      "defective": true,
+      "image": "kos26-Part5.png",
+      "mask": "kos26-Part5-mask.png",
+      "original_file": "kos26/Part5.jpg",
+      "original_shape": [
+        1270,
+        500
+      ],
+      "original_sha256": "eab8b6596d1d0d70303c62ac49d8a6f82ead148ddbe751acafac46020cc375fd"
+    },
+    {
+      "id": "kos27-Part0",
+      "group": "kos27",
+      "split": "train",
+      "defective": true,
+      "image": "kos27-Part0.png",
+      "mask": "kos27-Part0-mask.png",
+      "original_file": "kos27/Part0.jpg",
+      "original_shape": [
+        1254,
+        500
+      ],
+      "original_sha256": "0a8854a5c49bed96b6812e2e21a92a960361ae2065c030a0e67d9f4029d5e05e"
+    },
+    {
+      "id": "kos28-Part3",
+      "group": "kos28",
+      "split": "train",
+      "defective": true,
+      "image": "kos28-Part3.png",
+      "mask": "kos28-Part3-mask.png",
+      "original_file": "kos28/Part3.jpg",
+      "original_shape": [
+        1241,
+        500
+      ],
+      "original_sha256": "fc09493674b7a6bc43bab2b31949f47d479372c88ffda8245b57d2e8c4d8a647"
+    },
+    {
+      "id": "kos29-Part0",
+      "group": "kos29",
+      "split": "train",
+      "defective": true,
+      "image": "kos29-Part0.png",
+      "mask": "kos29-Part0-mask.png",
+      "original_file": "kos29/Part0.jpg",
+      "original_shape": [
+        1255,
+        500
+      ],
+      "original_sha256": "cba15085b63acbac28b11f45b72b3663652bc0a1b3228e97a9875f4b01c0260f"
+    },
+    {
+      "id": "kos30-Part0",
+      "group": "kos30",
+      "split": "test",
+      "defective": true,
+      "image": "kos30-Part0.png",
+      "mask": "kos30-Part0-mask.png",
+      "original_file": "kos30/Part0.jpg",
+      "original_shape": [
+        1251,
+        500
+      ],
+      "original_sha256": "ca95d4e6cdb9eed16e49b16fc15d372dcb5a3830815fd53d6232378676f4404f"
+    },
+    {
+      "id": "kos31-Part1",
+      "group": "kos31",
+      "split": "validation",
+      "defective": true,
+      "image": "kos31-Part1.png",
+      "mask": "kos31-Part1-mask.png",
+      "original_file": "kos31/Part1.jpg",
+      "original_shape": [
+        1246,
+        500
+      ],
+      "original_sha256": "6f9c4f5ddd6c52a7f9be8a54ad50013037f17e1e2b687a1c4dc3a2ad93f0cc7a"
+    },
+    {
+      "id": "kos32-Part2",
+      "group": "kos32",
+      "split": "train",
+      "defective": true,
+      "image": "kos32-Part2.png",
+      "mask": "kos32-Part2-mask.png",
+      "original_file": "kos32/Part2.jpg",
+      "original_shape": [
+        1240,
+        500
+      ],
+      "original_sha256": "5ca267af34a84f18ed91f57f75512bb8c575f2588b6b75611dd767672acb578d"
+    },
+    {
+      "id": "kos33-Part6",
+      "group": "kos33",
+      "split": "train",
+      "defective": true,
+      "image": "kos33-Part6.png",
+      "mask": "kos33-Part6-mask.png",
+      "original_file": "kos33/Part6.jpg",
+      "original_shape": [
+        1247,
+        500
+      ],
+      "original_sha256": "a3f475397f02b3bdffd81964cb3767b6f102a5524faa969bbcec5402a404e3c3"
+    },
+    {
+      "id": "kos34-Part0",
+      "group": "kos34",
+      "split": "train",
+      "defective": true,
+      "image": "kos34-Part0.png",
+      "mask": "kos34-Part0-mask.png",
+      "original_file": "kos34/Part0.jpg",
+      "original_shape": [
+        1254,
+        500
+      ],
+      "original_sha256": "0a8854a5c49bed96b6812e2e21a92a960361ae2065c030a0e67d9f4029d5e05e"
+    },
+    {
+      "id": "kos35-Part5",
+      "group": "kos35",
+      "split": "test",
+      "defective": true,
+      "image": "kos35-Part5.png",
+      "mask": "kos35-Part5-mask.png",
+      "original_file": "kos35/Part5.jpg",
+      "original_shape": [
+        1248,
+        500
+      ],
+      "original_sha256": "5b5200cb7d44379605411c4cf50e3a5b3fd462aab4a19633101cb916a48d47bb"
+    },
+    {
+      "id": "kos36-Part3",
+      "group": "kos36",
+      "split": "validation",
+      "defective": true,
+      "image": "kos36-Part3.png",
+      "mask": "kos36-Part3-mask.png",
+      "original_file": "kos36/Part3.jpg",
+      "original_shape": [
+        1253,
+        500
+      ],
+      "original_sha256": "4f8b1d8dae4f0326f160d6d06a72af4c055ad4fb6e6cace930a6ef7f7a5c43b6"
+    },
+    {
+      "id": "kos37-Part0",
+      "group": "kos37",
+      "split": "train",
+      "defective": true,
+      "image": "kos37-Part0.png",
+      "mask": "kos37-Part0-mask.png",
+      "original_file": "kos37/Part0.jpg",
+      "original_shape": [
+        1256,
+        500
+      ],
+      "original_sha256": "2a029c48f1034e3a4dde4da1bc3a3bf896aeda2c1355c71e9ce3ff1292875daf"
+    },
+    {
+      "id": "kos38-Part0",
+      "group": "kos38",
+      "split": "train",
+      "defective": true,
+      "image": "kos38-Part0.png",
+      "mask": "kos38-Part0-mask.png",
+      "original_file": "kos38/Part0.jpg",
+      "original_shape": [
+        1258,
+        500
+      ],
+      "original_sha256": "1e2666e743a43d1abf3fbcf35d2e2ca258046ed7bb9f0df15f1c36d1ca885bee"
+    },
+    {
+      "id": "kos38-Part1",
+      "group": "kos38",
+      "split": "train",
+      "defective": true,
+      "image": "kos38-Part1.png",
+      "mask": "kos38-Part1-mask.png",
+      "original_file": "kos38/Part1.jpg",
+      "original_shape": [
+        1257,
+        500
+      ],
+      "original_sha256": "36ee554d958e6fe039995e839f7faf6ab317e4a8681dd3bb98c9f940df805aec"
+    },
+    {
+      "id": "kos39-Part6",
+      "group": "kos39",
+      "split": "train",
+      "defective": true,
+      "image": "kos39-Part6.png",
+      "mask": "kos39-Part6-mask.png",
+      "original_file": "kos39/Part6.jpg",
+      "original_shape": [
+        1255,
+        500
+      ],
+      "original_sha256": "ffca1729cdfcc666152a41163ba7467113e4ce187870ab40646870d6c33d1c96"
+    }
+  ]
+}

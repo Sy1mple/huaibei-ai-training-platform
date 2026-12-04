@@ -1,0 +1,229 @@
+{
+  "task": 8,
+  "title": "产品票务管理系统搭建",
+  "chapter_count": 10,
+  "index_notebook": "08_产品票务管理系统搭建.ipynb",
+  "version": "4.0",
+  "chapters": [
+    {
+      "index": 0,
+      "id": "application-00",
+      "title": "产品票务流程与数据库设计",
+      "goal": "票券包含票号、票种、场次、签发时间、有效期和核销时间。票号唯一约束防止重复出票；核销记录用于追溯。课堂数据库必须位于自己的结果目录，不能修改平台公共票务账本。",
+      "notebook": "08_00_产品票务流程与数据库设计.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/08/chapters/00/launch",
+      "sha256": "13cd3f1b0addcc42b2245d396d67385e4cf656fd61b69099d5d0b1daa06a9f1e"
+    },
+    {
+      "index": 1,
+      "id": "application-01",
+      "title": "票券创建与二维码生成",
+      "goal": "二维码只是票号的图像载体，不包含直接放行权限。教学票号不是密码，也不具备防伪能力。必须再查询账本、有效期与使用状态。默认生成的二维码属于明确标记的教学数据，不是摄像头采集。",
+      "notebook": "08_01_票券创建与二维码生成.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/08/chapters/01/launch",
+      "sha256": "3f772979132a25ee48d4d60871286b5fb5c5e14392c48104adf228092c180113"
+    },
+    {
+      "index": 2,
+      "id": "application-02",
+      "title": "摄像头采集与二维码识读",
+      "goal": "输入可选教学二维码、上传图片和修改过的摄像头SDK。摄像头路径通过rgbd_lab.capture_sequence进入现有SDK，不使用浏览器摄像头。扫码失败、票号无效和票号不存在是三种情况，不能都显示核销失败。",
+      "notebook": "08_02_摄像头采集与二维码识读.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/08/chapters/02/launch",
+      "sha256": "b10c85ea1c5a6b676b2264d5941fed70b809286abc569285f09589b5f725ee7a"
+    },
+    {
+      "index": 3,
+      "id": "application-03",
+      "title": "票券有效期与场次校验",
+      "goal": "核销必须同时检查票券是否存在、是否使用、是否过期与场次是否匹配。统一使用UTC时间处理有效期，展示时再转换本地时区。过期票和错场次票不能因为二维码可读而放行。",
+      "notebook": "08_03_票券有效期与场次校验.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/08/chapters/03/launch",
+      "sha256": "030a2c8dad8f2aca4c03f36c6ad4bdcbbcf60e74fdc87abf15c48e56ccd01986"
+    },
+    {
+      "index": 4,
+      "id": "application-04",
+      "title": "票券核销与重复核销拦截",
+      "goal": "核销是一次性的状态转换，检查和更新必须在数据库事务中完成。SDK使用BEGIN IMMEDIATE及条件UPDATE，不能先在Python查询未使用再无条件写入。重复提交保留日志，不能再次放行。",
+      "notebook": "08_04_票券核销与重复核销拦截.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/08/chapters/04/launch",
+      "sha256": "d32a6e600a83d434e98b85f392a8738e9b1ec97a2a4c7c15e808ff7337678af1"
+    },
+    {
+      "index": 5,
+      "id": "application-05",
+      "title": "票券并发核销与事务处理",
+      "goal": "两个客户端可能同时读取同一张票。并发实验使用独立数据库连接，通过条件更新保证至多一次accepted。线程实验模拟并发请求，不冒充真实多闸机硬件验收。",
+      "notebook": "08_05_票券并发核销与事务处理.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/08/chapters/05/launch",
+      "sha256": "84c07bcf2422387fb0c3b3b5712e3f8e2afdf60e714add4edc36f6d09a884605"
+    },
+    {
+      "index": 6,
+      "id": "application-06",
+      "title": "票券作废与操作记录",
+      "goal": "作废用于禁止未使用票券继续核销，必须与核销事务互斥。已核销票不能简单删除历史。课堂仅实现票券作废与审计记录，不连接支付系统，不代表完成金融退款。",
+      "notebook": "08_06_票券作废与操作记录.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/08/chapters/06/launch",
+      "sha256": "738fa9b80b1aa934a806d30822fe542f4af3d0048ba54f140e1e2e97e61dac80"
+    },
+    {
+      "index": 7,
+      "id": "application-07",
+      "title": "票务信息语音查询与结果播报",
+      "goal": "票务使用摄像头SDK扫码，语音反馈通过麦克风语音适配器接入实训4能力。默认只合成WAV供Notebook试听，不自动从现场扬声器播出。语音输入只查询，不绕过票券校验执行核销。",
+      "notebook": "08_07_票务信息语音查询与结果播报.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/08/chapters/07/launch",
+      "sha256": "0e665f75f5c6d65842aa8ab891b2f26629315b5882c05bbea72cfd36e9ef9b33"
+    },
+    {
+      "index": 8,
+      "id": "application-08",
+      "title": "票务统计与异常情况测试",
+      "goal": "统计要区分签发张数、核销成功次数和拒绝请求次数。重复扫码不是新增票券。导出日志必须来自真实操作记录，异常案例保留原状态，不把所有情况归成一个失败。",
+      "notebook": "08_08_票务统计与异常情况测试.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/08/chapters/08/launch",
+      "sha256": "f24b5a58f9c43fc4ce9134dd5ee8e23a4ca2893e0ccf9e52b7d060900aad4fa5"
+    },
+    {
+      "index": 9,
+      "id": "application-09",
+      "title": "产品票务管理系统集成与运行",
+      "goal": "综合流程是出票、生成二维码、输入图片或SDK拍照、解码、查验、事务核销、结果显示与日志导出。保留扫码原图和每一步返回值，不能只展示最终成功文字。",
+      "notebook": "08_09_产品票务管理系统集成与运行.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/08/chapters/09/launch",
+      "sha256": "c6dc4e6c23364ff4cef05e4feac3950b8ec6422704facdf4c1b52ef968f28388"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "kernel": "python3",
+    "chapters": [
+      {
+        "index": 0,
+        "notebook": "08_00_票务业务流程与数据库设计.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise": "pending",
+        "report": "incomplete",
+        "hardware_default": "blocked",
+        "seconds": 2.46
+      },
+      {
+        "index": 1,
+        "notebook": "08_01_票券创建与二维码生成.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise": "pending",
+        "report": "incomplete",
+        "hardware_default": "blocked",
+        "seconds": 2.11
+      },
+      {
+        "index": 2,
+        "notebook": "08_02_图片扫码与摄像头SDK采集.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise": "pending",
+        "report": "incomplete",
+        "hardware_default": "blocked",
+        "seconds": 2.02
+      },
+      {
+        "index": 3,
+        "notebook": "08_03_票券有效期与场次校验.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise": "pending",
+        "report": "incomplete",
+        "hardware_default": "blocked",
+        "seconds": 2.02
+      },
+      {
+        "index": 4,
+        "notebook": "08_04_票券核销与重复核销拦截.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise": "pending",
+        "report": "incomplete",
+        "hardware_default": "blocked",
+        "seconds": 2.02
+      },
+      {
+        "index": 5,
+        "notebook": "08_05_并发核销与事务处理.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise": "pending",
+        "report": "incomplete",
+        "hardware_default": "blocked",
+        "seconds": 2.35
+      },
+      {
+        "index": 6,
+        "notebook": "08_06_票券作废与操作记录.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise": "pending",
+        "report": "incomplete",
+        "hardware_default": "blocked",
+        "seconds": 2.01
+      },
+      {
+        "index": 7,
+        "notebook": "08_07_票务语音查询与结果播报.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise": "pending",
+        "report": "incomplete",
+        "hardware_default": "blocked",
+        "seconds": 2.04
+      },
+      {
+        "index": 8,
+        "notebook": "08_08_票务统计与异常情况测试.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise": "pending",
+        "report": "incomplete",
+        "hardware_default": "blocked",
+        "seconds": 2.04
+      },
+      {
+        "index": 9,
+        "notebook": "08_09_产品票务管理系统综合搭建.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise": "pending",
+        "report": "incomplete",
+        "hardware_default": "blocked",
+        "seconds": 2.06
+      }
+    ],
+    "chapters_executed": 10
+  },
+  "audio_output": "explicit_board_usb_speaker",
+  "naming_revision": "2026-12-01-parameter-alignment",
+  "naming_basis": "用户提供的技术参数第12.1条及对应功能条款；标题不替代功能验收"
+}

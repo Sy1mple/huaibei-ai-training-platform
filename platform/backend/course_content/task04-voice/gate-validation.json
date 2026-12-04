@@ -1,0 +1,113 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "base": "http://127.0.0.1:8777",
+      "route": "/courses",
+      "status": 200,
+      "password_form": false
+    },
+    {
+      "base": "http://127.0.0.1:8777",
+      "route": "/courses/session",
+      "status": 204,
+      "password_form": false
+    },
+    {
+      "base": "http://127.0.0.1:8777",
+      "route": "/courses/login",
+      "status": 200,
+      "password_form": false
+    },
+    {
+      "base": "http://127.0.0.1:8777",
+      "route": "/training/04",
+      "status": 200,
+      "password_form": false
+    },
+    {
+      "base": "http://127.0.0.1:8777",
+      "course": "01",
+      "anonymous_launch": "passed",
+      "status": 200
+    },
+    {
+      "base": "http://127.0.0.1:8777",
+      "course": "02",
+      "anonymous_launch": "passed",
+      "status": 200
+    },
+    {
+      "base": "http://127.0.0.1:8777",
+      "course": "03",
+      "anonymous_launch": "passed",
+      "status": 200
+    },
+    {
+      "base": "http://127.0.0.1:8777",
+      "course": "04",
+      "anonymous_launch": "passed",
+      "status": 200
+    },
+    {
+      "base": "http://127.0.0.1:8777",
+      "course": "05",
+      "anonymous_launch": "passed",
+      "status": 200
+    },
+    {
+      "base": "http://192.168.1.105:8777",
+      "route": "/courses",
+      "status": 200,
+      "password_form": false
+    },
+    {
+      "base": "http://192.168.1.105:8777",
+      "route": "/courses/session",
+      "status": 204,
+      "password_form": false
+    },
+    {
+      "base": "http://192.168.1.105:8777",
+      "route": "/courses/login",
+      "status": 200,
+      "password_form": false
+    },
+    {
+      "base": "http://192.168.1.105:8777",
+      "route": "/training/04",
+      "status": 200,
+      "password_form": false
+    },
+    {
+      "base": "http://192.168.1.105:8777",
+      "course": "01",
+      "anonymous_launch": "passed",
+      "status": 200
+    },
+    {
+      "base": "http://192.168.1.105:8777",
+      "course": "02",
+      "anonymous_launch": "passed",
+      "status": 200
+    },
+    {
+      "base": "http://192.168.1.105:8777",
+      "course": "03",
+      "anonymous_launch": "passed",
+      "status": 200
+    },
+    {
+      "base": "http://192.168.1.105:8777",
+      "course": "04",
+      "anonymous_launch": "passed",
+      "status": 200
+    },
+    {
+      "base": "http://192.168.1.105:8777",
+      "course": "05",
+      "anonymous_launch": "passed",
+      "status": 200
+    }
+  ]
+}

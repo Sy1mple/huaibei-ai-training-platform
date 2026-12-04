@@ -1,0 +1,10 @@
+{
+  "offline_resources": true,
+  "canvas_commands": 11806,
+  "playback": "passed",
+  "pause": "passed",
+  "seek": "passed",
+  "camera_rotation": "passed",
+  "reset": "passed",
+  "note": "JavaScript/DOM contract test, not a real browser visual test"
+}

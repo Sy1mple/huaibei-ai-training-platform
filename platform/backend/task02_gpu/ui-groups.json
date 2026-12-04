@@ -1,0 +1,59 @@
+{
+  "task": 2,
+  "version": "3.0",
+  "groups": [
+    {
+      "id": "basics",
+      "title": "GPU 编程基础",
+      "section_ids": [
+        "environment",
+        "tensors",
+        "memory",
+        "autograd"
+      ]
+    },
+    {
+      "id": "training",
+      "title": "训练与梯度优化",
+      "section_ids": [
+        "vectorization",
+        "training",
+        "accumulation",
+        "amp"
+      ]
+    },
+    {
+      "id": "operators",
+      "title": "自定义算子与 CUDA",
+      "section_ids": [
+        "pylayer",
+        "cuda-op",
+        "fusion-benchmark"
+      ]
+    },
+    {
+      "id": "optimization",
+      "title": "精度、融合与性能分析",
+      "section_ids": [
+        "precision",
+        "conv-bn",
+        "profiling"
+      ]
+    },
+    {
+      "id": "deployment",
+      "title": "导出与部署调优",
+      "section_ids": [
+        "static-export",
+        "deployment"
+      ]
+    },
+    {
+      "id": "report",
+      "title": "独立挑战与实验报告",
+      "section_ids": [
+        "challenge-report"
+      ]
+    }
+  ]
+}

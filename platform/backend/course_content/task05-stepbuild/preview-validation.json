@@ -1,0 +1,133 @@
+{
+  "status": "passed",
+  "base": "http://192.168.1.105:8777/course-assets/task05-stepbuild",
+  "stages": [
+    {
+      "index": 0,
+      "parts": 27,
+      "visible_difference": "passed",
+      "preview": "passed"
+    },
+    {
+      "index": 1,
+      "parts": 58,
+      "visible_difference": "passed",
+      "preview": "passed"
+    },
+    {
+      "index": 2,
+      "parts": 87,
+      "visible_difference": "passed",
+      "preview": "passed"
+    },
+    {
+      "index": 3,
+      "parts": 88,
+      "visible_difference": "passed",
+      "preview": "passed"
+    },
+    {
+      "index": 4,
+      "parts": 92,
+      "visible_difference": "passed",
+      "preview": "passed"
+    },
+    {
+      "index": 5,
+      "parts": 95,
+      "visible_difference": "passed",
+      "preview": "passed"
+    },
+    {
+      "index": 6,
+      "parts": 100,
+      "visible_difference": "passed",
+      "preview": "passed"
+    },
+    {
+      "index": 7,
+      "parts": 104,
+      "visible_difference": "passed",
+      "preview": "passed"
+    },
+    {
+      "index": 8,
+      "parts": 113,
+      "visible_difference": "passed",
+      "preview": "passed"
+    },
+    {
+      "index": 9,
+      "parts": 114,
+      "visible_difference": "passed",
+      "preview": "passed"
+    },
+    {
+      "index": 10,
+      "parts": 121,
+      "visible_difference": "passed",
+      "preview": "passed"
+    },
+    {
+      "index": 11,
+      "parts": 121,
+      "visible_difference": "passed",
+      "preview": "passed"
+    }
+  ],
+  "page_errors": [],
+  "console_errors": [],
+  "final_state": {
+    "engine": "Tuanjie",
+    "session": "49dc0d7676af4f99aa2ef182d7b174fc",
+    "title": "11 完整产线联动",
+    "highlight": "完整联动",
+    "stage": 11,
+    "parts": 121,
+    "visibleParts": 121,
+    "products": 4,
+    "passed": 1,
+    "rejected": 1,
+    "time": 13.125,
+    "paused": false,
+    "stopped": false,
+    "events": [
+      {
+        "time": 6.458000183105469,
+        "product": "WP-60001",
+        "type": "检测到位",
+        "detail": "教学规则：放行"
+      },
+      {
+        "time": 8.909000396728516,
+        "product": "WP-60002",
+        "type": "检测到位",
+        "detail": "教学规则：剔除"
+      },
+      {
+        "time": 11.303000450134277,
+        "product": "WP-60003",
+        "type": "检测到位",
+        "detail": "教学规则：放行"
+      },
+      {
+        "time": 11.940999984741211,
+        "product": "WP-60002",
+        "type": "剔除收料",
+        "detail": "教学规则：剔除"
+      },
+      {
+        "time": 13.057999610900879,
+        "product": "WP-60001",
+        "type": "放行收料",
+        "detail": "教学规则：放行"
+      }
+    ]
+  },
+  "full_linkage": {
+    "passing": "passed",
+    "rejecting": "passed",
+    "pause": "passed",
+    "emergency_stop": "passed"
+  }
+}

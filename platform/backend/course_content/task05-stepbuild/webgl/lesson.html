@@ -1,0 +1,166 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>产线分步搭建 · 三维预览</title><style>
+:root{--bg:#0a1220;--bg2:#0f1a2c;--panel:rgba(22,34,54,.72);--panel2:rgba(28,42,66,.9);--line:rgba(148,174,214,.14);--line2:rgba(148,174,214,.24);--ink:#eaf1fb;--ink2:#a9bad2;--ink3:#7487a3;--brand:#4c8dff;--brand2:#2f6bff;--gold:#ffc34d;--gold2:#ff9f1c;--ok:#34d399;--bad:#f87171;--warn:#fbbf24;--r:12px}
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{background:radial-gradient(900px 420px at 12% -10%,rgba(76,141,255,.20),transparent 60%),radial-gradient(800px 380px at 100% 0,rgba(20,184,166,.12),transparent 55%),linear-gradient(180deg,var(--bg2),var(--bg));color:var(--ink);font:14px/1.5 "HarmonyOS Sans SC","PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+button,input{font:inherit}
+.app{display:flex;flex-direction:column;gap:10px;padding:12px 14px 10px;min-height:100%}
+/* header */
+header{display:flex;align-items:center;gap:14px;padding:10px 14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;backdrop-filter:blur(10px)}
+.stage{flex:0 0 auto;display:grid;place-items:center;min-width:62px;height:46px;padding:0 10px;border-radius:12px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#2a1a00;font-weight:800;line-height:1.05;text-align:center;box-shadow:0 8px 20px -10px rgba(255,159,28,.9)}
+.stage small{display:block;font-size:10px;font-weight:700;letter-spacing:.12em;opacity:.75}
+.stage b{font-size:19px;font-variant-numeric:tabular-nums}
+.titles{min-width:0;flex:1}
+h1{margin:0;font-size:18px;font-weight:750;letter-spacing:.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hint{margin-top:2px;color:var(--ink3);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hint i{font-style:normal;color:var(--gold)}
+.pills{display:flex;gap:8px;align-items:center;flex:0 0 auto}
+.pill{display:inline-flex;align-items:center;gap:7px;padding:5px 11px;border-radius:999px;border:1px solid var(--line2);background:rgba(255,255,255,.04);color:var(--ink2);font-size:12px;white-space:nowrap}
+.pill .dot{width:8px;height:8px;border-radius:50%;background:var(--ink3)}
+.pill.run .dot{background:var(--ok);box-shadow:0 0 0 4px rgba(52,211,153,.18)}
+.pill.pause .dot{background:var(--warn)}
+.pill.stop{color:#fecaca;border-color:rgba(248,113,113,.45)}.pill.stop .dot{background:var(--bad);box-shadow:0 0 0 4px rgba(248,113,113,.2)}
+/* toolbar */
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 10px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.group{display:flex;align-items:center;gap:6px}
+.sep{width:1px;height:26px;background:var(--line2);margin:0 2px}
+.btn{display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 14px;border-radius:10px;border:1px solid var(--line2);background:rgba(255,255,255,.05);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s,transform .15s}
+.btn:hover{background:rgba(255,255,255,.1);border-color:rgba(148,174,214,.4)}
+.btn:active{transform:translateY(1px)}
+.btn svg{width:15px;height:15px;flex:0 0 15px}
+.btn.primary{background:linear-gradient(135deg,#5b97ff,var(--brand2));border-color:transparent;box-shadow:0 8px 18px -10px rgba(47,107,255,.95)}
+.btn.primary:hover{filter:brightness(1.07)}
+.btn.danger{background:linear-gradient(135deg,#f87171,#dc2626);border-color:transparent;box-shadow:0 8px 18px -10px rgba(220,38,38,.9)}
+.btn.danger.on{background:linear-gradient(135deg,#34d399,#059669)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.switch{display:inline-flex;align-items:center;gap:8px;cursor:pointer;color:var(--ink2);font-size:13px;user-select:none}
+.switch input{appearance:none;-webkit-appearance:none;width:34px;height:20px;border-radius:999px;background:rgba(148,174,214,.28);position:relative;cursor:pointer;transition:background .18s;margin:0}
+.switch input::after{content:"";position:absolute;top:3px;left:3px;width:14px;height:14px;border-radius:50%;background:#fff;transition:transform .18s;box-shadow:0 1px 3px rgba(0,0,0,.35)}
+.switch input:checked{background:linear-gradient(135deg,var(--gold),var(--gold2))}
+.switch input:checked::after{transform:translateX(14px)}
+.switch input:disabled{opacity:.4;cursor:not-allowed}
+.time{display:flex;align-items:center;gap:10px;flex:1 1 220px;min-width:200px;color:var(--ink2);font-size:12px}
+.time output{font-variant-numeric:tabular-nums;color:var(--ink);min-width:86px;text-align:right}
+input[type=range]{-webkit-appearance:none;appearance:none;flex:1;height:6px;border-radius:999px;background:linear-gradient(90deg,var(--brand) var(--p,0%),rgba(148,174,214,.25) var(--p,0%));outline:none;margin:0}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--brand);box-shadow:0 2px 8px rgba(0,0,0,.4);cursor:pointer}
+input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--brand);cursor:pointer}
+input[type=range]:disabled{opacity:.45}
+.final{display:none}
+.seg{display:inline-flex;padding:3px;border-radius:11px;background:rgba(0,0,0,.25);border:1px solid var(--line)}
+.seg button{height:28px;padding:0 12px;border:0;border-radius:8px;background:transparent;color:var(--ink2);cursor:pointer}
+.seg button:hover{color:var(--ink)}
+.seg button.on{background:rgba(76,141,255,.22);color:#fff;box-shadow:inset 0 0 0 1px rgba(76,141,255,.5)}
+/* main */
+main{display:grid;grid-template-columns:minmax(0,1fr) 292px;gap:10px;flex:1;min-height:0}
+.stagebox{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line2);background:#0b1422;box-shadow:0 20px 50px -30px rgba(0,0,0,.9),inset 0 0 0 1px rgba(255,255,255,.02)}
+canvas{display:block;width:100%;height:568px;outline:none;background:#0b1422}
+.legend{position:absolute;left:12px;bottom:12px;display:flex;gap:8px;pointer-events:none}
+.legend span{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:rgba(8,14,26,.62);border:1px solid var(--line);color:var(--ink2);font-size:12px;backdrop-filter:blur(6px)}
+.legend i{width:9px;height:9px;border-radius:3px;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+.mouse{position:absolute;right:12px;bottom:12px;padding:4px 10px;border-radius:999px;background:rgba(8,14,26,.62);border:1px solid var(--line);color:var(--ink3);font-size:11.5px;pointer-events:none;backdrop-filter:blur(6px)}
+.loader{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(600px 300px at 50% 40%,rgba(76,141,255,.16),transparent 70%),#0b1422;transition:opacity .4s}
+.loader.done{opacity:0;pointer-events:none}
+.loader .box{width:min(340px,80%);text-align:center}
+.loader .ttl{font-size:15px;font-weight:650;margin-bottom:12px}
+.bar{height:6px;border-radius:999px;background:rgba(148,174,214,.18);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#5b97ff,#22d3ee);border-radius:999px;transition:width .2s}
+.loader .pct{margin-top:8px;color:var(--ink3);font-size:12px;font-variant-numeric:tabular-nums}
+aside{display:flex;flex-direction:column;gap:10px;min-width:0;max-height:570px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 13px}
+.card h3{margin:0 0 9px;font-size:12px;font-weight:650;letter-spacing:.12em;color:var(--ink3)}
+.focus{display:flex;gap:10px;align-items:center;background:linear-gradient(135deg,rgba(255,195,77,.16),rgba(255,159,28,.06));border-color:rgba(255,195,77,.35)}
+.focus i{flex:0 0 10px;width:10px;height:10px;border-radius:3px;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+.focus div{min-width:0}
+.focus small{display:block;color:#f6d79a;font-size:11.5px;letter-spacing:.08em}
+.focus b{display:block;font-size:14.5px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.tile{padding:8px 10px;border-radius:10px;background:rgba(255,255,255,.035);border:1px solid var(--line)}
+.tile span{display:block;color:var(--ink3);font-size:11.5px}
+.tile b{display:block;margin-top:1px;font-size:18px;font-weight:750;font-variant-numeric:tabular-nums;letter-spacing:-.2px}
+.tile.ok b{color:var(--ok)}.tile.bad b{color:var(--bad)}
+.tile u{text-decoration:none;font-size:12px;color:var(--ink3);font-weight:500;margin-left:2px}
+.chips{display:flex;flex-wrap:wrap;gap:5px;max-height:88px;overflow:auto}
+.chips span{padding:2px 8px;border-radius:999px;background:rgba(255,195,77,.10);border:1px solid rgba(255,195,77,.25);color:#f6d79a;font-size:11.5px;white-space:nowrap}
+.chips .muted{background:rgba(255,255,255,.04);border-color:var(--line);color:var(--ink3)}
+.events{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;max-height:150px;overflow:auto;flex:1}
+.events li{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:start;font-size:12px;color:var(--ink2)}
+.events time{padding:1px 7px;border-radius:6px;background:rgba(76,141,255,.16);color:#bcd3ff;font-variant-numeric:tabular-nums;font-size:11px}
+.events b{color:var(--ink);font-weight:600}
+.events .pass b{color:var(--ok)}.events .rej b{color:var(--bad)}
+.empty{color:var(--ink3);font-size:12px}
+.evcard{flex:1;display:flex;flex-direction:column;min-height:0}
+#status{display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid var(--line);color:var(--ink3);font-size:12.5px}
+#status::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 3px rgba(76,141,255,.2)}
+#status.err{color:#fecaca;border-color:rgba(248,113,113,.4)}#status.err::before{background:var(--bad)}
+::-webkit-scrollbar{width:6px;height:6px}::-webkit-scrollbar-thumb{background:rgba(148,174,214,.3);border-radius:6px}
+body.final-mode canvas{height:508px}body.final-mode aside{max-height:510px}
+@media(max-width:900px){main{grid-template-columns:1fr}aside{max-height:none;display:grid;grid-template-columns:1fr 1fr}canvas{height:460px}.pills .pill.engine{display:none}}
+@media(max-width:560px){aside{grid-template-columns:1fr}.hint{display:none}canvas{height:360px}.mouse{display:none}}
+</style></head><body><div class="app">
+<header>
+ <div class="stage" id="stageBadge"><small>第</small><b id="stageNo">--</b></div>
+ <div class="titles"><h1 id="title">正在读取本节搭建成果</h1><div class="hint">团结引擎实时三维预览 · <i>金色呼吸</i>为本节新增部件</div></div>
+ <div class="pills"><span class="pill engine"><span class="dot" style="background:#5b97ff"></span>Tuanjie 3D</span><span class="pill" id="runPill"><span class="dot"></span><span id="runText">加载中</span></span></div>
+</header>
+<div class="toolbar">
+ <div class="group">
+  <button class="btn primary" id="pause"><svg viewBox="0 0 20 20" fill="currentColor"><rect x="5" y="4" width="3.2" height="12" rx="1"/><rect x="11.8" y="4" width="3.2" height="12" rx="1"/></svg><span>暂停</span></button>
+  <button class="btn" id="reset"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10a6 6 0 1 0 2-4.5"/><path d="M4 3.5V7h3.5"/></svg>从头运行</button>
+ </div>
+ <span class="sep"></span>
+ <label class="switch"><input id="highlight" type="checkbox" checked>高亮本节新增</label>
+ <label class="switch" title="取消后可与前一节对比"><input id="new" type="checkbox" checked>显示本节新增</label>
+ <span class="sep"></span>
+ <label class="time">时间<input id="seek" type="range" min="0" max="24" step=".1" value="0"><output id="clock">0.0 / 0.0 秒</output></label>
+ <button class="btn" id="export"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v9"/><path d="M6 8.5 10 12.5 14 8.5"/><path d="M4 15.5h12"/></svg>导出运行记录</button>
+</div>
+<div class="toolbar final" id="controls">
+ <div class="group"><button class="btn danger" id="estop">急停</button><button class="btn" id="clear">清除堵料</button><button class="btn" id="push">手动推料</button></div>
+ <span class="sep"></span>
+ <div class="seg" id="cams"><button data-camera="1" class="on">整线视角</button><button data-camera="2">检测工位</button><button data-camera="3">推料工位</button><button data-camera="4">滑槽俯视</button></div>
+</div>
+<main>
+ <div class="stagebox">
+  <canvas id="canvas" width="1280" height="760" tabindex="0"></canvas>
+  <div class="legend"><span><i></i>本节新增部件</span></div>
+  <div class="mouse">拖动旋转 · Shift/中键平移 · 滚轮缩放</div>
+  <div class="loader" id="loader"><div class="box"><div class="ttl">正在加载团结三维引擎</div><div class="bar"><i id="bar"></i></div><div class="pct" id="pct">0%</div></div></div>
+ </div>
+ <aside>
+  <div class="card focus"><i></i><div><small>本节重点</small><b id="newLabel">—</b></div></div>
+  <div class="card"><h3>运行数据</h3><div class="tiles" id="stats">
+   <div class="tile"><span>运行时间</span><b id="sTime">0.0<u>秒</u></b></div>
+   <div class="tile"><span>场景部件</span><b id="sParts">—</b></div>
+   <div class="tile"><span>当前工件</span><b id="sProducts">0</b></div>
+   <div class="tile ok"><span>放行收料</span><b id="sPassed">0</b></div>
+   <div class="tile bad"><span>剔除收料</span><b id="sRejected">0</b></div>
+   <div class="tile"><span>运行状态</span><b id="sState" style="font-size:15px">—</b></div>
+  </div></div>
+  <div class="card"><h3>本节部件</h3><div class="chips" id="parts"><span class="muted">读取中…</span></div></div>
+  <div class="card evcard"><h3>运行事件</h3><ul class="events" id="events"><li class="empty">暂无事件</li></ul></div>
+ </aside>
+</main>
+<div id="status">正在加载团结三维引擎…</div>
+</div>
+<script>
+'use strict';let player=null,state=null,spec=null,paused=false,estop=false;const el=id=>document.getElementById(id);
+function setTitle(t){const m=String(t||'').match(/^\s*(\d{1,2})\s*(.*)$/);if(m){el('stageNo').textContent=m[1].padStart(2,'0');el('title').textContent=m[2]||t}else el('title').textContent=t}
+function setRun(s){const p=el('runPill');p.className='pill '+(s.stopped?'stop':s.paused?'pause':'run');el('runText').textContent=s.stopped?'急停 / 堵料':s.paused?'已暂停':'运行中';el('sState').textContent=s.stopped?'急停或堵料':s.paused?'暂停':'运行中';el('sState').style.color=s.stopped?'var(--bad)':s.paused?'var(--warn)':'var(--ok)'}
+function setSeek(t){const s=el('seek'),max=+s.max||1;s.value=t;s.style.setProperty('--p',Math.min(100,t/max*100)+'%');el('clock').textContent=`${(+t).toFixed(1)} / ${max.toFixed(1)} 秒`}
+function renderEvents(list){const ul=el('events');if(!list||!list.length){ul.innerHTML='<li class="empty">暂无事件</li>';return}ul.replaceChildren(...list.slice(-8).reverse().map(e=>{const li=document.createElement('li');const kind=/放行/.test(e.type)?'pass':/剔除/.test(e.type)?'rej':'';if(kind)li.className=kind;const t=document.createElement('time');t.textContent=e.time.toFixed(1)+'s';const d=document.createElement('div');const b=document.createElement('b');b.textContent=`${e.product} ${e.type}`;d.append(b,document.createTextNode(e.detail?'：'+e.detail:''));li.append(t,d);return li}))}
+window.onLessonReport=s=>{state=s;setTitle(s.title);el('newLabel').textContent=s.highlight||'—';el('sTime').innerHTML=`${s.time.toFixed(1)}<u>秒</u>`;el('sParts').textContent=s.visibleParts!=null&&s.visibleParts!==s.parts?`${s.visibleParts}/${s.parts}`:s.parts;el('sProducts').textContent=s.products;el('sPassed').textContent=s.passed;el('sRejected').textContent=s.rejected;setRun(s);renderEvents(s.events);if(!el('seek').disabled)setSeek(s.time);el('status').className='';el('status').textContent=s.stage==11?'完整联动：采用教学规则分拣，不调用任何识别模型。':'阶段预览：仅显示本节及之前已由 Notebook 代码构建的部件。'};
+function send(method,value){if(player)player.SendMessage('LessonPreview',method,value===undefined?'':String(value))}
+function setPause(p){paused=p;el('pause').querySelector('span').textContent=p?'继续':'暂停';el('pause').querySelector('svg').innerHTML=p?'<path d="M6 4.5v11l9-5.5z"/>':'<rect x="5" y="4" width="3.2" height="12" rx="1"/><rect x="11.8" y="4" width="3.2" height="12" rx="1"/>'}
+el('pause').onclick=()=>{setPause(!paused);send('Pause',paused)};el('reset').onclick=()=>{send('ResetView');setPause(false)};
+el('highlight').onchange=()=>send('Highlight',el('highlight').checked);el('new').onchange=()=>send('ShowNew',el('new').checked);el('seek').oninput=()=>{setSeek(el('seek').value);send('Seek',el('seek').value)};
+el('estop').onclick=()=>{estop=!estop;send('Emergency',estop);el('estop').textContent=estop?'解除急停':'急停';el('estop').classList.toggle('on',estop)};el('clear').onclick=()=>send('ClearFault');el('push').onclick=()=>send('Push');
+document.querySelectorAll('[data-camera]').forEach(b=>b.onclick=()=>{send('CameraPreset',b.dataset.camera);document.querySelectorAll('[data-camera]').forEach(x=>x.classList.toggle('on',x===b))});
+el('export').onclick=()=>{if(!state)return;let url=URL.createObjectURL(new Blob([JSON.stringify({scene:spec,state},null,2)],{type:'application/json'}));let a=document.createElement('a');a.href=url;a.download='产线阶段运行记录.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)};
+el('canvas').addEventListener('contextmenu',e=>e.preventDefault());
+async function start(){let id=new URL(location.href).searchParams.get('scene')||'example-11';if(!/^[a-zA-Z0-9-]{1,80}$/.test(id))throw Error('场景标识无效');const response=await fetch('scenes/'+id+'.json',{cache:'no-store'});if(!response.ok)throw Error('无法读取Notebook搭建结果');spec=await response.json();setTitle(spec.title);el('newLabel').textContent=spec.highlight||'—';el('sParts').textContent=spec.parts.length;
+const own=spec.parts.filter(p=>p.group===spec.highlight).map(p=>p.id);el('parts').replaceChildren(...(own.length?own:['前面各节部件整线联动']).map(t=>{const s=document.createElement('span');s.textContent=t;if(!own.length)s.className='muted';return s}));
+if(spec.stage==11){document.body.classList.add('final-mode');el('controls').style.display='flex';el('seek').disabled=true;el('new').disabled=true;el('highlight').disabled=true;el('clock').textContent='实时联动'}el('seek').max=spec.frames[spec.frames.length-1].t;if(spec.stage!=11)setSeek(0);
+let m=await(await fetch('web-assets.json')).json();let script=document.createElement('script');script.src=m.loader;await new Promise((ok,no)=>{script.onload=ok;script.onerror=no;document.head.append(script)});
+player=await createUnityInstance(el('canvas'),{dataUrl:m.data,frameworkUrl:m.framework,codeUrl:m.wasm,companyName:'Diantuo Education',productName:'分步搭建产线',productVersion:'2'},p=>{const v=Math.round(p*100);el('bar').style.width=v+'%';el('pct').textContent=v+'%';el('status').textContent=`三维引擎加载 ${v}%`});
+el('loader').classList.add('done');send('LoadScene',JSON.stringify(spec));}
+start().catch(e=>{el('status').textContent='预览失败：'+e.message;el('status').className='err';el('loader').querySelector('.ttl').textContent='预览加载失败';console.error(e)});
+</script></body></html>

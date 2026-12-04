@@ -1,0 +1,121 @@
+{
+  "task": "detection",
+  "source": "gpu-smoke.avi",
+  "fps": 5.0,
+  "processed": 3,
+  "frames": [
+    {
+      "task": "detection",
+      "width": 640,
+      "height": 480,
+      "device": "cuda:0",
+      "runtime": "TensorRT",
+      "cpu_fallback": false,
+      "detections": [
+        {
+          "class_id": 0,
+          "score": 0.9214903712272644,
+          "box": [
+            33.06929016113281,
+            81.29277038574219,
+            164.9307098388672,
+            471.8947296142578
+          ]
+        },
+        {
+          "class_id": 0,
+          "score": 0.84987473487854,
+          "box": [
+            433.0699157714844,
+            19.895477294921875,
+            639.3050994873047,
+            470.3545227050781
+          ]
+        }
+      ],
+      "elapsed_ms": 30.94,
+      "output": "gpu-video-detection/frame-000000.jpg",
+      "frame": 0,
+      "time_ms": 0.0
+    },
+    {
+      "task": "detection",
+      "width": 640,
+      "height": 480,
+      "device": "cuda:0",
+      "runtime": "TensorRT",
+      "cpu_fallback": false,
+      "detections": [
+        {
+          "class_id": 0,
+          "score": 0.9224987626075745,
+          "box": [
+            32.832366943359375,
+            80.77032470703125,
+            163.66763305664062,
+            472.13592529296875
+          ]
+        },
+        {
+          "class_id": 0,
+          "score": 0.8633921146392822,
+          "box": [
+            435.92877197265625,
+            19.928024291992188,
+            639.1649475097656,
+            466.0094757080078
+          ]
+        }
+      ],
+      "elapsed_ms": 31.05,
+      "output": "gpu-video-detection/frame-000001.jpg",
+      "frame": 1,
+      "time_ms": 200.0
+    },
+    {
+      "task": "detection",
+      "width": 640,
+      "height": 480,
+      "device": "cuda:0",
+      "runtime": "TensorRT",
+      "cpu_fallback": false,
+      "detections": [
+        {
+          "class_id": 0,
+          "score": 0.9255172610282898,
+          "box": [
+            33.02705383300781,
+            80.44850158691406,
+            163.0979461669922,
+            474.11399841308594
+          ]
+        },
+        {
+          "class_id": 0,
+          "score": 0.880289614200592,
+          "box": [
+            435.072021484375,
+            20.773818969726562,
+            639.302978515625,
+            468.60118103027344
+          ]
+        },
+        {
+          "class_id": 56,
+          "score": 0.4641653895378113,
+          "box": [
+            433.0552062988281,
+            275.23760986328125,
+            509.01512908935547,
+            466.3874206542969
+          ]
+        }
+      ],
+      "elapsed_ms": 45.37,
+      "output": "gpu-video-detection/frame-000002.jpg",
+      "frame": 2,
+      "time_ms": 400.0
+    }
+  ],
+  "classification_scope": "frame-wise object classification; not temporal action recognition"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "sdk_photo": {
+    "output": "/home/nvidia/ai-course/backend/runs/a7f5825976bf41dca78135056469d295/camera.jpg",
+    "source": "modified_camera_sdk",
+    "depth_mode": "640x480@30"
+  },
+  "image_shape": [
+    480,
+    640,
+    3
+  ],
+  "legacy_browser_camera_calls": 0,
+  "job_id": "a7f5825976bf41dca78135056469d295"
+}

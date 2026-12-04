@@ -1,0 +1,24 @@
+微课视频平台接入完成（2026-12-01）
+
+访问：http://192.168.1.105:8777/courses
+入口：课程总览九张任务卡片各一个“微课视频”按钮；/training/01至09页面的任务标题区各一个对应入口。
+样式：沿用平台主题变量、字体、蓝色按钮、浅色面板与圆角；弹窗观看，支持原生全屏、进度拖动、分段跳转及下载。
+打开弹窗先准备视频，由用户点击播放。关闭、Esc或点击外部遮罩时暂停并清除资源，返回原按钮焦点。
+
+存储与服务：
+九个MP4、封面、目录及播放器文件位于/var/www/ai-course/microcourses/v1。
+访问前缀/course-assets/microcourses/v1/由Nginx静态服务，支持HTTP字节范围请求；无需外网。
+页面只新增样式和脚本引用，未改现有Notebook启动逻辑。仅重载Nginx。
+
+验证：
+1. 九个总览按钮逐个核对标题和视频来源，实际播放、段落跳转、关闭停止与焦点恢复通过。
+2. 九个任务详情页的按钮与对应视频匹配，108个Notebook小节链接保留。
+3. 九个视频在局域网和localhost的Range请求返回206，HTTP长度和首部字节与本地文件一致。
+4. 手机390像素宽度无横向溢出，弹窗与章节导航可用。
+5. 模拟视频404后正确显示错误，恢复资源后可重试；页面无JavaScript异常。
+
+最新部署备份：/home/nvidia/ai-course/.course-backups/microcourses-20261201-120726
+首次接入备份：/home/nvidia/ai-course/.course-backups/microcourses-20261201-120356
+当前任务目录包含完整media-payload.zip及部署、验证脚本，认证信息不在脚本中保存。
+远端部署资料：/home/nvidia/ai-course/backend/microcourses-20261201
+截图：overview-with-videos.png、task05-with-video-button.png、overview-task05-player.png及mobile-task05-player.png。

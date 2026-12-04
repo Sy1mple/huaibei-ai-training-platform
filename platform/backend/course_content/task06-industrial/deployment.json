@@ -1,0 +1,9 @@
+{
+  "status": "deployed",
+  "backup": "/home/nvidia/ai-course/backups/task06-07-20261201-092937",
+  "tasks": {
+    "6": 10,
+    "7": 11
+  },
+  "cells": 483
+}

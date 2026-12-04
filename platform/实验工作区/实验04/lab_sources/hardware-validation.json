@@ -1,0 +1,111 @@
+{
+  "captured_at": "2026-11-30T17:57:56+0800",
+  "source": "real hardware",
+  "devices": {
+    "cameras": [
+      "/dev/video1",
+      "/dev/video0"
+    ],
+    "serial": [
+      "/dev/serial/by-id/usb-EII_ListenGo_Circular_6-Microphone_2c000c70f5c18581911-if03",
+      "/dev/serial/by-id/usb-WCH.CN_USB_Single_Serial_0004-if00"
+    ]
+  },
+  "checks": {
+    "rgb": {
+      "status": "passed",
+      "details": {
+        "output": "/home/nvidia/ai-course/backend/runs/4bfe5a446d994861894de671157ebb39/camera.jpg"
+      }
+    },
+    "depth": {
+      "status": "passed",
+      "details": {
+        "file": "/home/nvidia/ai-course/backend/runs/2d237afac87d418f9cdd32e6adb2ada2/depth.npy",
+        "width": 640,
+        "height": 400,
+        "mm_per_unit": 1.0,
+        "valid_ratio": 0.7344375,
+        "source": "Orbbec real depth"
+      }
+    },
+    "audio": {
+      "status": "passed",
+      "details": {
+        "rate": 16000,
+        "channels": 1,
+        "sample_width": 2,
+        "frames": 48000,
+        "file": "/home/nvidia/ai-course/backend/runs/9b5d9060106740529820ff03a3a39f95/capture.wav",
+        "duration": 3.0,
+        "peak": 1280,
+        "rms": 6.74,
+        "dbfs": -73.73,
+        "nonzero_samples": 17755,
+        "clipped_samples": 0
+      }
+    },
+    "wake": {
+      "status": "not_observed",
+      "details": {
+        "port": "/dev/serial/by-id/usb-WCH.CN_USB_Single_Serial_0004-if00",
+        "opened": true,
+        "bytes_received": 455,
+        "sample_hex": "5b31313539312e3639393035305d2073797372713a205379735271203a2048454c50203a206c6f676c6576656c28302d3929207265626f6f7428622920637261",
+        "frames": [
+          {
+            "command": 1,
+            "message_id": 23154,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 23155,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 23156,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 23157,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 23158,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 23159,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 23160,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 23161,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          }
+        ],
+        "status": "data_received",
+        "detected": false,
+        "wake_word": "小微小微"
+      }
+    }
+  }
+}

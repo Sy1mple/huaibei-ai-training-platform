@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "configured_session": {
+    "sessionId": "notebook-embed-validation",
+    "modelConnected": false,
+    "sourceProject": "KiskuAryan/DigitalTwinUnity"
+  }
+}

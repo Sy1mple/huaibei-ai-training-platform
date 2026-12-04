@@ -1,0 +1,42 @@
+{
+  "source": "uploaded_image",
+  "count": 1,
+  "frames": [
+    {
+      "has_depth": false,
+      "alignment": "not_applicable",
+      "scale_mm": null,
+      "width": 640,
+      "height": 480,
+      "hardware_sync": false,
+      "temporal_status": "not_applicable",
+      "distance_allowed": false,
+      "host_gap_ms": null,
+      "timestamps": {
+        "depth_host_us": 0,
+        "color_host_us": 0
+      },
+      "rgb_intrinsic": {},
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 0,
+      "file": "frame-0000.npz",
+      "source": "uploaded_image",
+      "valid_ratio": 0.0,
+      "sha256": "c0afc6c8d7d7be862130263f3122d0f7f9964baee6e2ee994b218c1af99835f5"
+    }
+  ],
+  "mode": "not_applicable",
+  "sdk_depth_mode": null,
+  "depth_fps_measured": null,
+  "compatibility_resample": false,
+  "has_depth": false
+}

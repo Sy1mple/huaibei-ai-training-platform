@@ -1,0 +1,107 @@
+{
+  "status": "passed",
+  "kernel": "python3",
+  "chapters": [
+    {
+      "index": 0,
+      "notebook": "06_00_产品质检需求与合格标准.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 3.34
+    },
+    {
+      "index": 1,
+      "notebook": "06_01_产品缺陷数据集与标注.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 2.14
+    },
+    {
+      "index": 2,
+      "notebook": "06_02_产品定位与检测区域提取.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 2.12
+    },
+    {
+      "index": 3,
+      "notebook": "06_03_产品外观异常检测.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 2.54
+    },
+    {
+      "index": 4,
+      "notebook": "06_04_缺陷区域分割与面积统计.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 2.77
+    },
+    {
+      "index": 5,
+      "notebook": "06_05_合格判定与验证集调参.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 9.85
+    },
+    {
+      "index": 6,
+      "notebook": "06_06_连续产品检测与结果统计.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 3.13
+    },
+    {
+      "index": 7,
+      "notebook": "06_07_质检误检漏检与分割评估.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 3.62
+    },
+    {
+      "index": 8,
+      "notebook": "06_08_质检语音查询与结果播报.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 2.94
+    },
+    {
+      "index": 9,
+      "notebook": "06_09_产品质量检测系统综合搭建.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 4.03
+    }
+  ],
+  "chapters_executed": 10
+}

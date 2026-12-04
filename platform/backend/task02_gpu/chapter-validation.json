@@ -1,0 +1,121 @@
+[
+  {
+    "index": 0,
+    "id": "environment",
+    "status": "passed",
+    "seconds": 4.82,
+    "file": "02_00_GPU 环境、设备与可复现记录.ipynb"
+  },
+  {
+    "index": 1,
+    "id": "tensors",
+    "status": "passed",
+    "seconds": 4.73,
+    "file": "02_01_GPU 张量、广播与数据类型.ipynb"
+  },
+  {
+    "index": 2,
+    "id": "memory",
+    "status": "passed",
+    "seconds": 4.77,
+    "file": "02_02_数据搬运、显存与连续存储.ipynb"
+  },
+  {
+    "index": 3,
+    "id": "autograd",
+    "status": "passed",
+    "seconds": 4.38,
+    "file": "02_03_自动求导与梯度检查.ipynb"
+  },
+  {
+    "index": 4,
+    "id": "vectorization",
+    "status": "passed",
+    "seconds": 4.73,
+    "file": "02_04_GPU 编程：循环改为批量算子.ipynb"
+  },
+  {
+    "index": 5,
+    "id": "training",
+    "status": "passed",
+    "seconds": 7.56,
+    "file": "02_05_GPU 网络训练、独立验证与检查点.ipynb"
+  },
+  {
+    "index": 6,
+    "id": "pylayer",
+    "status": "passed",
+    "seconds": 4.59,
+    "file": "02_06_自定义自动求导：GPU Swish 算子.ipynb"
+  },
+  {
+    "index": 7,
+    "id": "accumulation",
+    "status": "passed",
+    "seconds": 4.82,
+    "file": "02_07_梯度累积与有效批大小.ipynb"
+  },
+  {
+    "index": 8,
+    "id": "amp",
+    "status": "passed",
+    "seconds": 5.71,
+    "file": "02_08_自动混合精度 AMP 与梯度缩放.ipynb"
+  },
+  {
+    "index": 9,
+    "id": "precision",
+    "status": "passed",
+    "seconds": 5.08,
+    "file": "02_09_FP32-FP16 矩阵乘：速度、误差和显存.ipynb"
+  },
+  {
+    "index": 10,
+    "id": "cuda-op",
+    "status": "passed",
+    "seconds": 8.05,
+    "file": "02_10_CUDA 算子编程：融合前向、反向与注册.ipynb"
+  },
+  {
+    "index": 11,
+    "id": "fusion-benchmark",
+    "status": "passed",
+    "seconds": 8.36,
+    "file": "02_11_算子融合优化：先正确，再比较性能.ipynb"
+  },
+  {
+    "index": 12,
+    "id": "conv-bn",
+    "status": "passed",
+    "seconds": 4.94,
+    "file": "02_12_推理优化：Conv-BatchNorm 参数融合.ipynb"
+  },
+  {
+    "index": 13,
+    "id": "static-export",
+    "status": "passed",
+    "seconds": 4.79,
+    "file": "02_13_动态图、静态导出与GPU重载.ipynb"
+  },
+  {
+    "index": 14,
+    "id": "profiling",
+    "status": "passed",
+    "seconds": 4.5,
+    "file": "02_14_CUDA 事件与算子耗时分析.ipynb"
+  },
+  {
+    "index": 15,
+    "id": "deployment",
+    "status": "passed",
+    "seconds": 5.13,
+    "file": "02_15_批大小调优、预训练部署与离线并行.ipynb"
+  },
+  {
+    "index": 16,
+    "id": "challenge-report",
+    "status": "passed",
+    "seconds": 4.55,
+    "file": "02_16_独立挑战、优化结论与实验报告.ipynb"
+  }
+]

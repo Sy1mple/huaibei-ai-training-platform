@@ -1,0 +1,156 @@
+/* Training detail pages (/training/NN). Builds on the .portal layout in courses.css. */
+.training .sidenav .nav-back{margin-bottom:10px;color:var(--brand);font-weight:600}
+.training .sidenav .nav-back:hover{background:var(--brand-soft)}
+.crumbs{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--ink3);margin-bottom:14px}
+.crumbs a:hover{color:var(--brand)}
+.crumbs b{color:var(--ink2);font-weight:500}
+.status-dot.down{background:#e5534b;box-shadow:0 0 0 3px #e5534b33}
+.status-dot.wait{background:#d9a21b;box-shadow:0 0 0 3px #d9a21b33}
+
+.task-head{display:flex;justify-content:space-between;gap:24px;align-items:flex-start;padding:22px 24px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.task-head-main{min-width:0}
+.task-meta{display:flex;gap:10px;align-items:center;margin-bottom:10px}
+.task-head h1{font-size:24px;font-weight:700;letter-spacing:-.2px}
+.task-goal{margin-top:6px;color:var(--ink2);max-width:760px}
+.task-head .skills{margin-bottom:0}
+.task-head-side{flex:0 0 200px;display:flex;flex-direction:column;gap:6px;text-align:center}
+.task-head-side .go{margin-top:0;height:44px;font-size:15px}
+.task-head-side small{color:var(--ink3);font-size:12px}
+
+.task-info{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0 18px}
+.task-info>div{padding:16px 20px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.task-info h2{font-size:14px;font-weight:650;margin-bottom:6px}
+.task-info h2:not(:first-child){margin-top:12px}
+.task-info ol{margin:0;padding-left:20px;color:var(--ink2);font-size:14px;line-height:1.85}
+.task-info p{color:var(--ink2);font-size:14px}
+.task-info .sections{list-style:none;padding:0}
+.task-info .sections li{padding-left:0}
+
+.tabs{position:sticky;top:64px;z-index:9;display:flex;gap:4px;overflow-x:auto;padding:8px 0 0;background:var(--bg);border-bottom:1px solid var(--line);scrollbar-width:thin}
+.tabs button{flex:0 0 auto;border:0;background:transparent;padding:10px 14px;font-size:14px;color:var(--ink2);cursor:pointer;border-bottom:3px solid transparent;border-radius:6px 6px 0 0}
+.tabs button:hover{color:var(--ink);background:#eaf0fa}
+.tabs button[aria-selected=true]{color:var(--brand-d);border-bottom-color:var(--brand);font-weight:650}
+.tabs button .step{display:inline-grid;place-items:center;width:20px;height:20px;margin-right:6px;border-radius:50%;background:#e8edf5;font-size:11px;color:var(--ink3)}
+.tabs button[aria-selected=true] .step{background:var(--brand);color:#fff}
+
+.panel{padding:18px 0 32px}
+.panel-intro{margin-bottom:14px;color:var(--ink2);max-width:860px}
+.panel-intro b{color:var(--ink)}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+.box h3{font-size:15px;font-weight:650;margin-bottom:4px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.box .sub{color:var(--ink3);font-size:13px;margin-bottom:12px}
+.badge{font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;background:#e7f6ee;color:#17734a}
+.badge.nb{background:#fff3df;color:#9a5b08}
+.badge.api{background:var(--brand-soft);color:var(--brand-d)}
+
+.controls{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:flex-end;margin-bottom:12px}
+.field{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--ink2)}
+.field input,.field select,.field textarea{font:inherit;font-size:14px;padding:7px 10px;border:1px solid #cfd8e6;border-radius:8px;background:#fff;color:var(--ink)}
+.field input[type=number]{width:96px}
+.field textarea{width:min(520px,100%);min-height:70px;resize:vertical}
+.field input[type=file]{padding:6px;max-width:300px}
+.seg{display:inline-flex;border:1px solid #cfd8e6;border-radius:8px;overflow:hidden}
+.seg button{border:0;background:#fff;padding:7px 12px;font-size:13px;color:var(--ink2);cursor:pointer;border-right:1px solid #e3e8f0}
+.seg button:last-child{border-right:0}
+.seg button.on{background:var(--brand);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 16px;border-radius:8px;border:1px solid var(--brand);background:var(--brand);color:#fff;font-size:14px;font-weight:600;cursor:pointer}
+.btn:hover{background:var(--brand-d)}
+.btn.ghost{background:#fff;color:var(--brand-d)}
+.btn.ghost:hover{background:var(--brand-soft)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+
+.status{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink2);min-height:22px;margin:4px 0 10px}
+.status::before{content:"";width:8px;height:8px;border-radius:50%;background:#c3cbd8}
+.status.queued::before{background:#d9a21b}
+.status.running::before{background:var(--brand);animation:pulse 1s infinite}
+.status.completed::before{background:#24a865}
+.status.failed{color:#b4332b}.status.failed::before{background:#e5534b}
+@keyframes pulse{50%{opacity:.3}}
+
+.result{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.result figure{margin:0;background:#f6f8fb;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.result figure img,.result figure video{display:block;width:100%;max-height:420px;object-fit:contain;background:#0f1c30}
+.result figcaption{padding:6px 10px;font-size:12px;color:var(--ink3);display:flex;justify-content:space-between;gap:8px}
+.result figcaption a{color:var(--brand)}
+.kv{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-size:14px;align-content:start}
+.kv dt{color:var(--ink3)}
+.kv dd{margin:0;color:var(--ink);word-break:break-all}
+.table-wrap{overflow-x:auto}
+table.data{border-collapse:collapse;width:100%;font-size:13px}
+table.data th,table.data td{text-align:left;padding:6px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+table.data th{color:var(--ink3);font-weight:600;background:#f6f8fb}
+.list{margin:0;padding-left:20px;line-height:1.9}
+.frames{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.frames figure{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#f6f8fb}
+.frames img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#0f1c30}
+.frames figcaption{font-size:12px;padding:4px 8px;color:var(--ink2)}
+details.raw{margin-top:10px;font-size:13px}
+details.raw summary{cursor:pointer;color:var(--ink3)}
+details.raw pre{max-height:320px;overflow:auto;background:#0f1c30;color:#cfe0ff;padding:12px;border-radius:8px;font-size:12px}
+.note{font-size:13px;color:#8a5a12;background:#fff8ea;border:1px solid #f3e0b8;border-radius:8px;padding:8px 12px;margin-top:10px}
+.empty{color:var(--ink3);font-size:14px}
+
+.nb-card{display:flex;justify-content:space-between;gap:18px;align-items:center;border-left:4px solid #e3a33a}
+.nb-card ul{margin:8px 0 0;padding-left:20px;color:var(--ink2);font-size:14px;line-height:1.8}
+.nb-card .btn{flex:0 0 auto;text-decoration:none}
+
+.go-float{display:none}
+@media(max-width:900px){
+  .task-head{flex-direction:column}
+  .task-head-side{flex-basis:auto;width:100%}
+  .task-info{grid-template-columns:1fr}
+  .tabs{top:56px}
+  .nb-card{flex-direction:column;align-items:flex-start}
+}
+@media(max-width:640px){
+  .task-head{padding:18px}
+  .task-head h1{font-size:20px}
+  .go-float{display:block;position:fixed;left:16px;right:16px;bottom:14px;z-index:40}
+  .go-float .go{height:46px;box-shadow:0 6px 18px #1d4fb855}
+  .panel{padding-bottom:80px}
+}
+.nb-card .nb-hint{margin:8px 0 0}
+.tabs button{white-space:nowrap}
+.live-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(260px,1fr);gap:16px;align-items:start}
+.live-view{margin:0;background:#0f1c30;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.live-view img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#0f1c30}
+.live-view figcaption{display:flex;gap:10px;align-items:center;padding:6px 10px;font-size:12px;color:#c9d5e8}
+.live-dot{display:inline-flex;align-items:center;gap:6px;color:#ff8a80;font-weight:600}
+.live-dot::before{content:"";width:8px;height:8px;border-radius:50%;background:#ff5a4f;animation:pulse 1s infinite}
+.live-side{display:flex;flex-direction:column;gap:12px;min-width:0}
+.live-side .table-wrap{max-height:260px;overflow:auto}
+@media(max-width:1100px){.live-grid{grid-template-columns:minmax(0,1fr)}}
+/* task 2 v3 chapters */
+.chapter h3{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.chapter .ch-no{display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 6px;border-radius:8px;background:var(--brand-soft);color:var(--brand-d);font-size:13px;font-weight:700}
+.chapter .ch-kv{grid-template-columns:4.5em 1fr;gap:6px 14px;line-height:1.7}
+.chapter .ch-kv dt{font-weight:600}
+.chapter .ch-cell{margin:8px 0 0;font-family:ui-monospace,Consolas,monospace;font-size:12px}
+.chapter .ref{margin-top:14px;padding:14px 16px;border:1px dashed #cfd8e6;border-radius:10px;background:#f8fafc}
+.chapter .ref-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.chapter .ref-head small{color:var(--ink3);font-size:12px}
+.timing{margin-top:10px}
+.timing-head{display:flex;gap:12px;align-items:baseline;font-size:14px;color:var(--ink2)}
+.timing-head b{color:var(--ink)}
+.timing .raw{margin-top:4px}
+.spark{display:block;width:min(320px,100%);height:64px;margin:10px 0 4px}
+.spark polyline{fill:none;stroke:var(--brand);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.toc{columns:2;column-gap:28px}
+@media (max-width:700px){.toc{columns:1}.chapter .ch-kv{grid-template-columns:1fr}.chapter .ch-kv dd{margin-bottom:6px}}
+.ch-launch{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.ch-launch-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.ch-launch .go{font-size:14px}
+.ch-meta{font-size:13px;color:var(--ink3)}
+.pill{font-size:12px;padding:2px 10px;border-radius:999px;background:#eef1f6;color:var(--ink2)}
+.pill.ok{background:#e7f6ee;color:#17734a}
+.pill.bad{background:#fdecec;color:#b42318}
+.ch-launch .note{margin:10px 0 0}
+.ch-launch .ch-cell{margin-top:6px}
+.toc-table td:first-child{font-variant-numeric:tabular-nums;color:var(--ink3)}
+/* Task overview: the whole task's introduction, shown above the 小节 list */
+.task-overview{margin:16px 0 22px}
+.overview-title{font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--ink3);margin:0 0 8px}
+.task-overview .task-info{margin:0}
+.overview-chapters-note{display:none;color:var(--ink2);font-size:14px;margin:0}
+.has-chapter-catalog .task-overview #task-chapters{display:none}
+.has-chapter-catalog .task-overview .overview-chapters-note{display:block}

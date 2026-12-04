@@ -1,0 +1,112 @@
+.ticket-form,
+.ticket-capture {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: end;
+  margin: 14px 0;
+}
+
+.ticket-form label,
+.ticket-file {
+  display: grid;
+  gap: 6px;
+  color: #526785;
+  font-size: 12px;
+}
+
+.ticket-form input,
+.ticket-form select,
+.ticket-file input {
+  max-width: 100%;
+  min-height: 36px;
+  padding: 7px 8px;
+  border: 1px solid #dce4ef;
+  border-radius: 5px;
+  color: #354862;
+  background: white;
+  font-size: 12px;
+}
+
+.ticket-form input[name="attempts"] { width: 110px; }
+.ticket-form input[name="code"] { width: 175px; }
+.ticket-file input { width: 210px; }
+.ticket-filters { margin-top: 22px; }
+.ticket-section-title { margin: 20px 0 8px; font-size: 14px; }
+.ticket-table { min-width: 485px; }
+
+.ticket-table td small {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.ticket-code {
+  font-family: Consolas, "Courier New", monospace;
+  overflow-wrap: anywhere;
+}
+
+.qr-card {
+  display: grid;
+  grid-template-columns: 144px minmax(0, 1fr);
+  gap: 20px;
+  align-items: center;
+  margin: 14px 0;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: #f7faff;
+}
+
+.qr-card canvas {
+  display: block;
+  width: 144px;
+  aspect-ratio: 1;
+  border: 1px solid #e0e7f3;
+  border-radius: 5px;
+  background: #fff;
+  image-rendering: pixelated;
+}
+
+.qr-card span,
+.qr-card strong { display: block; margin-bottom: 8px; }
+.qr-card span { color: var(--muted); font-size: 12px; }
+.qr-card strong { color: #284163; font-size: 16px; margin-bottom: 12px; }
+
+.ticket-receipt {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #f6f9ff;
+  margin: 12px 0;
+  font-size: 12px;
+  color: #466080;
+}
+
+.ticket-receipt strong { font-size: 13px; color: #264166; }
+.ticket-receipt small { display: block; flex-basis: 100%; }
+.ticket-preview { display: block; max-width: min(225px, 100%); max-height: 180px; border: 1px solid var(--line); border-radius: 5px; }
+
+.camera-panel {
+  margin: 14px 0;
+  max-width: 560px;
+}
+
+.camera-panel video {
+  display: block;
+  width: 100%;
+  max-height: 380px;
+  border-radius: 6px;
+  background: #263547;
+}
+
+@media (max-width: 520px) {
+  .qr-card { grid-template-columns: 108px minmax(0, 1fr); gap: 12px; }
+  .qr-card canvas { width: 108px; }
+  .qr-card strong { font-size: 13px; }
+}

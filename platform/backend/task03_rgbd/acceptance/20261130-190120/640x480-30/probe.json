@@ -1,0 +1,60 @@
+{
+  "mode": "640x480@30",
+  "folder": "/home/nvidia/ai-course/backend/task03_rgbd/acceptance/20261130-190120/640x480-30",
+  "fps": 29.053950544893635,
+  "compatibility": true,
+  "objects": [
+    {
+      "class_id": 0,
+      "score": 0.720184862613678,
+      "box": [
+        234.51681518554688,
+        1.8885002136230469,
+        446.92848205566406,
+        103.70524978637695
+      ],
+      "label": "person",
+      "distance": {
+        "valid_pixels": 0,
+        "region_pixels": 7620,
+        "valid_ratio": 0.0,
+        "z_m": null,
+        "spread_m": null,
+        "unit": "m",
+        "metric": "optical_axis_Z",
+        "temporal_status": "unverified",
+        "status": "unverified_timing"
+      }
+    }
+  ],
+  "roi": {
+    "valid_pixels": 0,
+    "region_pixels": 307200,
+    "valid_ratio": 0.0,
+    "z_m": null,
+    "spread_m": null,
+    "unit": "m",
+    "metric": "optical_axis_Z",
+    "temporal_status": "unverified",
+    "status": "unverified_timing"
+  },
+  "classification": {
+    "top5": [
+      "mouse",
+      "pool table",
+      "car mirror",
+      "barbell",
+      "seat belt"
+    ]
+  },
+  "segmentation": {
+    "foreground_ratio": 0.152041015625
+  },
+  "face": {
+    "faces": []
+  },
+  "pose": {
+    "person_count": 1,
+    "poses": 1
+  }
+}

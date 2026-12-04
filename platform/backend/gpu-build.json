@@ -1,0 +1,18 @@
+[
+  {
+    "id": "person",
+    "engine": "/home/nvidia/ai-course/backend/models/person/person_detection_mediapipe_2023mar.engine",
+    "source_sha256": "47fd5599d6fa17608f03e0eb0ae230baa6e597d7e8a2c8199fe00abea55a701f",
+    "engine_sha256": "84aa0e2b48bb01a83d71f35a352c07a449c944be4c5af3e77c36b56c39894d60",
+    "runtime": "TensorRT 10.3.0",
+    "device": "cuda:0"
+  },
+  {
+    "id": "pose",
+    "engine": "/home/nvidia/ai-course/backend/models/pose/pose_estimation_mediapipe_2023mar.engine",
+    "source_sha256": "9d89c599319a18fb7d2e28451a883476164543182bafca5f09eb2cf767ed2f3f",
+    "engine_sha256": "c1af890ff72cca373e1125c3c4debf52d8129ab9dd3c25edc83eec09729e5d4a",
+    "runtime": "TensorRT 10.3.0",
+    "device": "cuda:0"
+  }
+]

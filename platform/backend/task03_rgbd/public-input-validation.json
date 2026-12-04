@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "notebooks": 14,
+  "source": "TUM RGB-D freiburg3_sitting_static",
+  "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+  "local_camera_access_on_sample": 0,
+  "mode_switch_clear": [
+    "text",
+    "preview_image",
+    "download_link"
+  ],
+  "rerun": "old widget closed",
+  "auto_preview": false,
+  "sequence_frames": 24
+}

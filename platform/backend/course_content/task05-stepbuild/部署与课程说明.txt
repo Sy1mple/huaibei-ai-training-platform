@@ -1,0 +1,52 @@
+实训5：参照DigitalTwinUnity源码逐步搭建产线（6.0-stepbuild）
+
+课程：http://192.168.1.105:8777/training/05
+最后一节完整中文预览：http://192.168.1.105:8777/course-assets/task05-stepbuild/lesson.html?scene=example-11
+第一节空场地预览：http://192.168.1.105:8777/course-assets/task05-stepbuild/lesson.html?scene=example-00
+
+本次课程结构：
+00 创建场地与三维坐标
+01 搭建机架与支腿
+02 铺设带面滚筒与护栏
+03 创建工件与上料位置
+04 编写输送运动
+05 安装光电传感器
+06 搭建检测龙门
+07 搭建并单独测试气缸
+08 搭建滑槽与收料箱
+09 编写教学分拣规则
+10 单独验证急停与联锁
+11 整线组装与联动验收
+
+12份自包含Notebook，共467个单元格；每节有上游方法、实际构建代码、当前阶段预览、修改实验、独立函数和报告。
+每份Notebook从parts=[]开始，逐段执行前面已完成的构建函数，再增加当前函数。
+Notebook代码实际生成场景部件列表、坐标、尺寸和材质，团结引擎只是渲染这些数据。
+不是每节提前加载完整场景后隐藏几个部件。当前阶段不生成未来阶段的部件。
+每阶段部件数：27、58、87、88、92、95、100、104、113、114、121、121。
+第03节增加工件实例，第04节开始运动；第09节单独验证规则，第10节单独验证联锁。
+第11节绑定前面实际构建的部件，复用GitHub原项目的输送、传感器、气缸与滑槽控制逻辑，才进行整线联动。
+
+不使用、不依赖实训3模型。不保留“等待接入实训3”的课程流程。
+当前采用学生可阅读、可修改的尺寸与表面状态教学规则，不宣称图像识别结果。
+所有可见预览按钮、状态、计数、事件、工位控制均为中文。引擎启动品牌标识由团结引擎自身控制。
+新增部件高亮、自动工位聚焦、右侧部件列表，以及“显示本节新增”开关用于与前节对比。
+完整联动预览拉近镜头，可切换整线、检测、推料和滑槽视角，支持暂停、急停、恢复、手动推料与事件导出。
+
+源码来源：KiskuAryan/DigitalTwinUnity，MIT许可证保留。
+原始版本：0bb5f42d2bf9ac5a02bbdbf0893d0837629c3fa0。
+源代码：课程升级-v3/task05-stepbuild；开发板实验区lab_sources/stepbuild-source。
+已执行团结引擎2022.3.62t19真实WebGL构建，不是Canvas模拟三维。
+控制逻辑使用原项目运动学和脚本滑槽流程，不宣称实体机械或精确接触力学验收。
+
+测试证据：
+1. test_construction.py：6项测试通过，覆盖阶段递增、未来工位缺席、尺寸编辑、规则、急停冻结及Python源编译。
+2. preview-validation.json：从开发板加载实际WebGL，12阶段计数、前后对比与完整放行/剔除/暂停/急停测试通过。
+3. notebook-validation.json：12/12 Notebook在开发板独立内核执行通过；报告incomplete、学生题pending保留正确。
+4. http-validation.json：12个新入口303、Notebook内容200；实训1～4目录和后端健康检查正常。
+5. stage-00.png～stage-11.png：实际引擎运行截图。
+
+部署目录：/home/nvidia/ai-course/backend/course_content/task05-stepbuild。
+运行资源：/var/www/ai-course/task05-stepbuild。
+Notebook生成的场景以随机会话ID保存在该资源目录scenes中，实验结果保留scene.json副本。
+旧Notebook和源码未删除；课程目录已切到新版。旧完整产线预览地址重定向到新版中文联动预览。
+部署备份路径见deployment.json。

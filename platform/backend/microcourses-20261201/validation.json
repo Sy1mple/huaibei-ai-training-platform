@@ -1,0 +1,217 @@
+{
+  "status": "passed",
+  "base": "http://192.168.1.105:8777",
+  "checked_at": "2026-12-01 12:07:27",
+  "http": [
+    {
+      "task": "01",
+      "head": "passed",
+      "content_type": "video/mp4",
+      "byte_range": 206,
+      "correct_file": "passed"
+    },
+    {
+      "task": "02",
+      "head": "passed",
+      "content_type": "video/mp4",
+      "byte_range": 206,
+      "correct_file": "passed"
+    },
+    {
+      "task": "03",
+      "head": "passed",
+      "content_type": "video/mp4",
+      "byte_range": 206,
+      "correct_file": "passed"
+    },
+    {
+      "task": "04",
+      "head": "passed",
+      "content_type": "video/mp4",
+      "byte_range": 206,
+      "correct_file": "passed"
+    },
+    {
+      "task": "05",
+      "head": "passed",
+      "content_type": "video/mp4",
+      "byte_range": 206,
+      "correct_file": "passed"
+    },
+    {
+      "task": "06",
+      "head": "passed",
+      "content_type": "video/mp4",
+      "byte_range": 206,
+      "correct_file": "passed"
+    },
+    {
+      "task": "07",
+      "head": "passed",
+      "content_type": "video/mp4",
+      "byte_range": 206,
+      "correct_file": "passed"
+    },
+    {
+      "task": "08",
+      "head": "passed",
+      "content_type": "video/mp4",
+      "byte_range": 206,
+      "correct_file": "passed"
+    },
+    {
+      "task": "09",
+      "head": "passed",
+      "content_type": "video/mp4",
+      "byte_range": 206,
+      "correct_file": "passed"
+    }
+  ],
+  "overview": [
+    {
+      "task": "01",
+      "matching_title_and_source": "passed",
+      "playback": "passed",
+      "seek_chapter": "passed",
+      "close_stops_playback": "passed",
+      "focus_returns": "passed"
+    },
+    {
+      "task": "02",
+      "matching_title_and_source": "passed",
+      "playback": "passed",
+      "seek_chapter": "passed",
+      "close_stops_playback": "passed",
+      "focus_returns": "passed"
+    },
+    {
+      "task": "03",
+      "matching_title_and_source": "passed",
+      "playback": "passed",
+      "seek_chapter": "passed",
+      "close_stops_playback": "passed",
+      "focus_returns": "passed"
+    },
+    {
+      "task": "04",
+      "matching_title_and_source": "passed",
+      "playback": "passed",
+      "seek_chapter": "passed",
+      "close_stops_playback": "passed",
+      "focus_returns": "passed"
+    },
+    {
+      "task": "05",
+      "matching_title_and_source": "passed",
+      "playback": "passed",
+      "seek_chapter": "passed",
+      "close_stops_playback": "passed",
+      "focus_returns": "passed"
+    },
+    {
+      "task": "06",
+      "matching_title_and_source": "passed",
+      "playback": "passed",
+      "seek_chapter": "passed",
+      "close_stops_playback": "passed",
+      "focus_returns": "passed"
+    },
+    {
+      "task": "07",
+      "matching_title_and_source": "passed",
+      "playback": "passed",
+      "seek_chapter": "passed",
+      "close_stops_playback": "passed",
+      "focus_returns": "passed"
+    },
+    {
+      "task": "08",
+      "matching_title_and_source": "passed",
+      "playback": "passed",
+      "seek_chapter": "passed",
+      "close_stops_playback": "passed",
+      "focus_returns": "passed"
+    },
+    {
+      "task": "09",
+      "matching_title_and_source": "passed",
+      "playback": "passed",
+      "seek_chapter": "passed",
+      "close_stops_playback": "passed",
+      "focus_returns": "passed"
+    }
+  ],
+  "tasks": [
+    {
+      "task": "01",
+      "video_entry": "passed",
+      "correct_video": "passed",
+      "chapter_links": 10
+    },
+    {
+      "task": "02",
+      "video_entry": "passed",
+      "correct_video": "passed",
+      "chapter_links": 17
+    },
+    {
+      "task": "03",
+      "video_entry": "passed",
+      "correct_video": "passed",
+      "chapter_links": 14
+    },
+    {
+      "task": "04",
+      "video_entry": "passed",
+      "correct_video": "passed",
+      "chapter_links": 14
+    },
+    {
+      "task": "05",
+      "video_entry": "passed",
+      "correct_video": "passed",
+      "chapter_links": 12
+    },
+    {
+      "task": "06",
+      "video_entry": "passed",
+      "correct_video": "passed",
+      "chapter_links": 10
+    },
+    {
+      "task": "07",
+      "video_entry": "passed",
+      "correct_video": "passed",
+      "chapter_links": 11
+    },
+    {
+      "task": "08",
+      "video_entry": "passed",
+      "correct_video": "passed",
+      "chapter_links": 10
+    },
+    {
+      "task": "09",
+      "video_entry": "passed",
+      "correct_video": "passed",
+      "chapter_links": 10
+    }
+  ],
+  "mobile": [
+    {
+      "path": "/courses",
+      "width": 390,
+      "no_horizontal_overflow": "passed",
+      "dialog_and_chapters": "passed"
+    },
+    {
+      "path": "/training/05",
+      "width": 390,
+      "no_horizontal_overflow": "passed",
+      "dialog_and_chapters": "passed"
+    }
+  ],
+  "page_errors": [],
+  "unavailable_video_and_retry": "passed",
+  "total_chapter_links": 108
+}

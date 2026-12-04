@@ -1,0 +1,12 @@
+{
+  "task": 7,
+  "time": "2026-12-01 09:51:58",
+  "camera": {
+    "capture": "passed",
+    "frames": 6,
+    "valid_depth_ratio": 0.495322265625,
+    "people": 0,
+    "distances": [],
+    "device": "cuda:0"
+  }
+}

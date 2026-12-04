@@ -1,0 +1,98 @@
+{
+  "task": 3,
+  "status": "passed",
+  "unique_notebooks": 14,
+  "mode_runs": {
+    "1280x1024@7": "14/14 passed",
+    "640x480@30_compatibility_output": "14/14 passed"
+  },
+  "code_cells_executed": 252,
+  "decoded_videos": 8,
+  "decoded_video_frames": 128,
+  "features": {
+    "classification_roi_z_m": 1.7251820068359376,
+    "detected_objects": [
+      {
+        "class_id": 0,
+        "score": 0.8832095265388489,
+        "box": [
+          68.94757080078125,
+          169.99163818359375,
+          549.3961791992188,
+          475.38336181640625
+        ],
+        "label": "person",
+        "distance": {
+          "valid_pixels": 40617,
+          "region_pixels": 52234,
+          "valid_ratio": 0.7775969674924379,
+          "z_m": 0.4235862731933594,
+          "spread_m": 1.726455212402344,
+          "unit": "m",
+          "metric": "optical_axis_Z",
+          "temporal_status": "host_approximate",
+          "status": "ok_approximate",
+          "message": "近似轴向距离：0.42米；有效深度覆盖率：78%。"
+        }
+      }
+    ],
+    "segmentation_distance": {
+      "valid_pixels": 42244,
+      "region_pixels": 81692,
+      "valid_ratio": 0.5171130588062478,
+      "z_m": 0.39804103088378906,
+      "spread_m": 0.18819052124023433,
+      "unit": "m",
+      "metric": "optical_axis_Z",
+      "temporal_status": "host_approximate",
+      "status": "ok_approximate",
+      "message": "近似轴向距离：0.40米；有效深度覆盖率：52%。"
+    },
+    "face_distances": [
+      {
+        "box": [
+          384.86260986328125,
+          204.67074584960938,
+          501.84004974365234,
+          359.92327880859375
+        ],
+        "score": 0.7731103897094727,
+        "distance": {
+          "valid_pixels": 4317,
+          "region_pixels": 4389,
+          "valid_ratio": 0.9835953520164047,
+          "z_m": 0.4265889892578125,
+          "spread_m": 0.02812947998046872,
+          "unit": "m",
+          "metric": "optical_axis_Z",
+          "temporal_status": "host_approximate",
+          "status": "ok_approximate",
+          "message": "近似轴向距离：0.43米；有效深度覆盖率：98%。"
+        }
+      }
+    ],
+    "pose_valid_keypoints": 12,
+    "pose_unknown_keypoints": 2,
+    "project_acceptance": {
+      "real_camera_source": true,
+      "all_aligned": true,
+      "has_objects_in_scene": true,
+      "has_valid_object_distance": true,
+      "exported_video": true,
+      "independent_annotations_supplied": false
+    }
+  },
+  "range_unavailable_behavior": "打印距离原因、显示Z=N/A、保留数据并继续；不报采集失败",
+  "fixes": [
+    "边缘目标距离标签保持完整显示",
+    "姿态关键点距离移至旁栏避免重叠",
+    "RGB到帧后再计深度预热，减少启动时配对超时",
+    "启动单元重载课程工具以使用修复版本"
+  ],
+  "limits": [
+    "未进行尺量绝对精度标定",
+    "仅主机时间近似配对，无硬件同步",
+    "640x480@30为已标注的兼容重采样输出",
+    "当前实拍检测正例为人体；不代表所有类别识别准确率通过"
+  ]
+}

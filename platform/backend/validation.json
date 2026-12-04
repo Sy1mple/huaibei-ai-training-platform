@@ -1,0 +1,41 @@
+[
+  {
+    "notebook": "01_智能边缘设备操作系统实训.ipynb",
+    "status": "passed"
+  },
+  {
+    "notebook": "02_智能边缘设备计算框架应用.ipynb",
+    "status": "passed",
+    "kernel": "paddle-gpu",
+    "training": "executed on gpu:0",
+    "cpu_fallback": false
+  },
+  {
+    "notebook": "03_智能边缘设备算法应用.ipynb",
+    "status": "passed"
+  },
+  {
+    "notebook": "04_智能边缘设备基础应用.ipynb",
+    "status": "passed"
+  },
+  {
+    "notebook": "05_产品智能分拣系统搭建.ipynb",
+    "status": "passed"
+  },
+  {
+    "notebook": "06_产品质量检测系统搭建.ipynb",
+    "status": "passed"
+  },
+  {
+    "notebook": "07_生产安全监控系统搭建.ipynb",
+    "status": "passed"
+  },
+  {
+    "notebook": "08_产品票务管理系统搭建.ipynb",
+    "status": "passed"
+  },
+  {
+    "notebook": "09_智能客户服务系统搭建.ipynb",
+    "status": "passed"
+  }
+]

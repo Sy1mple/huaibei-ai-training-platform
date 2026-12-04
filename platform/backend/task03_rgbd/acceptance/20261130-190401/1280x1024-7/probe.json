@@ -1,0 +1,82 @@
+{
+  "mode": "1280x1024@7",
+  "folder": "/home/nvidia/ai-course/backend/task03_rgbd/acceptance/20261130-190401/1280x1024-7",
+  "fps": 6.950880444856349,
+  "quality": {
+    "valid_depth_frames": 16,
+    "paired_frames": 16,
+    "status": "usable_approximate"
+  },
+  "objects": [
+    {
+      "class_id": 0,
+      "score": 0.8832095265388489,
+      "box": [
+        68.94757080078125,
+        169.99163818359375,
+        549.3961791992188,
+        475.38336181640625
+      ],
+      "label": "person",
+      "distance": {
+        "valid_pixels": 40617,
+        "region_pixels": 52234,
+        "valid_ratio": 0.7775969674924379,
+        "z_m": 0.4235862731933594,
+        "spread_m": 1.726455212402344,
+        "unit": "m",
+        "metric": "optical_axis_Z",
+        "temporal_status": "host_approximate",
+        "status": "ok_approximate"
+      }
+    }
+  ],
+  "roi": {
+    "valid_pixels": 192111,
+    "region_pixels": 307200,
+    "valid_ratio": 0.625361328125,
+    "z_m": 1.5014937744140624,
+    "spread_m": 1.4633726501464843,
+    "unit": "m",
+    "metric": "optical_axis_Z",
+    "temporal_status": "host_approximate",
+    "status": "ok_approximate"
+  },
+  "classification": {
+    "top5": [
+      "shower curtain",
+      "suit",
+      "Windsor tie",
+      "bathtub",
+      "groom"
+    ]
+  },
+  "segmentation": {
+    "foreground_ratio": 0.26592447916666667
+  },
+  "face": {
+    "faces": [
+      [
+        384.86260986328125,
+        204.67074584960938,
+        116.9774398803711,
+        155.25253295898438,
+        462.6968688964844,
+        262.19140625,
+        473.24285888671875,
+        263.99993896484375,
+        487.5188903808594,
+        293.5813903808594,
+        469.7841491699219,
+        317.36529541015625,
+        471.6465148925781,
+        317.5795593261719,
+        0.7731103897094727
+      ]
+    ]
+  },
+  "pose": {
+    "person_count": 1,
+    "poses": 1
+  }
+}

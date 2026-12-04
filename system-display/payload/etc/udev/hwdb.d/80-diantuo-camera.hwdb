@@ -1,0 +1,11 @@
+# Local display overrides; USB IDs and firmware descriptors remain original.
+usb:v2BC5p060E*
+ ID_VENDOR_FROM_DATABASE=Hefei Diantuo Automation Equipment Co., Ltd.
+ ID_MODEL_FROM_DATABASE=diantuo Depth Sensor
+
+usb:v2BC5p050E*
+ ID_VENDOR_FROM_DATABASE=Hefei Diantuo Automation Equipment Co., Ltd.
+ ID_MODEL_FROM_DATABASE=diantuo RGB Camera
+
+usb:v2BC5*
+ ID_VENDOR_FROM_DATABASE=Hefei Diantuo Automation Equipment Co., Ltd.

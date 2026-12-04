@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "source": "modified_camera_sdk",
+  "image_shape": [
+    480,
+    640
+  ],
+  "sequence": "/home/nvidia/ai-course/backend/course_content/task06-industrial/hardware-check/1796088651529552416/sdk-1796088651536067178",
+  "quality_decision": "not_scored_on_unmatched_product",
+  "depth_valid_ratios": [
+    0.0
+  ],
+  "distance_acceptance": "not_verified_on_current_scene"
+}

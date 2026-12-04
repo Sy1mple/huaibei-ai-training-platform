@@ -1,0 +1,91 @@
+{
+  "release": "huaibei-platform-20261204-integrated",
+  "architecture": "aarch64",
+  "ubuntu": "22.04",
+  "python": "3.10",
+  "l4t_major": 36,
+  "payload": "platform.tar.gz",
+  "sha256": "015d3c94b938650c833b7c66f0b540929a8087940a192250b9406bfdd5aa345b",
+  "bytes": 1832782471,
+  "platform_port": 8777,
+  "notebooks_tested": 117,
+  "credentials_included": false,
+  "excluded": [
+    ".course-access",
+    ".diagnostics",
+    ".env",
+    ".git",
+    ".ipynb_checkpoints",
+    ".pytest_cache",
+    ".ssh",
+    "CMakeFiles",
+    "Log",
+    "__pycache__",
+    "authorized_keys",
+    "backups",
+    "course-recording-20261201",
+    "credentials.json",
+    "device-audit-update",
+    "id_ed25519",
+    "id_rsa",
+    "known_hosts",
+    "logs",
+    "notebook-naming-20261201",
+    "runs",
+    "validation",
+    "whisper-source.tar.gz",
+    "实验结果",
+    "微课录制-20261201"
+  ],
+  "expanded_bytes": 3344331165,
+  "archive_entries": 32340,
+  "removed_local_state_entries": 36,
+  "tensorrt": "10.3.0",
+  "target_family": "Jetson Orin / L4T R36",
+  "student_state_included": false,
+  "connection_profiles_included": false,
+  "integrations": [
+    {
+      "kind": "sdk",
+      "file": "addons/diantuo-sdk-modified-jetson-arm64.sh",
+      "sha256": "cefe529df10e5b193a3a4c553584e825d03b293b6d7b3472b0ab641263d3217a",
+      "bytes": 23574013
+    },
+    {
+      "kind": "command_display",
+      "file": "addons/diantuo-command-display.run",
+      "sha256": "ec8fa7aaeb179f040bdf13c1011bc60ed670dfbae19a79a389ddeeef251adcb0",
+      "bytes": 62073
+    }
+  ],
+  "integration_version": 1,
+  "platform_snapshot_date": "2026-12-03",
+  "environment_lock": {
+    "file": "environment-lock.json",
+    "sha256": "0603b88a1bf57015b329a741bd3a1a2b3c200ae9e1abd65b6d5e1dedf89f3395"
+  },
+  "public_reference_adjustments": {
+    "ARM64-reference.zip": {
+      "upstream_sha256": "abe516a9eda7197c4f6e1af8b7c04366efe45785634166cb07bd8147cb61e557",
+      "upstream_bytes": 55958669,
+      "sha256": "ddc26d466ce091252b6186b2d371ac2531e8ec9e2af70ed3c69869a4b3dbeae3",
+      "bytes": 49760614,
+      "removed_paths": [
+        "robot_voice_control-4ad898e22cc21dc376951a318c720e36c6cacc5b/lib/x64/libmsc.so",
+        "robot_voice_control-4ad898e22cc21dc376951a318c720e36c6cacc5b/lib/x86/libmsc.so"
+      ]
+    },
+    "M2_SDK-source.zip": {
+      "upstream_sha256": "825ccc5ee84cebbbea5096f476d409fe1b4e66caf851ce5dbbd180b624af6c6d",
+      "upstream_bytes": 18298604,
+      "sha256": "5f3dfda37b646f9784b8321afe20cf1b297ba425764e7bc5d526c6b9590114d5",
+      "bytes": 11405935,
+      "removed_paths": [
+        "M2_SDK-3a1c6f7a9b4ab6b6bf7e7e83263cdc2f2f2331b3/offline_mic/libs/x64/libmsc.so",
+        "M2_SDK-3a1c6f7a9b4ab6b6bf7e7e83263cdc2f2f2331b3/星火SDK/SparkChain_Linux_SDK_2.0.0_rc1/libs/libSparkChain.so",
+        "M2_SDK-3a1c6f7a9b4ab6b6bf7e7e83263cdc2f2f2331b3/星火SDK/SparkChain_Linux_SDK_2.0.0_rc1/llm/online_llm/chat/123.py",
+        "M2_SDK-3a1c6f7a9b4ab6b6bf7e7e83263cdc2f2f2331b3/星火SDK/SparkChain_Linux_SDK_2.0.0_rc1/llm/online_llm/chat/chat.cpp"
+      ]
+    }
+  }
+}

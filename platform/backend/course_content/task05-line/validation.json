@@ -1,0 +1,128 @@
+{
+  "task": 5,
+  "status": "passed",
+  "model_connected": false,
+  "chapters": [
+    {
+      "index": 0,
+      "notebook": "05_00_产线架构与数据契约.ipynb",
+      "status": "passed",
+      "cells": 21,
+      "frames": 221,
+      "embedded_view": true,
+      "exercise": "pending",
+      "seconds": 2.47
+    },
+    {
+      "index": 1,
+      "notebook": "05_01_三维坐标与产线几何绘制.ipynb",
+      "status": "passed",
+      "cells": 21,
+      "frames": 221,
+      "embedded_view": true,
+      "exercise": "pending",
+      "seconds": 2.09
+    },
+    {
+      "index": 2,
+      "notebook": "05_02_输送带机架与工位搭建.ipynb",
+      "status": "passed",
+      "cells": 21,
+      "frames": 251,
+      "embedded_view": true,
+      "exercise": "pending",
+      "seconds": 2.1
+    },
+    {
+      "index": 3,
+      "notebook": "05_03_产品生成随机种子与上料节拍.ipynb",
+      "status": "passed",
+      "cells": 21,
+      "frames": 221,
+      "embedded_view": true,
+      "exercise": "pending",
+      "seconds": 2.29
+    },
+    {
+      "index": 4,
+      "notebook": "05_04_时间驱动运动与暂停回放.ipynb",
+      "status": "passed",
+      "cells": 21,
+      "frames": 221,
+      "embedded_view": true,
+      "exercise": "pending",
+      "seconds": 2.09
+    },
+    {
+      "index": 5,
+      "notebook": "05_05_虚拟传感器与单次工位触发.ipynb",
+      "status": "passed",
+      "cells": 21,
+      "frames": 301,
+      "embedded_view": true,
+      "exercise": "pending",
+      "seconds": 1.99
+    },
+    {
+      "index": 6,
+      "notebook": "05_06_虚拟相机画面与模型输入准备.ipynb",
+      "status": "passed",
+      "cells": 21,
+      "frames": 221,
+      "embedded_view": true,
+      "exercise": "pending",
+      "seconds": 2.18
+    },
+    {
+      "index": 7,
+      "notebook": "05_07_实训3模型预留接口与错误隔离.ipynb",
+      "status": "passed",
+      "cells": 21,
+      "frames": 221,
+      "embedded_view": true,
+      "exercise": "pending",
+      "seconds": 1.98
+    },
+    {
+      "index": 8,
+      "notebook": "05_08_分拣规则与手工调试模式.ipynb",
+      "status": "passed",
+      "cells": 21,
+      "frames": 281,
+      "embedded_view": true,
+      "exercise": "pending",
+      "seconds": 2.08
+    },
+    {
+      "index": 9,
+      "notebook": "05_09_执行时序联锁与防重复动作.ipynb",
+      "status": "passed",
+      "cells": 21,
+      "frames": 221,
+      "embedded_view": true,
+      "exercise": "pending",
+      "seconds": 2.09
+    },
+    {
+      "index": 10,
+      "notebook": "05_10_事件回放统计与故障注入.ipynb",
+      "status": "passed",
+      "cells": 21,
+      "frames": 161,
+      "embedded_view": true,
+      "exercise": "pending",
+      "seconds": 2.06
+    },
+    {
+      "index": 11,
+      "notebook": "05_11_完整产线运行与课程综合验收.ipynb",
+      "status": "passed",
+      "cells": 21,
+      "frames": 301,
+      "embedded_view": true,
+      "exercise": "pending",
+      "seconds": 2.18
+    }
+  ],
+  "chapters_executed": 12
+}

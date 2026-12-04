@@ -1,0 +1,6 @@
+{
+  "forward_max_error": 2.384185791015625e-07,
+  "backward_max_error": 0.0,
+  "device": "Place(gpu:0)",
+  "status": "passed"
+}

@@ -1,0 +1,40 @@
+实训5 · 团结引擎 WebGL 产线（已部署）
+
+课程入口：http://192.168.1.105:8777/training/05
+独立预览：http://192.168.1.105:8777/course-assets/task05-digitaltwin/notebook.html
+12节Notebook，每节22单元格，共264单元格。
+每节运行show_production_line后在Notebook内显示真正的团结引擎三维场景。
+
+基础项目：https://github.com/KiskuAryan/DigitalTwinUnity
+固定提交：0bb5f42d2bf9ac5a02bbdbf0893d0837629c3fa0
+MIT许可证与原始来源保留。原始克隆未直接修改。
+编辑器：团结引擎2022.3.62t19；构建目标WebGL。
+
+开发板保存WebGL运行文件、Notebook、源码与结果；浏览器执行三维渲染。
+开发板不需要安装Windows编辑器。本机编辑器只用于生成WebGL产物。
+源码在实验区lab_sources/digitaltwin-source。
+静态资源由Nginx的/course-assets/task05-digitaltwin/路径提供，位于/var/www/ai-course/task05-digitaltwin。
+canonical源目录：/home/nvidia/ai-course/backend/course_content/task05-digitaltwin。
+
+模型状态：未接入。
+预设缺陷只生成教学外观，不直接决定模型判定。
+当前ReservedInspectionModel返回not_connected，decision=review；主线收料计入review，不冒充合格识别。
+图像采集、预处理、实训3模型输出到业务pass/reject的映射以及异步时延仍是未来接入工作。
+当前不调用真实模型，预留Predict(Texture2D,ModelContext)接口。
+本项目使用运动学输送与脚本滑槽动作，不宣称完整接触力学或实体执行器验收。
+
+测试结果：
+- 团结引擎实际编译与WebGL构建退出码0。
+- 开发板URL实际无界面浏览器加载通过，不是DOM桩代替引擎。
+- 上料、默认转复核、暂停、重置与JSON导出通过，page_errors与console_errors均为空。
+- 修复动态着色器与碰撞组件裁剪、灯光缺失、Nginx目录读取权限与WASM MIME类型问题。
+- 开发板12/12 Notebook在独立Python内核执行通过，嵌入入口正确；学生练习pending，报告incomplete。
+- 12/12课程小节启动303、Notebook内容200，前4项实训目录与后端健康检查正常。
+- 配置参数通过iframe传入；事件JSON可以上传Notebook后按sessionId核对。
+- 视觉实测截图：real-webgl-scene.png；浏览器测试报告：webgl-runtime-validation.json。
+
+学生使用：打开小节，选择Python 3内核，从上到下执行。
+场景右键旋转、滚轮缩放；SCADA按钮可切换工位、暂停、急停、清除堵料与手动推料。
+手动动作是模拟调试，不是AI识别结果。界面外部“导出会话事件”会下载JSON，上传回Notebook后填写EVENT_FILE核对。
+修改Python中的带速与周期后重跑show_production_line创建新会话；修改C#几何与逻辑需要重新构建WebGL。
+部署备份路径保存在deployment.json。

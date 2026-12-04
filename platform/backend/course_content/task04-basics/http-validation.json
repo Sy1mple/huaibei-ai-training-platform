@@ -1,0 +1,103 @@
+{
+  "task": 4,
+  "checks": [
+    {
+      "index": 0,
+      "launch": 303,
+      "notebook": 200,
+      "view": 200,
+      "cells": 20
+    },
+    {
+      "index": 1,
+      "launch": 303,
+      "notebook": 200,
+      "view": 200,
+      "cells": 22
+    },
+    {
+      "index": 2,
+      "launch": 303,
+      "notebook": 200,
+      "view": 200,
+      "cells": 20
+    },
+    {
+      "index": 3,
+      "launch": 303,
+      "notebook": 200,
+      "view": 200,
+      "cells": 20
+    },
+    {
+      "index": 4,
+      "launch": 303,
+      "notebook": 200,
+      "view": 200,
+      "cells": 20
+    },
+    {
+      "index": 5,
+      "launch": 303,
+      "notebook": 200,
+      "view": 200,
+      "cells": 22
+    },
+    {
+      "index": 6,
+      "launch": 303,
+      "notebook": 200,
+      "view": 200,
+      "cells": 20
+    },
+    {
+      "index": 7,
+      "launch": 303,
+      "notebook": 200,
+      "view": 200,
+      "cells": 20
+    },
+    {
+      "index": 8,
+      "launch": 303,
+      "notebook": 200,
+      "view": 200,
+      "cells": 22
+    },
+    {
+      "index": 9,
+      "launch": 303,
+      "notebook": 200,
+      "view": 200,
+      "cells": 20
+    },
+    {
+      "index": 10,
+      "launch": 303,
+      "notebook": 200,
+      "view": 200,
+      "cells": 22
+    },
+    {
+      "index": 11,
+      "launch": 303,
+      "notebook": 200,
+      "view": 200,
+      "cells": 20
+    },
+    {
+      "index": 12,
+      "launch": 303,
+      "notebook": 200,
+      "view": 200,
+      "cells": 20
+    },
+    {
+      "index": 13,
+      "launch": 303,
+      "notebook": 200,
+      "view": 200,
+      "cells": 20
+    }
+  ]
+}

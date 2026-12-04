@@ -1,0 +1,117 @@
+{
+  "task": 5,
+  "version": "6.0-stepbuild",
+  "chapters": [
+    {
+      "index": 0,
+      "status": "passed",
+      "parts": 27,
+      "cells": 22,
+      "exercise": "pending",
+      "seconds": 2.17
+    },
+    {
+      "index": 1,
+      "status": "passed",
+      "parts": 58,
+      "cells": 25,
+      "exercise": "pending",
+      "seconds": 1.74
+    },
+    {
+      "index": 2,
+      "status": "passed",
+      "parts": 87,
+      "cells": 28,
+      "exercise": "pending",
+      "seconds": 1.75
+    },
+    {
+      "index": 3,
+      "status": "passed",
+      "parts": 88,
+      "cells": 31,
+      "exercise": "pending",
+      "seconds": 1.77
+    },
+    {
+      "index": 4,
+      "status": "passed",
+      "parts": 92,
+      "cells": 35,
+      "exercise": "pending",
+      "seconds": 1.97
+    },
+    {
+      "index": 5,
+      "status": "passed",
+      "parts": 95,
+      "cells": 38,
+      "exercise": "pending",
+      "seconds": 2.06
+    },
+    {
+      "index": 6,
+      "status": "passed",
+      "parts": 100,
+      "cells": 41,
+      "exercise": "pending",
+      "seconds": 1.83
+    },
+    {
+      "index": 7,
+      "status": "passed",
+      "parts": 104,
+      "cells": 44,
+      "exercise": "pending",
+      "seconds": 1.86
+    },
+    {
+      "index": 8,
+      "status": "passed",
+      "parts": 113,
+      "cells": 47,
+      "exercise": "pending",
+      "seconds": 1.87
+    },
+    {
+      "index": 9,
+      "status": "passed",
+      "parts": 114,
+      "cells": 50,
+      "exercise": "pending",
+      "seconds": 1.89
+    },
+    {
+      "index": 10,
+      "status": "passed",
+      "parts": 121,
+      "cells": 53,
+      "exercise": "pending",
+      "seconds": 1.89
+    },
+    {
+      "index": 11,
+      "status": "passed",
+      "parts": 121,
+      "cells": 53,
+      "exercise": "pending",
+      "seconds": 1.9
+    }
+  ],
+  "status": "passed",
+  "parts_by_stage": [
+    27,
+    58,
+    87,
+    88,
+    92,
+    95,
+    100,
+    104,
+    113,
+    114,
+    121,
+    121
+  ]
+}

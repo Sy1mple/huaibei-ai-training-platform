@@ -1,0 +1,379 @@
+{
+  "task": 4,
+  "title": "智能边缘设备基础应用",
+  "subtitle": "USB语音设备独立实训",
+  "version": "4.0",
+  "chapter_count": 14,
+  "index_notebook": "04_智能边缘设备基础应用.ipynb",
+  "chapters": [
+    {
+      "index": 0,
+      "id": "usb-sdk",
+      "title": "环形麦克风阵列识别与SDK使用",
+      "goal": "区分USB音频、控制串口、设备唤醒、软件识别及播报的职责。",
+      "notebook": "04_00_环形麦克风阵列识别与SDK使用.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/04/chapters/00/launch",
+      "prerequisites": [],
+      "sha256": "9648ace5389ef007c6db2626a7dfd0cc531ef3ee7ae787562d2c44c492b81b7c"
+    },
+    {
+      "index": 1,
+      "id": "pcm",
+      "title": "全向麦克风环境音采集与音频格式",
+      "goal": "读懂采样率、位宽、声道和时长，独立完成保存与试听。",
+      "notebook": "04_01_全向麦克风环境音采集与音频格式.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/04/chapters/01/launch",
+      "prerequisites": [],
+      "sha256": "5f11a624eb9bdefd397dc8f895b65ce961dd9db541732bc681e5949c9341edc5"
+    },
+    {
+      "index": 2,
+      "id": "quality-vad",
+      "title": "语音质量检测与活动分段",
+      "goal": "通过电平、削波和帧能量区分静音、噪声与疑似语音段。",
+      "notebook": "04_02_语音质量检测与活动分段.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/04/chapters/02/launch",
+      "prerequisites": [],
+      "sha256": "defc8d429e616bf9c8329a0c6455846818b0c69667f2b41c59c3017cef44c60a"
+    },
+    {
+      "index": 3,
+      "id": "denoise",
+      "title": "语音降噪",
+      "goal": "给公开语音添加可复现噪声，自己观察并调整谱减降噪。",
+      "notebook": "04_03_语音降噪.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/04/chapters/03/launch",
+      "prerequisites": [],
+      "sha256": "03ee98a43e176c3df1aaa707c45bcd07a9e7e78d8cad8a740a347fdf96da5939"
+    },
+    {
+      "index": 4,
+      "id": "enhance",
+      "title": "语音增强",
+      "goal": "完成去直流、增益控制和限幅，比较音量与失真的区别。",
+      "notebook": "04_04_语音增强.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/04/chapters/04/launch",
+      "prerequisites": [],
+      "sha256": "75c626769e3cb9ab63b5997a116bf432edd8e1ebf29091bb8e21d7896432ca07"
+    },
+    {
+      "index": 5,
+      "id": "processing-evaluation",
+      "title": "语音降噪与增强效果评估",
+      "goal": "区分能量降低、失真、识别变化和真正的质量改善。",
+      "notebook": "04_05_语音降噪与增强效果评估.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/04/chapters/05/launch",
+      "prerequisites": [],
+      "sha256": "e8ef4d65062bca52cac93f2cd3c930a4fed1a13eeb9f6c9314468019b71ed1de"
+    },
+    {
+      "index": 6,
+      "id": "wake-protocol",
+      "title": "语音唤醒数据读取与解析",
+      "goal": "理解设备唤醒事件，处理帧头、长度、校验和分段接收。",
+      "notebook": "04_06_语音唤醒数据读取与解析.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/04/chapters/06/launch",
+      "prerequisites": [],
+      "sha256": "883ac1cae1ce71993f84ead464a30254af8d9e3a2128e582fdac385085ef3a01"
+    },
+    {
+      "index": 7,
+      "id": "hardware-wake",
+      "title": "语音唤醒",
+      "goal": "在开发板端限时监听“小微小微”，显示真实事件和相对声源角度。",
+      "notebook": "04_07_语音唤醒.ipynb",
+      "cells": 26,
+      "code_cells": 10,
+      "launch_url": "/api/v2/courses/04/chapters/07/launch",
+      "prerequisites": [],
+      "sha256": "6203b16b24c9ca8079cb4559450cf1ac6dd3049347b748dbe3ac314ff5bb0620"
+    },
+    {
+      "index": 8,
+      "id": "asr",
+      "title": "语音识别",
+      "goal": "将公开或现场语音转换成文本，验证CUDA执行并分析识别错误。",
+      "notebook": "04_08_语音识别.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/04/chapters/08/launch",
+      "prerequisites": [],
+      "sha256": "e23c2c734f96ae511b9ae261806c5c920e36569e49ee22489eee2284df165f44"
+    },
+    {
+      "index": 9,
+      "id": "remote-wake",
+      "title": "语音远程唤醒",
+      "goal": "从局域网课程服务发起开发板限时监听，区分远程请求与真实声学唤醒。",
+      "notebook": "04_09_语音远程唤醒.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/04/chapters/09/launch",
+      "prerequisites": [],
+      "sha256": "62664f5aa2e8d92bc9a309eab9e6474a8ce0963571837cbe93346e906c2ae1db"
+    },
+    {
+      "index": 10,
+      "id": "dialogue",
+      "title": "语音智能对话",
+      "goal": "实现可解释的离线知识对话，支持追问、退出和未知问题转交。",
+      "notebook": "04_10_语音智能对话.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/04/chapters/10/launch",
+      "prerequisites": [],
+      "sha256": "ce3bd0fcfd72ab31038bef6c522eb5426d2b4d48b01b529c1a768fe4cadae43c"
+    },
+    {
+      "index": 11,
+      "id": "tts",
+      "title": "语音合成与音频播报",
+      "goal": "把回答合成为WAV，比较Notebook试听与开发板扬声器播放。",
+      "notebook": "04_11_语音合成与音频播报.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/04/chapters/11/launch",
+      "prerequisites": [],
+      "sha256": "876db95b4052c19026d5488351122d59a5b1516c5c269695bbf673d314e60838"
+    },
+    {
+      "index": 12,
+      "id": "voice-conversation",
+      "title": "语音采集识别与对话综合应用",
+      "goal": "独立完成音频转写、知识回答和语音合成，不控制其他设备。",
+      "notebook": "04_12_语音采集识别与对话综合应用.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/04/chapters/12/launch",
+      "prerequisites": [],
+      "sha256": "ffaa5cea0e91b47d24d637c99d63e4b58ccab35b649b9d7c689a3ecf470e1ba7"
+    },
+    {
+      "index": 13,
+      "id": "acceptance",
+      "title": "语音功能综合实训与故障排查",
+      "goal": "分别验收识别、唤醒、降噪、增强、远程请求和对话，提交可追溯证据。",
+      "notebook": "04_13_语音功能综合实训与故障排查.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/04/chapters/13/launch",
+      "prerequisites": [],
+      "sha256": "f4efb275c604f4326900c953cb855a09166b35ebeacb53e2bcf5eb5e5e3e4ecd"
+    }
+  ],
+  "default_input": "public_audio",
+  "hardware": "USB six-microphone array; camera not used",
+  "capabilities": [
+    "speech_recognition",
+    "hardware_wake",
+    "spectral_denoising",
+    "speech_enhancement",
+    "remote_wake_request",
+    "offline_knowledge_dialogue",
+    "tts"
+  ],
+  "validation": {
+    "task": 4,
+    "status": "passed",
+    "chapters": [
+      {
+        "index": 0,
+        "notebook": "04_00_USB语音设备与SDK通道认识.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise_status": "pending",
+        "report_status": "incomplete",
+        "default_hardware_blocked": true,
+        "seconds": 3.27
+      },
+      {
+        "index": 1,
+        "notebook": "04_01_USB录音与PCM音频格式.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise_status": "pending",
+        "report_status": "incomplete",
+        "default_hardware_blocked": true,
+        "seconds": 3.49
+      },
+      {
+        "index": 2,
+        "notebook": "04_02_语音质量检查与活动分段.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise_status": "pending",
+        "report_status": "incomplete",
+        "default_hardware_blocked": true,
+        "seconds": 3.88
+      },
+      {
+        "index": 3,
+        "notebook": "04_03_语音降噪.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise_status": "pending",
+        "report_status": "incomplete",
+        "default_hardware_blocked": true,
+        "seconds": 3.83
+      },
+      {
+        "index": 4,
+        "notebook": "04_04_语音增强.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise_status": "pending",
+        "report_status": "incomplete",
+        "default_hardware_blocked": true,
+        "seconds": 3.75
+      },
+      {
+        "index": 5,
+        "notebook": "04_05_降噪增强的效果评估与失败分析.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise_status": "pending",
+        "report_status": "incomplete",
+        "default_hardware_blocked": true,
+        "seconds": 2.87
+      },
+      {
+        "index": 6,
+        "notebook": "04_06_语音唤醒协议与串口拆包.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise_status": "pending",
+        "report_status": "incomplete",
+        "default_hardware_blocked": true,
+        "seconds": 2.7
+      },
+      {
+        "index": 7,
+        "notebook": "04_07_语音唤醒.ipynb",
+        "status": "passed",
+        "cells": 26,
+        "student_exercise_status": "pending",
+        "report_status": "incomplete",
+        "default_hardware_blocked": true,
+        "seconds": 2.82
+      },
+      {
+        "index": 8,
+        "notebook": "04_08_语音识别.ipynb",
+        "asr_text": "昨天是 Monday,Teday is LibaA,Zeday after tomorrow是星期三。",
+        "asr_device": "cuda:0",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise_status": "pending",
+        "report_status": "incomplete",
+        "default_hardware_blocked": true,
+        "seconds": 6.01
+      },
+      {
+        "index": 9,
+        "notebook": "04_09_语音远程唤醒.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise_status": "pending",
+        "report_status": "incomplete",
+        "default_hardware_blocked": true,
+        "seconds": 2.73
+      },
+      {
+        "index": 10,
+        "notebook": "04_10_语音智能对话.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise_status": "pending",
+        "report_status": "incomplete",
+        "default_hardware_blocked": true,
+        "seconds": 2.7
+      },
+      {
+        "index": 11,
+        "notebook": "04_11_语音合成与USB音频播报.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise_status": "pending",
+        "report_status": "incomplete",
+        "default_hardware_blocked": true,
+        "seconds": 2.82
+      },
+      {
+        "index": 12,
+        "notebook": "04_12_语音输入到对话回答的完整实验.ipynb",
+        "asr_text": "昨天是 Monday,Teday is LibaA,Zeday after tomorrow是星期三。",
+        "asr_device": "cuda:0",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise_status": "pending",
+        "report_status": "incomplete",
+        "default_hardware_blocked": true,
+        "seconds": 6.2
+      },
+      {
+        "index": 13,
+        "notebook": "04_13_语音功能综合验收与故障排查.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise_status": "pending",
+        "report_status": "incomplete",
+        "default_hardware_blocked": true,
+        "seconds": 2.83
+      }
+    ],
+    "kernel": "python3",
+    "scope": "公开语音默认示例；真实CUDA识别及本地合成。现场唤醒、录音及扬声器另行验收。",
+    "chapters_executed": 14
+  },
+  "limitations": [
+    "离线知识对话非生成式LLM",
+    "软件降噪增强非设备内置DSP验证",
+    "真实唤醒与角度需要现场事件"
+  ],
+  "playback": {
+    "target": "board_usb",
+    "device": "plughw:CARD=Device,DEV=0",
+    "autoplay": false,
+    "validation": {
+      "status": "passed",
+      "device": "plughw:CARD=Device,DEV=0",
+      "actual_playback_seconds": 1,
+      "aplay": [
+        {
+          "command": [
+            "aplay",
+            "-q",
+            "-D",
+            "plughw:CARD=Device,DEV=0",
+            "/tmp/voice-board-play-hglkn43y/playback.wav"
+          ],
+          "returncode": 0
+        }
+      ],
+      "load_does_not_autoplay": true,
+      "browser_audio_element": false,
+      "audibility": "requires_on_site_confirmation"
+    },
+    "default_volume_percent": 100,
+    "volume_slider_range": [
+      0,
+      100
+    ]
+  },
+  "naming_revision": "2026-12-01-parameter-alignment",
+  "naming_basis": "用户提供的技术参数第12.1条及对应功能条款；标题不替代功能验收"
+}

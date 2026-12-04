@@ -1,0 +1,11 @@
+Claude 的界面调整（2026-11-30）——同步 courses.html / training.html 时请保留
+
+1. 新增 web/theme.css（本目录有副本），只含颜色、阴影、圆角、字号等视觉样式，最后加载，不改布局。
+   courses.html 与 training.html 的 </head> 前都需要保留：
+   <link rel="stylesheet" href="/theme.css?v=20261130-1">
+   server.py 的训练页路由白名单已加入 '/theme.css'。
+2. 任务页已去掉“任务概览”区块（用户要求）。training.js 仍会写入 #task-chapters、#task-deliverable、#report-deliverable，
+   因此 training.html 里保留了这三个元素的隐藏占位：
+   <div hidden aria-hidden="true"><ol id="task-chapters"></ol><p id="task-deliverable"></p><span id="report-deliverable"></span></div>
+   若删除它们，training.js 读取课程目录时会抛错并显示“课程目录暂时无法读取（后端未连接）”。
+3. 首页卡片只保留一个“查看小节”按钮（→ /training/NN），首页与任务页都已去掉左侧任务栏，界面文案中不要出现“演示”。

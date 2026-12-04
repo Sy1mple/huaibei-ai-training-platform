@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "backup": "/home/nvidia/ai-course/backups/task04-parameter-titles-20261130-205433",
+  "renamed": [
+    {
+      "index": 3,
+      "old_title": "语音降噪与谱减算法",
+      "title": "语音降噪",
+      "old_notebook": "04_03_语音降噪与谱减算法.ipynb",
+      "notebook": "04_03_语音降噪.ipynb"
+    },
+    {
+      "index": 4,
+      "old_title": "语音增强与有界自动增益",
+      "title": "语音增强",
+      "old_notebook": "04_04_语音增强与有界自动增益.ipynb",
+      "notebook": "04_04_语音增强.ipynb"
+    },
+    {
+      "index": 7,
+      "old_title": "真实语音唤醒与声源角度",
+      "title": "语音唤醒",
+      "old_notebook": "04_07_真实语音唤醒与声源角度.ipynb",
+      "notebook": "04_07_语音唤醒.ipynb"
+    },
+    {
+      "index": 8,
+      "old_title": "离线GPU语音识别与文本校验",
+      "title": "语音识别",
+      "old_notebook": "04_08_离线GPU语音识别与文本校验.ipynb",
+      "notebook": "04_08_语音识别.ipynb"
+    },
+    {
+      "index": 9,
+      "old_title": "语音远程唤醒与任务状态查询",
+      "title": "语音远程唤醒",
+      "old_notebook": "04_09_语音远程唤醒与任务状态查询.ipynb",
+      "notebook": "04_09_语音远程唤醒.ipynb"
+    },
+    {
+      "index": 10,
+      "old_title": "语音智能对话与上下文管理",
+      "title": "语音智能对话",
+      "old_notebook": "04_10_语音智能对话与上下文管理.ipynb",
+      "notebook": "04_10_语音智能对话.ipynb"
+    }
+  ],
+  "notebooks_checked": 45,
+  "executable_cells": "unchanged"
+}

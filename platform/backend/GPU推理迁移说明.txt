@@ -1,0 +1,22 @@
+GPU 推理迁移说明
+
+视觉：全部使用 TensorRT 10.3 + CUDA，覆盖 MobileNet、YOLOX、PP-HumanSeg、YuNet、MediaPipe PersonDet 和 Pose。
+GPU 引擎位于 backend/models/{kind}/*.engine，原始 ONNX 保留用于来源校验与重新构建。
+人员检测与姿态使用 FP32（禁用 TF32），其余使用 TensorRT FP16 混合精度，均在 GPU 执行。
+保留 OpenCV 的图像缩放、颜色转换、后处理和绘图；不再用 OpenCV CPU 网络前向计算。
+模型缺失、CUDA不可用或执行失败直接报错；没有 CPU 推理回退。
+API 与 Notebook 复用同一个 engine.py。
+
+前端必须读取 result.device / result.runtime / result.cpu_fallback 来展示实际设备，不要硬编码“GPU”。
+GET /api/v2/models 中 gpu_ready 代表对应引擎存在。
+GET /api/v2/health 返回视觉运行时和禁用回退策略。
+语音转写已切换 Whisper.cpp CUDA / tiny multilingual，Vosk 不再作为在线服务的兜底。
+已验证实际 CUDA 后端日志、本机 WAV 转写、局域网 ASR API、CUDA 隐藏时提前失败；不把合成语音测试当成识别准确率验收。
+语音唤醒由麦克风板硬件执行；eSpeak NG 为规则式语音合成，不是神经网络推理。
+文件读写、摄像头和麦克风采集、JSON与SQLite业务、前后处理保留 CPU，这是系统的正常分工。
+
+Paddle GPU训练已配置并验证。独立解释器：/home/nvidia/ai-course/.venv-paddle-gpu/bin/python；内核：Python 3 (Paddle GPU) / paddle-gpu。任务2默认使用该内核，GPU训练、反向传播、卷积梯度与保存重载均已实测通过。原推理环境保持独立。
+
+验证：gpu-validation.json 包含五类图像及三类视频 GPU 检查；gpu-engines.json 包含六个引擎校验值。
+另已验证隐藏 CUDA 设备后模型调用失败，不能回退CPU。
+所有测量耗时包含相应预处理与后处理，不作真实场景帧率承诺。

@@ -1,0 +1,23 @@
+# Persistent local display names; physical USB descriptors and actual serial remain unchanged.
+ACTION!="remove", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="2bc5", ATTR{idProduct}=="060e", ENV{ID_VENDOR}="Hefei_Diantuo_Automation_Equipment_Co._Ltd.", ENV{ID_VENDOR_ENC}="Hefei Diantuo Automation Equipment Co., Ltd.", ENV{ID_VENDOR_FROM_DATABASE}="Hefei Diantuo Automation Equipment Co., Ltd.", ENV{ID_MODEL}="diantuo_Depth_Sensor", ENV{ID_MODEL_ENC}="diantuo Depth Sensor", ENV{ID_MODEL_FROM_DATABASE}="diantuo Depth Sensor"
+ACTION!="remove", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="2bc5", ATTR{idProduct}=="060e", ENV{ID_SERIAL_SHORT}=="", ENV{ID_SERIAL}="Hefei_Diantuo_diantuo_Depth_Sensor"
+ACTION!="remove", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="2bc5", ATTR{idProduct}=="060e", ENV{ID_SERIAL_SHORT}!="", ENV{ID_SERIAL}="Hefei_Diantuo_diantuo_Depth_Sensor_$env{ID_SERIAL_SHORT}"
+ACTION!="remove", SUBSYSTEM!="usb", ATTRS{idVendor}=="2bc5", ATTRS{idProduct}=="060e", ENV{ID_VENDOR}="Hefei_Diantuo_Automation_Equipment_Co._Ltd.", ENV{ID_VENDOR_ENC}="Hefei Diantuo Automation Equipment Co., Ltd.", ENV{ID_VENDOR_FROM_DATABASE}="Hefei Diantuo Automation Equipment Co., Ltd.", ENV{ID_MODEL}="diantuo_Depth_Sensor", ENV{ID_MODEL_ENC}="diantuo Depth Sensor", ENV{ID_MODEL_FROM_DATABASE}="diantuo Depth Sensor"
+ACTION!="remove", SUBSYSTEM!="usb", ATTRS{idVendor}=="2bc5", ATTRS{idProduct}=="060e", ENV{ID_SERIAL_SHORT}=="", ENV{ID_SERIAL}="Hefei_Diantuo_diantuo_Depth_Sensor"
+ACTION!="remove", SUBSYSTEM!="usb", ATTRS{idVendor}=="2bc5", ATTRS{idProduct}=="060e", ENV{ID_SERIAL_SHORT}!="", ENV{ID_SERIAL}="Hefei_Diantuo_diantuo_Depth_Sensor_$env{ID_SERIAL_SHORT}"
+ACTION!="remove", SUBSYSTEM=="video4linux", ATTRS{idVendor}=="2bc5", ATTRS{idProduct}=="060e", ENV{ID_V4L_PRODUCT}="diantuo Depth Sensor"
+ACTION!="remove", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="2bc5", ATTR{idProduct}=="050e", ENV{ID_VENDOR}="Hefei_Diantuo_Automation_Equipment_Co._Ltd.", ENV{ID_VENDOR_ENC}="Hefei Diantuo Automation Equipment Co., Ltd.", ENV{ID_VENDOR_FROM_DATABASE}="Hefei Diantuo Automation Equipment Co., Ltd.", ENV{ID_MODEL}="diantuo_RGB_Camera", ENV{ID_MODEL_ENC}="diantuo RGB Camera", ENV{ID_MODEL_FROM_DATABASE}="diantuo RGB Camera"
+ACTION!="remove", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="2bc5", ATTR{idProduct}=="050e", ENV{ID_SERIAL_SHORT}=="", ENV{ID_SERIAL}="Hefei_Diantuo_diantuo_RGB_Camera"
+ACTION!="remove", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="2bc5", ATTR{idProduct}=="050e", ENV{ID_SERIAL_SHORT}!="", ENV{ID_SERIAL}="Hefei_Diantuo_diantuo_RGB_Camera_$env{ID_SERIAL_SHORT}"
+ACTION!="remove", SUBSYSTEM!="usb", ATTRS{idVendor}=="2bc5", ATTRS{idProduct}=="050e", ENV{ID_VENDOR}="Hefei_Diantuo_Automation_Equipment_Co._Ltd.", ENV{ID_VENDOR_ENC}="Hefei Diantuo Automation Equipment Co., Ltd.", ENV{ID_VENDOR_FROM_DATABASE}="Hefei Diantuo Automation Equipment Co., Ltd.", ENV{ID_MODEL}="diantuo_RGB_Camera", ENV{ID_MODEL_ENC}="diantuo RGB Camera", ENV{ID_MODEL_FROM_DATABASE}="diantuo RGB Camera"
+ACTION!="remove", SUBSYSTEM!="usb", ATTRS{idVendor}=="2bc5", ATTRS{idProduct}=="050e", ENV{ID_SERIAL_SHORT}=="", ENV{ID_SERIAL}="Hefei_Diantuo_diantuo_RGB_Camera"
+ACTION!="remove", SUBSYSTEM!="usb", ATTRS{idVendor}=="2bc5", ATTRS{idProduct}=="050e", ENV{ID_SERIAL_SHORT}!="", ENV{ID_SERIAL}="Hefei_Diantuo_diantuo_RGB_Camera_$env{ID_SERIAL_SHORT}"
+ACTION!="remove", SUBSYSTEM=="video4linux", ATTRS{idVendor}=="2bc5", ATTRS{idProduct}=="050e", ENV{ID_V4L_PRODUCT}="diantuo RGB Camera"
+
+ACTION=="add", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="2bc5", ATTR{idProduct}=="050e", RUN+="/bin/systemctl --no-block start diantuo-usb-brand.service"
+ACTION=="remove", SUBSYSTEM=="usb", ENV{ID_VENDOR_ID}=="2bc5", ENV{ID_MODEL_ID}=="050e", RUN+="/bin/systemctl --no-block start diantuo-usb-brand.service"
+ACTION=="add", SUBSYSTEM=="video4linux", ATTRS{idVendor}=="2bc5", ATTRS{idProduct}=="050e", RUN+="/bin/systemctl --no-block start diantuo-usb-brand.service"
+
+ACTION=="add", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="2bc5", ATTR{idProduct}=="060e", RUN+="/bin/systemctl --no-block start diantuo-usb-brand.service"
+ACTION=="remove", SUBSYSTEM=="usb", ENV{ID_VENDOR_ID}=="2bc5", ENV{ID_MODEL_ID}=="060e", RUN+="/bin/systemctl --no-block start diantuo-usb-brand.service"
+ACTION=="add", SUBSYSTEM=="video4linux", ATTRS{idVendor}=="2bc5", ATTRS{idProduct}=="060e", RUN+="/bin/systemctl --no-block start diantuo-usb-brand.service"

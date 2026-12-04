@@ -1,0 +1,31 @@
+.sensor-flow { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 20px 0; }
+.sensor-flow span { font-size: 12px; color: #476487; border: 1px solid #e1e8f3; border-radius: 5px; padding: 12px; background: #f8faff; }
+.sensor-flow b { font-weight: 400; color: #8c9eb6; }
+.device-summary { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; margin: 22px 0; padding: 18px; background: #f8faff; border: 1px solid var(--line); border-radius: 5px; }
+.device-summary span { display: block; font-size: 11px; color: var(--muted); margin-bottom: 9px; }
+.device-summary strong { font-size: 13px; overflow-wrap: anywhere; }
+.sensor-media-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin: 20px 0; }
+.sensor-media-grid figure { margin: 0; min-width: 0; padding: 10px; border: 1px solid var(--line); border-radius: 5px; }
+.sensor-media-grid img { display: block; width: 100%; aspect-ratio: 1; object-fit: contain; background: #f4f6fa; image-rendering: pixelated; }
+.sensor-media-grid figcaption { font-size: 11px; line-height: 1.8; margin-top: 10px; color: var(--muted); }
+.algorithm-toolbar input[type=text] { width: 160px; }
+.depth-preview { max-width: 360px; width: 100%; display: block; margin: 20px auto; border-radius: 5px; image-rendering: pixelated; }
+.application-preview { max-width: 300px; width: 100%; display: block; margin: 20px auto; border: 1px solid var(--line); border-radius: 5px; }
+.sensor-audio { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; margin: 20px 0; }
+.sensor-audio audio { max-width: 100%; }
+.sensor-wave { margin: 20px 0; background: #fbfcfe; }
+.sensor-wave svg { stroke: none; fill: none; }
+.sensor-section-title { margin: 22px 0 14px; font-size: 13px; }
+.sensor-stage { display: flex; gap: 14px; border: 1px solid var(--line); border-radius: 5px; padding: 18px 16px; margin: 14px 0; }
+.sensor-stage > div { min-width: 0; }
+.sensor-stage h4 { margin: 0 0 8px; font-size: 14px; }
+.sensor-stage p { font-size: 12px; line-height: 1.8; color: var(--muted); margin: 8px 0 14px; }
+.stage-number { width: 25px; height: 25px; flex-shrink: 0; display: grid; place-items: center; background: #edf3ff; color: var(--blue); border-radius: 50%; font-size: 12px; }
+.job-log { max-width: 100%; }
+.mobile-tasks { flex-wrap: wrap; }
+
+@media (max-width: 680px) {
+  .device-summary { grid-template-columns: 1fr; }
+  .sensor-media-grid { grid-template-columns: 1fr; }
+  .sensor-media-grid img { max-height: 190px; }
+}

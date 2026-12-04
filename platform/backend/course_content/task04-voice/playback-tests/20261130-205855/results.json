@@ -1,0 +1,342 @@
+{
+  "status": "passed",
+  "chapters": [
+    {
+      "index": 0,
+      "notebook": "04_00_USB语音设备与SDK通道认识.ipynb",
+      "players": 2,
+      "callbacks": 2,
+      "volume_percent": 100,
+      "usb_target": true,
+      "public_input": true,
+      "status": "passed",
+      "code_cells": 9,
+      "source_copies": "matched",
+      "student_exercise": "pending",
+      "seconds": 3.32
+    },
+    {
+      "index": 1,
+      "notebook": "04_01_USB录音与PCM音频格式.ipynb",
+      "players": 2,
+      "callbacks": 2,
+      "volume_percent": 100,
+      "usb_target": true,
+      "public_input": true,
+      "status": "passed",
+      "code_cells": 9,
+      "source_copies": "matched",
+      "student_exercise": "pending",
+      "seconds": 3.61
+    },
+    {
+      "index": 2,
+      "notebook": "04_02_语音质量检查与活动分段.ipynb",
+      "players": 2,
+      "callbacks": 2,
+      "volume_percent": 100,
+      "usb_target": true,
+      "public_input": true,
+      "status": "passed",
+      "code_cells": 9,
+      "source_copies": "matched",
+      "student_exercise": "pending",
+      "seconds": 4.01
+    },
+    {
+      "index": 3,
+      "notebook": "04_03_语音降噪.ipynb",
+      "players": 4,
+      "callbacks": 4,
+      "volume_percent": 100,
+      "usb_target": true,
+      "public_input": true,
+      "status": "passed",
+      "code_cells": 9,
+      "source_copies": "matched",
+      "student_exercise": "pending",
+      "seconds": 4.12
+    },
+    {
+      "index": 4,
+      "notebook": "04_04_语音增强.ipynb",
+      "players": 5,
+      "callbacks": 5,
+      "volume_percent": 100,
+      "usb_target": true,
+      "public_input": true,
+      "status": "passed",
+      "code_cells": 9,
+      "source_copies": "matched",
+      "student_exercise": "pending",
+      "seconds": 3.88
+    },
+    {
+      "index": 5,
+      "notebook": "04_05_降噪增强的效果评估与失败分析.ipynb",
+      "players": 5,
+      "callbacks": 5,
+      "volume_percent": 100,
+      "usb_target": true,
+      "public_input": true,
+      "status": "passed",
+      "code_cells": 9,
+      "source_copies": "matched",
+      "student_exercise": "pending",
+      "seconds": 3.13
+    },
+    {
+      "index": 6,
+      "notebook": "04_06_语音唤醒协议与串口拆包.ipynb",
+      "players": 1,
+      "callbacks": 1,
+      "volume_percent": 100,
+      "usb_target": true,
+      "public_input": true,
+      "status": "passed",
+      "code_cells": 9,
+      "source_copies": "matched",
+      "student_exercise": "pending",
+      "seconds": 2.76
+    },
+    {
+      "index": 7,
+      "notebook": "04_07_语音唤醒.ipynb",
+      "players": 1,
+      "callbacks": 1,
+      "volume_percent": 100,
+      "usb_target": true,
+      "public_input": true,
+      "status": "passed",
+      "code_cells": 10,
+      "source_copies": "student_live_wake_setting_preserved",
+      "student_exercise": "pending",
+      "hardware_wake": {
+        "port": "/dev/serial/by-id/usb-WCH.CN_USB_Single_Serial_0004-if00",
+        "opened": true,
+        "bytes_received": 240,
+        "sample_hex": "a5010104003bafa5000000c6a5010104003cafa5000000c5a5010104003dafa5000000c4a5010104003eafa5000000c3a5010104003fafa5000000c2a5010104",
+        "frames": [
+          {
+            "command": 1,
+            "message_id": 44859,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 44860,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 44861,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 44862,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 44863,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 44864,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 44865,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 44866,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 44867,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 44868,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 44869,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 44870,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 44871,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 44872,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 44873,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 44874,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 44875,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 44876,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 44877,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 44878,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          }
+        ],
+        "status": "data_received",
+        "detected": false,
+        "wake_word": "小微小微",
+        "source": "live_usb_serial"
+      },
+      "seconds": 13.29
+    },
+    {
+      "index": 8,
+      "notebook": "04_08_语音识别.ipynb",
+      "players": 2,
+      "callbacks": 2,
+      "volume_percent": 100,
+      "usb_target": true,
+      "public_input": true,
+      "status": "passed",
+      "code_cells": 9,
+      "source_copies": "matched",
+      "student_exercise": "pending",
+      "asr_device": "cuda:0",
+      "seconds": 6.32
+    },
+    {
+      "index": 9,
+      "notebook": "04_09_语音远程唤醒.ipynb",
+      "players": 1,
+      "callbacks": 1,
+      "volume_percent": 100,
+      "usb_target": true,
+      "public_input": true,
+      "status": "passed",
+      "code_cells": 9,
+      "source_copies": "matched",
+      "student_exercise": "pending",
+      "seconds": 2.81
+    },
+    {
+      "index": 10,
+      "notebook": "04_10_语音智能对话.ipynb",
+      "players": 1,
+      "callbacks": 1,
+      "volume_percent": 100,
+      "usb_target": true,
+      "public_input": true,
+      "status": "passed",
+      "code_cells": 9,
+      "source_copies": "matched",
+      "student_exercise": "pending",
+      "seconds": 2.79
+    },
+    {
+      "index": 11,
+      "notebook": "04_11_语音合成与USB音频播报.ipynb",
+      "players": 2,
+      "callbacks": 2,
+      "volume_percent": 100,
+      "usb_target": true,
+      "public_input": true,
+      "status": "passed",
+      "code_cells": 9,
+      "source_copies": "matched",
+      "student_exercise": "pending",
+      "seconds": 2.92
+    },
+    {
+      "index": 12,
+      "notebook": "04_12_语音输入到对话回答的完整实验.ipynb",
+      "players": 2,
+      "callbacks": 2,
+      "volume_percent": 100,
+      "usb_target": true,
+      "public_input": true,
+      "status": "passed",
+      "code_cells": 9,
+      "source_copies": "matched",
+      "student_exercise": "pending",
+      "asr_device": "cuda:0",
+      "seconds": 6.48
+    },
+    {
+      "index": 13,
+      "notebook": "04_13_语音功能综合验收与故障排查.ipynb",
+      "players": 1,
+      "callbacks": 1,
+      "volume_percent": 100,
+      "usb_target": true,
+      "public_input": true,
+      "status": "passed",
+      "code_cells": 9,
+      "source_copies": "matched",
+      "student_exercise": "pending",
+      "seconds": 2.92
+    }
+  ],
+  "scope": "14个当前Notebook完整执行；所有渲染的播放回调使用命令替身检查路由及音量，不重复现场放音。真实唤醒/录音另列未执行。",
+  "hardware": {
+    "real_wake": "not_observed",
+    "far_field_wake": "not_run",
+    "microphone_recording": "not_run"
+  },
+  "results_dir": "/home/nvidia/ai-course/backend/course_content/task04-voice/playback-tests/20261130-205855"
+}

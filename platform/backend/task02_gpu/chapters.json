@@ -1,0 +1,295 @@
+{
+  "task": 2,
+  "version": "3.0",
+  "index_notebook": "02_智能边缘设备计算框架应用.ipynb",
+  "chapter_count": 17,
+  "chapters": [
+    {
+      "index": 0,
+      "id": "environment",
+      "title": "飞桨GPU计算环境检查",
+      "goal": "确认实际设备和运行时，建立公平测量工具。",
+      "notebook": "02_00_飞桨GPU计算环境检查.ipynb",
+      "launch_url": "/api/v2/courses/02/chapters/00/launch",
+      "cells": 7,
+      "code_cells": 3,
+      "prerequisites": []
+    },
+    {
+      "index": 1,
+      "id": "tensors",
+      "title": "飞桨GPU张量与广播运算",
+      "goal": "理解 shape、dtype、place 与广播语义。",
+      "notebook": "02_01_飞桨GPU张量与广播运算.ipynb",
+      "launch_url": "/api/v2/courses/02/chapters/01/launch",
+      "cells": 9,
+      "code_cells": 5,
+      "prerequisites": []
+    },
+    {
+      "index": 2,
+      "id": "memory",
+      "title": "GPU数据传输与显存管理",
+      "goal": "区分共享物理内存、张量设备和框架分配器。",
+      "notebook": "02_02_GPU数据传输与显存管理.ipynb",
+      "launch_url": "/api/v2/courses/02/chapters/02/launch",
+      "cells": 8,
+      "code_cells": 4,
+      "prerequisites": []
+    },
+    {
+      "index": 3,
+      "id": "autograd",
+      "title": "自动求导与梯度检查",
+      "goal": "理解计算图、stop_gradient 和梯度清理。",
+      "notebook": "02_03_自动求导与梯度检查.ipynb",
+      "launch_url": "/api/v2/courses/02/chapters/03/launch",
+      "cells": 8,
+      "code_cells": 4,
+      "prerequisites": []
+    },
+    {
+      "index": 4,
+      "id": "vectorization",
+      "title": "GPU批量计算与程序优化",
+      "goal": "通过减少 Python 调度和小算子启动优化 GPU 工作负载。",
+      "notebook": "02_04_GPU批量计算与程序优化.ipynb",
+      "launch_url": "/api/v2/courses/02/chapters/04/launch",
+      "cells": 8,
+      "code_cells": 4,
+      "prerequisites": []
+    },
+    {
+      "index": 5,
+      "id": "training",
+      "title": "神经网络训练验证与模型保存",
+      "goal": "用非线性分类任务走完优化器、训练循环和模型保存。",
+      "notebook": "02_05_神经网络训练验证与模型保存.ipynb",
+      "launch_url": "/api/v2/courses/02/chapters/05/launch",
+      "cells": 34,
+      "code_cells": 19,
+      "prerequisites": []
+    },
+    {
+      "index": 6,
+      "id": "pylayer",
+      "title": "自定义自动求导与Swish算子",
+      "goal": "先用 Python PyLayer 理解自定义算子的前向和反向契约。",
+      "notebook": "02_06_自定义自动求导与Swish算子.ipynb",
+      "launch_url": "/api/v2/courses/02/chapters/06/launch",
+      "cells": 8,
+      "code_cells": 4,
+      "prerequisites": []
+    },
+    {
+      "index": 7,
+      "id": "accumulation",
+      "title": "梯度累积与批量训练",
+      "goal": "在显存受限条件下验证微批次累积的数学等价性。",
+      "notebook": "02_07_梯度累积与批量训练.ipynb",
+      "launch_url": "/api/v2/courses/02/chapters/07/launch",
+      "cells": 8,
+      "code_cells": 4,
+      "prerequisites": []
+    },
+    {
+      "index": 8,
+      "id": "amp",
+      "title": "自动混合精度训练",
+      "goal": "用 auto_cast 和 GradScaler 完成实际 GPU 训练。",
+      "notebook": "02_08_自动混合精度训练.ipynb",
+      "launch_url": "/api/v2/courses/02/chapters/08/launch",
+      "cells": 8,
+      "code_cells": 4,
+      "prerequisites": []
+    },
+    {
+      "index": 9,
+      "id": "precision",
+      "title": "FP32与FP16计算精度和性能比较",
+      "goal": "在适合矩阵计算的形状上实测精度与性能权衡。",
+      "notebook": "02_09_FP32与FP16计算精度和性能比较.ipynb",
+      "launch_url": "/api/v2/courses/02/chapters/09/launch",
+      "cells": 8,
+      "code_cells": 4,
+      "prerequisites": []
+    },
+    {
+      "index": 10,
+      "id": "cuda-op",
+      "title": "CUDA自定义算子编写与注册",
+      "goal": "编写并加载真正的CUDA核函数，理解线程索引、边界、stream与反向注册。",
+      "notebook": "02_10_CUDA自定义算子编写与注册.ipynb",
+      "launch_url": "/api/v2/courses/02/chapters/10/launch",
+      "cells": 10,
+      "code_cells": 5,
+      "prerequisites": []
+    },
+    {
+      "index": 11,
+      "id": "fusion-benchmark",
+      "title": "GPU算子融合与性能优化",
+      "goal": "在不同输入规模下比较内置组合与单次CUDA核调用。",
+      "notebook": "02_11_GPU算子融合与性能优化.ipynb",
+      "launch_url": "/api/v2/courses/02/chapters/11/launch",
+      "cells": 8,
+      "code_cells": 4,
+      "prerequisites": []
+    },
+    {
+      "index": 12,
+      "id": "conv-bn",
+      "title": "卷积与批归一化融合优化",
+      "goal": "用数学等价变换优化推理网络，并区分训练和推理模式。",
+      "notebook": "02_12_卷积与批归一化融合优化.ipynb",
+      "launch_url": "/api/v2/courses/02/chapters/12/launch",
+      "cells": 8,
+      "code_cells": 4,
+      "prerequisites": []
+    },
+    {
+      "index": 13,
+      "id": "static-export",
+      "title": "模型静态导出与GPU加载",
+      "goal": "将已训练模型导出后重载，检查端侧运行一致性。",
+      "notebook": "02_13_模型静态导出与GPU加载.ipynb",
+      "launch_url": "/api/v2/courses/02/chapters/13/launch",
+      "cells": 10,
+      "code_cells": 5,
+      "prerequisites": [
+        5
+      ]
+    },
+    {
+      "index": 14,
+      "id": "profiling",
+      "title": "GPU计算计时与性能分析",
+      "goal": "理解异步执行，区分设备事件时间与同步端到端时间。",
+      "notebook": "02_14_GPU计算计时与性能分析.ipynb",
+      "launch_url": "/api/v2/courses/02/chapters/14/launch",
+      "cells": 8,
+      "code_cells": 4,
+      "prerequisites": []
+    },
+    {
+      "index": 15,
+      "id": "deployment",
+      "title": "批大小优化与模型部署验证",
+      "goal": "把GPU编程优化接入实际模型部署，记录吞吐与时延。",
+      "notebook": "02_15_批大小优化与模型部署验证.ipynb",
+      "launch_url": "/api/v2/courses/02/chapters/15/launch",
+      "cells": 11,
+      "code_cells": 6,
+      "prerequisites": [
+        5
+      ]
+    },
+    {
+      "index": 16,
+      "id": "challenge-report",
+      "title": "计算框架应用综合实训与实验报告",
+      "goal": "让学生提交可复现的优化证据，而非只展示运行成功。",
+      "notebook": "02_16_计算框架应用综合实训与实验报告.ipynb",
+      "launch_url": "/api/v2/courses/02/chapters/16/launch",
+      "cells": 10,
+      "code_cells": 4,
+      "prerequisites": []
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "chapters_executed": 17,
+    "kernel": "paddle-gpu",
+    "scope": "默认示例代码执行通过；学生独立题保留pending，硬件扩展按显式开关执行",
+    "chapters": [
+      {
+        "index": 0,
+        "status": "passed",
+        "seconds": 4.82
+      },
+      {
+        "index": 1,
+        "status": "passed",
+        "seconds": 4.73
+      },
+      {
+        "index": 2,
+        "status": "passed",
+        "seconds": 4.77
+      },
+      {
+        "index": 3,
+        "status": "passed",
+        "seconds": 4.38
+      },
+      {
+        "index": 4,
+        "status": "passed",
+        "seconds": 4.73
+      },
+      {
+        "index": 5,
+        "status": "passed",
+        "seconds": 7.56
+      },
+      {
+        "index": 6,
+        "status": "passed",
+        "seconds": 4.59
+      },
+      {
+        "index": 7,
+        "status": "passed",
+        "seconds": 4.82
+      },
+      {
+        "index": 8,
+        "status": "passed",
+        "seconds": 5.71
+      },
+      {
+        "index": 9,
+        "status": "passed",
+        "seconds": 5.08
+      },
+      {
+        "index": 10,
+        "status": "passed",
+        "seconds": 8.05
+      },
+      {
+        "index": 11,
+        "status": "passed",
+        "seconds": 8.36
+      },
+      {
+        "index": 12,
+        "status": "passed",
+        "seconds": 4.94
+      },
+      {
+        "index": 13,
+        "status": "passed",
+        "seconds": 4.79
+      },
+      {
+        "index": 14,
+        "status": "passed",
+        "seconds": 4.5
+      },
+      {
+        "index": 15,
+        "status": "passed",
+        "seconds": 5.13
+      },
+      {
+        "index": 16,
+        "status": "passed",
+        "seconds": 4.55
+      }
+    ]
+  },
+  "title": "智能边缘设备计算框架应用",
+  "naming_revision": "2026-12-01-parameter-alignment",
+  "naming_basis": "用户提供的技术参数第12.1条及对应功能条款；标题不替代功能验收"
+}

@@ -1,0 +1,107 @@
+{
+  "status": "passed",
+  "kernel": "python3",
+  "chapters": [
+    {
+      "index": 0,
+      "notebook": "09_00_客服场景与知识库整理.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "student_exercise": "pending",
+      "report": "incomplete",
+      "hardware_default": "blocked",
+      "seconds": 2.38
+    },
+    {
+      "index": 1,
+      "notebook": "09_01_文字提问与知识检索.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "student_exercise": "pending",
+      "report": "incomplete",
+      "hardware_default": "blocked",
+      "seconds": 1.92
+    },
+    {
+      "index": 2,
+      "notebook": "09_02_语音识别.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "student_exercise": "pending",
+      "report": "incomplete",
+      "hardware_default": "blocked",
+      "seconds": 5.34
+    },
+    {
+      "index": 3,
+      "notebook": "09_03_语音唤醒与限时监听.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "student_exercise": "pending",
+      "report": "incomplete",
+      "hardware_default": "blocked",
+      "seconds": 1.92
+    },
+    {
+      "index": 4,
+      "notebook": "09_04_语音降噪与语音增强.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "student_exercise": "pending",
+      "report": "incomplete",
+      "hardware_default": "blocked",
+      "seconds": 3.58
+    },
+    {
+      "index": 5,
+      "notebook": "09_05_语音智能对话.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "student_exercise": "pending",
+      "report": "incomplete",
+      "hardware_default": "blocked",
+      "seconds": 1.92
+    },
+    {
+      "index": 6,
+      "notebook": "09_06_客服回答与语音播报.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "student_exercise": "pending",
+      "report": "incomplete",
+      "hardware_default": "blocked",
+      "seconds": 2.01
+    },
+    {
+      "index": 7,
+      "notebook": "09_07_未知问题与转人工处理.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "student_exercise": "pending",
+      "report": "incomplete",
+      "hardware_default": "blocked",
+      "seconds": 1.92
+    },
+    {
+      "index": 8,
+      "notebook": "09_08_客服效果评估与对话记录.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "student_exercise": "pending",
+      "report": "incomplete",
+      "hardware_default": "blocked",
+      "seconds": 1.92
+    },
+    {
+      "index": 9,
+      "notebook": "09_09_智能客户服务系统综合搭建.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "student_exercise": "pending",
+      "report": "incomplete",
+      "hardware_default": "blocked",
+      "seconds": 5.38
+    }
+  ],
+  "chapters_executed": 10
+}

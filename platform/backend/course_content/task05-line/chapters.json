@@ -1,0 +1,270 @@
+{
+  "task": 5,
+  "title": "产品智能分拣系统搭建",
+  "version": "3.0",
+  "model_connected": false,
+  "chapter_count": 12,
+  "chapters": [
+    {
+      "index": 0,
+      "id": "line-00",
+      "title": "产线架构与数据契约",
+      "goal": "从输入、工位、执行器和输出设计可运行的分拣产线。",
+      "notebook": "05_00_产线架构与数据契约.ipynb",
+      "cells": 21,
+      "code_cells": 10,
+      "launch_url": "/api/v2/courses/05/chapters/00/launch",
+      "prerequisites": []
+    },
+    {
+      "index": 1,
+      "id": "line-01",
+      "title": "三维坐标与产线几何绘制",
+      "goal": "阅读并修改三维投影、立方体面与场景绘制代码。",
+      "notebook": "05_01_三维坐标与产线几何绘制.ipynb",
+      "cells": 21,
+      "code_cells": 10,
+      "launch_url": "/api/v2/courses/05/chapters/01/launch",
+      "prerequisites": []
+    },
+    {
+      "index": 2,
+      "id": "line-02",
+      "title": "输送带机架与工位搭建",
+      "goal": "用代码生成输送带、支腿、检测龙门和料箱几何。",
+      "notebook": "05_02_输送带机架与工位搭建.ipynb",
+      "cells": 21,
+      "code_cells": 10,
+      "launch_url": "/api/v2/courses/05/chapters/02/launch",
+      "prerequisites": []
+    },
+    {
+      "index": 3,
+      "id": "line-03",
+      "title": "产品生成随机种子与上料节拍",
+      "goal": "实现产品ID、上料时间、外观与间距校验。",
+      "notebook": "05_03_产品生成随机种子与上料节拍.ipynb",
+      "cells": 21,
+      "code_cells": 10,
+      "launch_url": "/api/v2/courses/05/chapters/03/launch",
+      "prerequisites": []
+    },
+    {
+      "index": 4,
+      "id": "line-04",
+      "title": "时间驱动运动与暂停回放",
+      "goal": "以仿真时间驱动位移，避免按帧加固定位置造成不同机器速度不同。",
+      "notebook": "05_04_时间驱动运动与暂停回放.ipynb",
+      "cells": 21,
+      "code_cells": 10,
+      "launch_url": "/api/v2/courses/05/chapters/04/launch",
+      "prerequisites": []
+    },
+    {
+      "index": 5,
+      "id": "line-05",
+      "title": "虚拟传感器与单次工位触发",
+      "goal": "编写越线检测、事件日志和去重，保证每件产品只检测与分拣一次。",
+      "notebook": "05_05_虚拟传感器与单次工位触发.ipynb",
+      "cells": 21,
+      "code_cells": 10,
+      "launch_url": "/api/v2/courses/05/chapters/05/launch",
+      "prerequisites": []
+    },
+    {
+      "index": 6,
+      "id": "line-06",
+      "title": "虚拟相机画面与模型输入准备",
+      "goal": "从虚拟产品生成图像，建立图像尺寸、BGR、ID与时间戳输入契约。",
+      "notebook": "05_06_虚拟相机画面与模型输入准备.ipynb",
+      "cells": 21,
+      "code_cells": 10,
+      "launch_url": "/api/v2/courses/05/chapters/06/launch",
+      "prerequisites": []
+    },
+    {
+      "index": 7,
+      "id": "line-07",
+      "title": "实训3模型预留接口与错误隔离",
+      "goal": "完成可替换的predict接口、返回值校验与未接入状态处理，暂不连接任何真实模型。",
+      "notebook": "05_07_实训3模型预留接口与错误隔离.ipynb",
+      "cells": 21,
+      "code_cells": 10,
+      "launch_url": "/api/v2/courses/05/chapters/07/launch",
+      "prerequisites": []
+    },
+    {
+      "index": 8,
+      "id": "line-08",
+      "title": "分拣规则与手工调试模式",
+      "goal": "写出类别到料箱的映射，用明确标记的手工观察验证分流动作。",
+      "notebook": "05_08_分拣规则与手工调试模式.ipynb",
+      "cells": 21,
+      "code_cells": 10,
+      "launch_url": "/api/v2/courses/05/chapters/08/launch",
+      "prerequisites": []
+    },
+    {
+      "index": 9,
+      "id": "line-09",
+      "title": "执行时序联锁与防重复动作",
+      "goal": "计算检测到执行的时间预算，编写超时拒绝与事件幂等逻辑。",
+      "notebook": "05_09_执行时序联锁与防重复动作.ipynb",
+      "cells": 21,
+      "code_cells": 10,
+      "launch_url": "/api/v2/courses/05/chapters/09/launch",
+      "prerequisites": []
+    },
+    {
+      "index": 10,
+      "id": "line-10",
+      "title": "事件回放统计与故障注入",
+      "goal": "导出可追溯场景，统计完成、复核与未完成产品，验证异常输入。",
+      "notebook": "05_10_事件回放统计与故障注入.ipynb",
+      "cells": 21,
+      "code_cells": 10,
+      "launch_url": "/api/v2/courses/05/chapters/10/launch",
+      "prerequisites": []
+    },
+    {
+      "index": 11,
+      "id": "line-11",
+      "title": "完整产线运行与课程综合验收",
+      "goal": "直接运行完整流水线，再修改代码形成自己的产线版本并提交证据。",
+      "notebook": "05_11_完整产线运行与课程综合验收.ipynb",
+      "cells": 21,
+      "code_cells": 10,
+      "launch_url": "/api/v2/courses/05/chapters/11/launch",
+      "prerequisites": []
+    }
+  ],
+  "index_notebook": "05_产品智能分拣系统搭建.ipynb",
+  "validation": {
+    "task": 5,
+    "status": "passed",
+    "model_connected": false,
+    "chapters": [
+      {
+        "index": 0,
+        "notebook": "05_00_产线架构与数据契约.ipynb",
+        "status": "passed",
+        "cells": 21,
+        "frames": 221,
+        "embedded_view": true,
+        "exercise": "pending",
+        "seconds": 2.47
+      },
+      {
+        "index": 1,
+        "notebook": "05_01_三维坐标与产线几何绘制.ipynb",
+        "status": "passed",
+        "cells": 21,
+        "frames": 221,
+        "embedded_view": true,
+        "exercise": "pending",
+        "seconds": 2.09
+      },
+      {
+        "index": 2,
+        "notebook": "05_02_输送带机架与工位搭建.ipynb",
+        "status": "passed",
+        "cells": 21,
+        "frames": 251,
+        "embedded_view": true,
+        "exercise": "pending",
+        "seconds": 2.1
+      },
+      {
+        "index": 3,
+        "notebook": "05_03_产品生成随机种子与上料节拍.ipynb",
+        "status": "passed",
+        "cells": 21,
+        "frames": 221,
+        "embedded_view": true,
+        "exercise": "pending",
+        "seconds": 2.29
+      },
+      {
+        "index": 4,
+        "notebook": "05_04_时间驱动运动与暂停回放.ipynb",
+        "status": "passed",
+        "cells": 21,
+        "frames": 221,
+        "embedded_view": true,
+        "exercise": "pending",
+        "seconds": 2.09
+      },
+      {
+        "index": 5,
+        "notebook": "05_05_虚拟传感器与单次工位触发.ipynb",
+        "status": "passed",
+        "cells": 21,
+        "frames": 301,
+        "embedded_view": true,
+        "exercise": "pending",
+        "seconds": 1.99
+      },
+      {
+        "index": 6,
+        "notebook": "05_06_虚拟相机画面与模型输入准备.ipynb",
+        "status": "passed",
+        "cells": 21,
+        "frames": 221,
+        "embedded_view": true,
+        "exercise": "pending",
+        "seconds": 2.18
+      },
+      {
+        "index": 7,
+        "notebook": "05_07_实训3模型预留接口与错误隔离.ipynb",
+        "status": "passed",
+        "cells": 21,
+        "frames": 221,
+        "embedded_view": true,
+        "exercise": "pending",
+        "seconds": 1.98
+      },
+      {
+        "index": 8,
+        "notebook": "05_08_分拣规则与手工调试模式.ipynb",
+        "status": "passed",
+        "cells": 21,
+        "frames": 281,
+        "embedded_view": true,
+        "exercise": "pending",
+        "seconds": 2.08
+      },
+      {
+        "index": 9,
+        "notebook": "05_09_执行时序联锁与防重复动作.ipynb",
+        "status": "passed",
+        "cells": 21,
+        "frames": 221,
+        "embedded_view": true,
+        "exercise": "pending",
+        "seconds": 2.09
+      },
+      {
+        "index": 10,
+        "notebook": "05_10_事件回放统计与故障注入.ipynb",
+        "status": "passed",
+        "cells": 21,
+        "frames": 161,
+        "embedded_view": true,
+        "exercise": "pending",
+        "seconds": 2.06
+      },
+      {
+        "index": 11,
+        "notebook": "05_11_完整产线运行与课程综合验收.ipynb",
+        "status": "passed",
+        "cells": 21,
+        "frames": 301,
+        "embedded_view": true,
+        "exercise": "pending",
+        "seconds": 2.18
+      }
+    ],
+    "chapters_executed": 12
+  }
+}

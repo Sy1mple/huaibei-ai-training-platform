@@ -1,0 +1,11 @@
+{
+  "status": "deployed",
+  "backup": "/home/nvidia/ai-course/backups/remove-course-gate-20261130-202618",
+  "course_password_enabled": false,
+  "changed": [
+    "server.py",
+    "isolated_labs.py",
+    "lab_identity.py",
+    "course_portal.py"
+  ]
+}

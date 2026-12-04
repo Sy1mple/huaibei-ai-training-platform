@@ -1,0 +1,26 @@
+{
+  "mandarin": {
+    "url": "https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-bilingual-zh-en-2023-02-20/resolve/main/test_wavs/0.wav",
+    "sha256": "7d93384ca14702cc584a7a33fe2fed92e89e708549161cb12ea38c916882103b",
+    "format": {
+      "rate": 16000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 10.053125
+    },
+    "purpose": "公开项目语音解码示例；不代表设备现场录音",
+    "reference_transcript": null
+  },
+  "english": {
+    "url": "https://raw.githubusercontent.com/alphacep/vosk-api/master/python/example/test.wav",
+    "sha256": "dcfea5712c43a43ba7ae8083afb39d36993e5a69c46e88b68aaa72b65cb615bb",
+    "format": {
+      "rate": 16000,
+      "channels": 1,
+      "sample_width": 2,
+      "duration_s": 8.308
+    },
+    "purpose": "公开项目语音解码示例；不代表设备现场录音",
+    "reference_transcript": null
+  }
+}

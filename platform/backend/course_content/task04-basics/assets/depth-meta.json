@@ -1,0 +1,8 @@
+{
+  "file": "/home/nvidia/ai-course/backend/runs/2d237afac87d418f9cdd32e6adb2ada2/depth.npy",
+  "width": 640,
+  "height": 400,
+  "mm_per_unit": 1.0,
+  "valid_ratio": 0.7344375,
+  "source": "Diantuo real depth"
+}

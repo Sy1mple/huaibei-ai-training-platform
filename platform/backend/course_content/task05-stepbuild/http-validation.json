@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "chapters": [
+    {
+      "index": 0,
+      "launch": 303,
+      "content": 200,
+      "stage": 0
+    },
+    {
+      "index": 1,
+      "launch": 303,
+      "content": 200,
+      "stage": 1
+    },
+    {
+      "index": 2,
+      "launch": 303,
+      "content": 200,
+      "stage": 2
+    },
+    {
+      "index": 3,
+      "launch": 303,
+      "content": 200,
+      "stage": 3
+    },
+    {
+      "index": 4,
+      "launch": 303,
+      "content": 200,
+      "stage": 4
+    },
+    {
+      "index": 5,
+      "launch": 303,
+      "content": 200,
+      "stage": 5
+    },
+    {
+      "index": 6,
+      "launch": 303,
+      "content": 200,
+      "stage": 6
+    },
+    {
+      "index": 7,
+      "launch": 303,
+      "content": 200,
+      "stage": 7
+    },
+    {
+      "index": 8,
+      "launch": 303,
+      "content": 200,
+      "stage": 8
+    },
+    {
+      "index": 9,
+      "launch": 303,
+      "content": 200,
+      "stage": 9
+    },
+    {
+      "index": 10,
+      "launch": 303,
+      "content": 200,
+      "stage": 10
+    },
+    {
+      "index": 11,
+      "launch": 303,
+      "content": 200,
+      "stage": 11
+    }
+  ],
+  "previous_courses": "passed",
+  "old_preview_redirect": 302
+}

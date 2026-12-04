@@ -1,0 +1,185 @@
+/* Visual theme for /courses and /training/NN. Loaded last; only colours, surfaces, spacing and type —
+   layout rules stay in courses.css / training.css / chapter-catalog.css. */
+.portal{
+  --bg:#f3f5fa;--panel:#fff;--ink:#0f1b2e;--ink2:#46556d;--ink3:#7d889c;--line:#e3e8f1;
+  --brand:#2f6bff;--brand-d:#1d54e6;--brand-soft:#edf3ff;--brand-line:#cfdcfb;
+  --accent:#0ea5a0;--accent-soft:#e6f7f6;--accent-line:#bfe9e6;
+  --warn:#b7791f;--ok:#15935f;--ok-soft:#e8f7ef;
+  --r-sm:8px;--r-md:12px;--r-lg:16px;
+  --sh-1:0 1px 2px rgba(15,27,46,.05),0 1px 1px rgba(15,27,46,.03);
+  --sh-2:0 10px 28px -12px rgba(15,27,46,.18),0 2px 6px rgba(15,27,46,.05);
+  font-family:"HarmonyOS Sans SC","PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Segoe UI",sans-serif;
+  background:
+    radial-gradient(1100px 380px at 0% -8%,#e4edff 0,rgba(228,237,255,0) 62%),
+    radial-gradient(900px 340px at 100% -6%,#e2f6f4 0,rgba(226,246,244,0) 58%),
+    var(--bg);
+  background-attachment:fixed;
+  color:var(--ink);
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ---------- top bar ---------- */
+.portal .topbar{background:linear-gradient(90deg,#0b1730 0%,#12264a 60%,#123047 100%);border-bottom:1px solid rgba(255,255,255,.06);box-shadow:0 1px 0 rgba(0,0,0,.2)}
+.portal .brand-mark{background:linear-gradient(135deg,#3d7bff 0%,#12b5c9 100%);box-shadow:0 4px 14px -4px rgba(47,107,255,.8),inset 0 1px 0 rgba(255,255,255,.25);border-radius:11px;letter-spacing:.5px}
+.portal .brand-text b{letter-spacing:.3px}
+.portal .topbar-meta{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);padding:5px 12px;border-radius:999px;font-size:12.5px}
+
+/* ---------- shared bits ---------- */
+.portal .tag{border:0;background:var(--brand-soft);color:var(--brand-d);font-weight:600;font-size:12px;padding:3px 10px;border-radius:999px}
+.portal .skills span{background:#f1f4f9;color:#4d5d76;border:1px solid #e7ebf2;border-radius:999px;padding:2px 10px;font-size:12px}
+.portal .go{background:linear-gradient(180deg,#3a76ff 0%,#2a63f0 100%);border-radius:10px;box-shadow:0 6px 16px -8px rgba(47,107,255,.9),inset 0 1px 0 rgba(255,255,255,.18);letter-spacing:.5px;transition:transform .15s,box-shadow .15s,filter .15s}
+.portal .go:hover{filter:brightness(1.05);box-shadow:0 10px 22px -10px rgba(47,107,255,1),inset 0 1px 0 rgba(255,255,255,.2);transform:translateY(-1px)}
+.portal .go:active{transform:none}
+.portal :focus-visible{outline:3px solid #9bbcff;outline-offset:2px}
+
+/* ---------- course overview ---------- */
+.portal .page-head{padding:10px 0 4px;margin-bottom:10px}
+.portal .page-head h1{font-size:30px;font-weight:750;letter-spacing:-.5px;background:linear-gradient(90deg,#0f1b2e 0%,#23407a 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.portal .page-head p{font-size:15px;color:var(--ink2);margin-top:8px;max-width:820px;line-height:1.7}
+.portal .head-stats{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0;padding:0;list-style:none}
+.portal .head-stats li{display:flex;align-items:baseline;gap:6px;background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--ink2);box-shadow:var(--sh-1)}
+.portal .head-stats b{font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums}
+
+.portal .toolbar{background:rgba(243,245,250,.82);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid transparent;margin:0 -8px 10px;padding:12px 8px}
+.portal .filters button{background:#fff;border:1px solid var(--line);color:var(--ink2);padding:7px 16px;font-size:13.5px;box-shadow:var(--sh-1);transition:all .15s}
+.portal .filters button:hover{border-color:var(--brand-line);color:var(--brand-d)}
+.portal .filters button.selected{background:linear-gradient(180deg,#3a76ff,#2a63f0);border-color:transparent;color:#fff;box-shadow:0 6px 14px -8px rgba(47,107,255,.9)}
+.portal .search{border-radius:999px;padding:8px 16px;box-shadow:var(--sh-1);min-width:280px}
+.portal .search:focus-within{border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,107,255,.12)}
+
+.portal .section-label{font-size:18px;font-weight:700;margin:18px 0 14px;display:flex;align-items:center;gap:10px}
+.portal .section-label::before{content:"";width:4px;height:18px;border-radius:4px;background:linear-gradient(180deg,#3d7bff,#2a63f0)}
+.portal .lab-section ~ .lab-section .section-label::before{background:linear-gradient(180deg,#19c2b6,#0e9a95)}
+.portal .section-label small{font-weight:500;background:#fff;border:1px solid var(--line);border-radius:999px;padding:1px 10px;font-size:12px;color:var(--ink3)}
+
+.portal .labs-grid{gap:18px}
+.portal .lab-card{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:var(--r-lg);padding:22px 20px 18px;box-shadow:var(--sh-1);transition:transform .18s,box-shadow .18s,border-color .18s}
+.portal .lab-card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,#3d7bff,#7aa6ff)}
+.portal .lab-section ~ .lab-section .lab-card::before{background:linear-gradient(90deg,#14b8ac,#6fdccf)}
+.portal .lab-section ~ .lab-section .lab-card .tag{background:var(--accent-soft);color:#0b7f7a}
+.portal .lab-card:hover{transform:translateY(-3px);box-shadow:var(--sh-2);border-color:var(--brand-line)}
+.portal .lab-card h3{font-size:17px;font-weight:700;letter-spacing:-.2px;margin:2px 0 8px}
+.portal .lab-card h3 a{color:var(--ink)}
+.portal .lab-card h3 a:hover{color:var(--brand-d)}
+.portal .lab-card .desc{color:var(--ink2);line-height:1.7}
+.portal .lab-card details{border-top:1px dashed var(--line)}
+.portal .lab-card .card-actions{padding-top:6px}
+.portal .lab-card .go{height:42px}
+
+/* ---------- task page ---------- */
+.portal .crumbs{font-size:13px;margin:6px 0 16px}
+.portal .crumbs a{color:var(--ink2)}
+.portal .crumbs a:hover{color:var(--brand-d)}
+.portal .task-head{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:20px;padding:30px 32px;background:linear-gradient(135deg,#ffffff 0%,#f6f9ff 55%,#eef4ff 100%);box-shadow:var(--sh-2)}
+.portal .task-head::after{content:"";position:absolute;right:-120px;top:-140px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(61,123,255,.16) 0%,rgba(61,123,255,0) 70%);pointer-events:none}
+.portal .task-head::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,#3d7bff,#12b5c9)}
+.portal .task-head h1{font-size:27px;font-weight:750;letter-spacing:-.4px;line-height:1.35}
+.portal .task-goal{font-size:15px;line-height:1.75;color:var(--ink2);margin-top:8px}
+.portal .task-head .skills{margin-top:14px}
+.portal .task-head-side{position:relative;z-index:1}
+.portal .task-head-side .go{height:48px;font-size:15.5px;border-radius:12px}
+.portal .task-head-side small{color:var(--ink3)}
+
+/* 小节 list */
+.portal .chapter-workspace{margin-top:30px}
+.portal .chapter-eyebrow{color:var(--brand);letter-spacing:.12em;font-size:12px}
+.portal .chapter-heading-row h2{font-size:24px;font-weight:750;color:var(--ink)}
+.portal .chapter-lead{color:var(--ink2)!important}
+.portal .chapter-count{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;color:var(--ink2);box-shadow:var(--sh-1);font-weight:600}
+.portal .chapter-search{border-radius:999px;border-color:var(--line);box-shadow:var(--sh-1)}
+.portal .chapter-search:focus-within{border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,107,255,.12)}
+.portal .chapter-toolbar select,.portal .chapter-reload{border-radius:999px;border-color:var(--line);box-shadow:var(--sh-1);color:var(--ink2)}
+.portal .chapter-reload:hover{border-color:var(--brand-line);color:var(--brand-d)}
+.portal .chapter-list{gap:12px;counter-reset:none}
+.portal .chapter-row{position:relative;border:1px solid var(--line);border-radius:var(--r-lg);padding:20px 22px;box-shadow:var(--sh-1);transition:transform .16s,box-shadow .16s,border-color .16s}
+.portal .chapter-row:hover{transform:translateY(-2px);box-shadow:var(--sh-2);border-color:var(--brand-line)}
+.portal .chapter-row:not(.is-pending)::before{content:"";position:absolute;left:0;top:16px;bottom:16px;width:3px;border-radius:0 3px 3px 0;background:linear-gradient(180deg,#3d7bff,#12b5c9);opacity:0;transition:opacity .16s}
+.portal .chapter-row:not(.is-pending):hover::before{opacity:1}
+.portal .chapter-index{width:46px;height:46px;border:0;border-radius:12px;background:linear-gradient(135deg,#eaf1ff,#dbe7ff);color:var(--brand-d);font-weight:750;box-shadow:inset 0 0 0 1px rgba(47,107,255,.12)}
+.portal .chapter-copy h3{color:var(--ink)!important;font-weight:650}
+.portal .chapter-copy>p{color:var(--ink2)}
+.portal .chapter-type{border:0;background:var(--ok-soft);color:var(--ok);font-weight:600;border-radius:999px;padding:2px 10px}
+.portal .chapter-launch{border:0;border-radius:10px;background:linear-gradient(180deg,#3a76ff 0%,#2a63f0 100%);box-shadow:0 6px 16px -8px rgba(47,107,255,.9);transition:filter .15s,transform .15s}
+.portal .chapter-launch:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.portal .chapter-launch:disabled{background:#f1f3f7;color:#9aa5b6;box-shadow:none;transform:none}
+.portal .is-pending{background:#fbfcfe}
+.portal .is-pending .chapter-index{background:#f1f3f7;color:#9aa5b6;box-shadow:none}
+.portal .is-pending .chapter-type{background:#f1f3f7;color:#8a96a8}
+.portal .is-pending .chapter-copy h3{color:#4e5b70!important}
+.portal .chapter-notice{background:linear-gradient(90deg,#eef4ff,#f6f9ff);border-color:var(--brand-line);color:#38598f;border-radius:var(--r-md)}
+.portal .chapter-empty{border-radius:var(--r-lg)}
+
+/* collapsible 在线功能 panel */
+.portal .practice-demos{border:1px solid var(--line);border-radius:var(--r-lg);background:#fff;box-shadow:var(--sh-1);padding:0 22px;margin-top:30px}
+.portal .practice-demos>summary{padding:18px 0;color:var(--ink);font-size:16px}
+.portal .practice-demos>summary::after{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--brand-soft);color:var(--brand-d);font-size:16px}
+.portal .practice-demos[open]>summary{border-bottom:1px solid var(--line);margin-bottom:4px}
+.portal .practice-demos .tabs{background:transparent;border-bottom-color:var(--line);top:64px}
+.portal .tabs button{border-radius:8px 8px 0 0;font-weight:500}
+.portal .tabs button[aria-selected=true]{color:var(--brand-d);border-bottom-color:var(--brand)}
+.portal .box{border-radius:var(--r-md);box-shadow:var(--sh-1)}
+.portal .box h3{font-weight:700}
+.portal .btn{border-radius:10px}
+.portal .nb-card{border-left-color:#f0a63a;background:linear-gradient(90deg,#fffaf0 0%,#fff 40%)}
+.portal .status.running::before{background:var(--brand)}
+.portal .live-view{border-radius:var(--r-md);box-shadow:var(--sh-2)}
+
+/* footer & small screens */
+.portal .foot{border-top-color:var(--line)}
+@media(max-width:900px){.portal .task-head{padding:24px 22px}.portal .task-head h1{font-size:23px}}
+@media(max-width:640px){
+  .portal .page-head h1{font-size:25px}
+  .portal .search{min-width:0}
+  .portal .toolbar{margin:0 0 10px;padding:10px 0}
+  .portal .task-head{border-radius:16px;padding:20px 18px}
+  .portal .task-head h1{font-size:21px}
+  .portal .practice-demos{padding:0 14px}
+}
+@media(prefers-reduced-motion:reduce){.portal .lab-card,.portal .chapter-row,.portal .go,.portal .chapter-launch{transition:none}.portal .lab-card:hover,.portal .chapter-row:hover{transform:none}}
+
+/* No collapsible 在线功能 panel: hidden where the task has a 小节 list; otherwise its content is shown directly. */
+.portal .practice-demos>summary{display:none}
+.portal .has-chapter-catalog .practice-demos,.portal.has-chapter-catalog .practice-demos{display:none}
+.portal .practice-demos{border:0;background:transparent;box-shadow:none;padding:0;margin-top:26px}
+/* Tasks with a 小节 list: no 选择小节 button in the header (the list is right below). */
+.portal.has-chapter-catalog .task-head-side{display:none}
+.portal.has-chapter-catalog .task-head-main{max-width:none;flex:1 1 auto}
+
+/* ---------- 做实验 buttons ---------- */
+.portal{--arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 10h11M11 5.5 15.5 10 11 14.5'/%3E%3C/svg%3E")}
+.portal .chapter-launch{
+  gap:8px;min-width:118px;min-height:40px;height:40px;padding:0 16px 0 20px;
+  border-radius:999px;border:1px solid var(--brand-line);
+  background:#fff;color:var(--brand-d);
+  font-size:14px;font-weight:650;letter-spacing:.08em;
+  box-shadow:0 1px 2px rgba(15,27,46,.06);
+  transition:background .2s,color .2s,border-color .2s,box-shadow .2s,transform .2s;
+}
+.portal a.chapter-launch::after{
+  content:"";width:16px;height:16px;flex:0 0 16px;background:currentColor;
+  -webkit-mask:var(--arrow) center/contain no-repeat;mask:var(--arrow) center/contain no-repeat;
+  transition:transform .2s;
+}
+.portal .chapter-row:hover a.chapter-launch,.portal a.chapter-launch:hover,.portal a.chapter-launch:focus-visible{
+  background:linear-gradient(135deg,#4a86ff 0%,#2a63f0 100%);color:#fff;border-color:transparent;
+  box-shadow:0 10px 20px -10px rgba(42,99,240,.9);filter:none;
+}
+.portal .chapter-row:hover a.chapter-launch::after,.portal a.chapter-launch:hover::after{transform:translateX(3px)}
+.portal a.chapter-launch:active{transform:translateY(1px);box-shadow:0 4px 10px -6px rgba(42,99,240,.9)}
+.portal .chapter-launch:disabled{
+  background:transparent;color:#9aa5b6;border:1px dashed #d3dae5;box-shadow:none;letter-spacing:.04em;cursor:not-allowed;
+}
+
+/* header 做实验 (tasks without a 小节 list) */
+.portal .task-head-side .go{
+  border-radius:999px;height:48px;gap:10px;letter-spacing:.1em;font-weight:650;
+  background:linear-gradient(135deg,#4a86ff 0%,#2a63f0 100%);
+  box-shadow:0 12px 24px -12px rgba(42,99,240,.95),inset 0 1px 0 rgba(255,255,255,.22);
+}
+.portal .task-head-side .go>span{display:none}
+.portal .task-head-side .go::after{
+  content:"";width:18px;height:18px;background:currentColor;
+  -webkit-mask:var(--arrow) center/contain no-repeat;mask:var(--arrow) center/contain no-repeat;transition:transform .2s;
+}
+.portal .task-head-side .go:hover::after{transform:translateX(3px)}
+@media(max-width:750px){.portal .chapter-launch{height:38px;min-height:38px}}

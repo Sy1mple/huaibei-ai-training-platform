@@ -1,0 +1,244 @@
+{
+  "dataset": "/home/nvidia/ai-course/backend/task03_rgbd/acceptance/20261130-190635/640x480-30",
+  "quality": {
+    "valid_depth_frames": 16,
+    "paired_frames": 16,
+    "usable_distance_frames": 16,
+    "status": "usable_approximate"
+  },
+  "fps": 28.990324962215944,
+  "frames": [
+    {
+      "frame": 0,
+      "objects": [
+        {
+          "class_id": 0,
+          "score": 0.8029668927192688,
+          "box": [
+            254.2791748046875,
+            370.0594787597656,
+            429.34584045410156,
+            478.7608413696289
+          ],
+          "label": "person",
+          "distance": {
+            "valid_pixels": 4047,
+            "region_pixels": 6760,
+            "valid_ratio": 0.5986686390532544,
+            "z_m": 0.5111845397949218,
+            "spread_m": 0.052050628662109466,
+            "unit": "m",
+            "metric": "optical_axis_Z",
+            "temporal_status": "host_approximate",
+            "status": "ok_approximate",
+            "message": "近似轴向距离：0.51米；有效深度覆盖率：60%。"
+          }
+        }
+      ]
+    },
+    {
+      "frame": 1,
+      "objects": [
+        {
+          "class_id": 0,
+          "score": 0.8029668927192688,
+          "box": [
+            254.2791748046875,
+            370.0594787597656,
+            429.34584045410156,
+            478.7608413696289
+          ],
+          "label": "person",
+          "distance": {
+            "valid_pixels": 3891,
+            "region_pixels": 6760,
+            "valid_ratio": 0.5755917159763314,
+            "z_m": 0.5178849487304688,
+            "spread_m": 0.044050445556640616,
+            "unit": "m",
+            "metric": "optical_axis_Z",
+            "temporal_status": "host_approximate",
+            "status": "ok_approximate",
+            "message": "近似轴向距离：0.52米；有效深度覆盖率：58%。"
+          }
+        }
+      ]
+    },
+    {
+      "frame": 2,
+      "objects": [
+        {
+          "class_id": 0,
+          "score": 0.6994274258613586,
+          "box": [
+            243.1505126953125,
+            382.7230224609375,
+            416.17759704589844,
+            478.46446228027344
+          ],
+          "label": "person",
+          "distance": {
+            "valid_pixels": 2734,
+            "region_pixels": 5871,
+            "valid_ratio": 0.46567876000681313,
+            "z_m": 0.5178788757324219,
+            "spread_m": 0.02609619140624997,
+            "unit": "m",
+            "metric": "optical_axis_Z",
+            "temporal_status": "host_approximate",
+            "status": "ok_approximate",
+            "message": "近似轴向距离：0.52米；有效深度覆盖率：47%。"
+          }
+        }
+      ]
+    },
+    {
+      "frame": 3,
+      "objects": [
+        {
+          "class_id": 0,
+          "score": 0.712702751159668,
+          "box": [
+            242.55323791503906,
+            401.7735900878906,
+            409.60301208496094,
+            479.1560821533203
+          ],
+          "label": "person",
+          "distance": {
+            "valid_pixels": 1303,
+            "region_pixels": 4500,
+            "valid_ratio": 0.28955555555555557,
+            "z_m": 0.5180092163085938,
+            "spread_m": 0.016203594970703006,
+            "unit": "m",
+            "metric": "optical_axis_Z",
+            "temporal_status": "host_approximate",
+            "status": "ok_approximate",
+            "message": "近似轴向距离：0.52米；有效深度覆盖率：29%。"
+          }
+        }
+      ]
+    },
+    {
+      "frame": 4,
+      "objects": [
+        {
+          "class_id": 0,
+          "score": 0.712702751159668,
+          "box": [
+            242.55323791503906,
+            401.7735900878906,
+            409.60301208496094,
+            479.1560821533203
+          ],
+          "label": "person",
+          "distance": {
+            "valid_pixels": 30,
+            "region_pixels": 4500,
+            "valid_ratio": 0.006666666666666667,
+            "z_m": null,
+            "spread_m": null,
+            "unit": "m",
+            "metric": "optical_axis_Z",
+            "temporal_status": "host_approximate",
+            "status": "invalid_depth",
+            "message": "距离不可用：目标区域有效深度不足，可能过近、超出测距范围、被遮挡或表面无法有效测量。"
+          }
+        }
+      ]
+    },
+    {
+      "frame": 5,
+      "objects": [
+        {
+          "class_id": 0,
+          "score": 0.5709980726242065,
+          "box": [
+            236.91571044921875,
+            408.8526916503906,
+            402.3420867919922,
+            479.6551284790039
+          ],
+          "label": "person",
+          "distance": {
+            "valid_pixels": 4,
+            "region_pixels": 4018,
+            "valid_ratio": 0.0009955201592832255,
+            "z_m": null,
+            "spread_m": null,
+            "unit": "m",
+            "metric": "optical_axis_Z",
+            "temporal_status": "host_approximate",
+            "status": "invalid_depth",
+            "message": "距离不可用：目标区域有效深度不足，可能过近、超出测距范围、被遮挡或表面无法有效测量。"
+          }
+        }
+      ]
+    },
+    {
+      "frame": 6,
+      "objects": [
+        {
+          "class_id": 0,
+          "score": 0.5994935631752014,
+          "box": [
+            233.81362915039062,
+            417.7989501953125,
+            395.0926055908203,
+            479.01354217529297
+          ],
+          "label": "person",
+          "distance": {
+            "valid_pixels": 2,
+            "region_pixels": 3325,
+            "valid_ratio": 0.0006015037593984962,
+            "z_m": null,
+            "spread_m": null,
+            "unit": "m",
+            "metric": "optical_axis_Z",
+            "temporal_status": "host_approximate",
+            "status": "invalid_depth",
+            "message": "距离不可用：目标区域有效深度不足，可能过近、超出测距范围、被遮挡或表面无法有效测量。"
+          }
+        }
+      ]
+    },
+    {
+      "frame": 7,
+      "objects": []
+    },
+    {
+      "frame": 8,
+      "objects": []
+    },
+    {
+      "frame": 9,
+      "objects": []
+    },
+    {
+      "frame": 10,
+      "objects": []
+    },
+    {
+      "frame": 11,
+      "objects": []
+    },
+    {
+      "frame": 12,
+      "objects": []
+    },
+    {
+      "frame": 13,
+      "objects": []
+    },
+    {
+      "frame": 14,
+      "objects": []
+    },
+    {
+      "frame": 15,
+      "objects": []
+    }
+  ]
+}

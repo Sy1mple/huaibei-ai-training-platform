@@ -1,0 +1,47 @@
+[
+  {
+    "task": "classification",
+    "device": "cuda:0",
+    "ms": 8.08,
+    "status": "passed"
+  },
+  {
+    "task": "detection",
+    "device": "cuda:0",
+    "ms": 31.41,
+    "status": "passed"
+  },
+  {
+    "task": "segmentation",
+    "device": "cuda:0",
+    "ms": 32.67,
+    "status": "passed"
+  },
+  {
+    "task": "face",
+    "device": "cuda:0",
+    "ms": 17.17,
+    "status": "passed"
+  },
+  {
+    "task": "pose",
+    "device": "cuda:0",
+    "ms": 102.71,
+    "status": "passed"
+  },
+  {
+    "task": "video-classification",
+    "status": "passed",
+    "device": "cuda:0"
+  },
+  {
+    "task": "video-detection",
+    "status": "passed",
+    "device": "cuda:0"
+  },
+  {
+    "task": "video-segmentation",
+    "status": "passed",
+    "device": "cuda:0"
+  }
+]

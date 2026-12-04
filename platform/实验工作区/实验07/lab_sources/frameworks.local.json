@@ -1,0 +1,11 @@
+{
+  "paddle": {
+    "python": "/home/nvidia/ai-course/.venv-paddle-gpu/bin/python"
+  },
+  "torch": {
+    "python": ""
+  },
+  "tensorflow": {
+    "python": ""
+  }
+}

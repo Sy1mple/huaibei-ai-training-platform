@@ -1,0 +1,92 @@
+{
+  "status": "passed",
+  "url": "http://127.0.0.1:14220/notebook.html",
+  "engine": "Tuanjie WebGL",
+  "source": "KiskuAryan/DigitalTwinUnity",
+  "checks": {
+    "engine_loaded": true,
+    "default_review": true,
+    "pause_stops_flow": true,
+    "json_export": true,
+    "reset": true
+  },
+  "page_errors": [],
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ],
+  "initial_state": {
+    "engine": "Tuanjie",
+    "sourceProject": "KiskuAryan/DigitalTwinUnity",
+    "sessionId": "preview",
+    "modelConnected": false,
+    "isRunning": true,
+    "isJammed": false,
+    "spawned": 2,
+    "review": 0,
+    "passed": 0,
+    "rejected": 0,
+    "events": []
+  },
+  "running_state": {
+    "engine": "Tuanjie",
+    "sourceProject": "KiskuAryan/DigitalTwinUnity",
+    "sessionId": "preview",
+    "modelConnected": false,
+    "isRunning": true,
+    "isJammed": false,
+    "spawned": 6,
+    "review": 2,
+    "passed": 0,
+    "rejected": 0,
+    "events": [
+      {
+        "productId": "WP-60001",
+        "type": "inspection",
+        "decision": "review",
+        "status": "not_connected",
+        "source": "reserved_adapter",
+        "time": 6.459000110626221
+      },
+      {
+        "productId": "WP-60002",
+        "type": "inspection",
+        "decision": "review",
+        "status": "not_connected",
+        "source": "reserved_adapter",
+        "time": 8.859999656677246
+      },
+      {
+        "productId": "WP-60003",
+        "type": "inspection",
+        "decision": "review",
+        "status": "not_connected",
+        "source": "reserved_adapter",
+        "time": 11.270000457763672
+      },
+      {
+        "productId": "WP-60001",
+        "type": "completed",
+        "decision": "review",
+        "status": "not_connected",
+        "source": "reserved_adapter",
+        "time": 13.020000457763672
+      },
+      {
+        "productId": "WP-60004",
+        "type": "inspection",
+        "decision": "review",
+        "status": "not_connected",
+        "source": "reserved_adapter",
+        "time": 13.699999809265137
+      },
+      {
+        "productId": "WP-60002",
+        "type": "completed",
+        "decision": "review",
+        "status": "not_connected",
+        "source": "reserved_adapter",
+        "time": 15.430000305175781
+      }
+    ]
+  }
+}

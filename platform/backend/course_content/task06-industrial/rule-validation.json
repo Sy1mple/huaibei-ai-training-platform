@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "quality_assets": 80,
+      "group_split": "passed",
+      "mask_leakage": "none",
+      "metrics": "passed"
+    },
+    {
+      "unknown_depth_and_alarm_latch": "passed"
+    },
+    {
+      "voice_read_only_commands": "passed"
+    },
+    {
+      "task": 6,
+      "persistent_controls": 30,
+      "sample_import": "passed",
+      "no_automatic_camera": true
+    },
+    {
+      "task": 7,
+      "persistent_controls": 30,
+      "sample_import": "passed",
+      "no_automatic_camera": true
+    },
+    {
+      "actual_gpu": "passed",
+      "people": 2,
+      "person_z_m": [
+        2.028,
+        2.053
+      ],
+      "depth_status": [
+        "ok_approximate",
+        "ok_approximate"
+      ]
+    },
+    {
+      "invalid_depth_still_detects_people": 2,
+      "unknown_not_safe": "passed",
+      "ordinary_image_distance": "not_applicable"
+    }
+  ],
+  "hardware_capture": "not_run",
+  "real_wake": "not_run",
+  "speaker": "not_run"
+}

@@ -1,0 +1,33 @@
+{
+  "status": "deployed",
+  "backup": "/home/nvidia/ai-course/.course-backups/microcourses-20261201-120726",
+  "asset_directory": "/var/www/ai-course/microcourses/v1",
+  "videos": 9,
+  "changed_files": [
+    {
+      "updated": "/var/www/ai-course/microcourses/v1/microcourses.js"
+    },
+    {
+      "updated": "/var/www/ai-course/microcourses/v1/microcourses.css"
+    },
+    {
+      "updated": "/home/nvidia/ai-course/task01-app/web/training.html"
+    },
+    {
+      "updated": "/home/nvidia/ai-course/task01-app/web/courses.html"
+    }
+  ],
+  "pages": [
+    "/courses",
+    "/training/01",
+    "/training/02",
+    "/training/03",
+    "/training/04",
+    "/training/05",
+    "/training/06",
+    "/training/07",
+    "/training/08",
+    "/training/09"
+  ],
+  "service_action": "nginx reload only; existing notebook sessions retained"
+}

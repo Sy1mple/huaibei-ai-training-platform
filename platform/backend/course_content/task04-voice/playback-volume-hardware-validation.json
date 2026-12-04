@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "commands": [
+    {
+      "command": [
+        "amixer",
+        "-q",
+        "-c",
+        "Device",
+        "sset",
+        "PCM",
+        "100%"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "aplay",
+        "-q",
+        "-D",
+        "plughw:CARD=Device,DEV=0"
+      ],
+      "returncode": 0
+    }
+  ],
+  "playback_seconds": 1,
+  "left_volume": 100,
+  "right_volume": 100,
+  "unmuted": true,
+  "audibility": "not_verified_by_microphone"
+}

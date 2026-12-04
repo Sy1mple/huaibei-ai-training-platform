@@ -1,0 +1,507 @@
+{
+  "source": "uploaded_video",
+  "count": 16,
+  "frames": [
+    {
+      "has_depth": false,
+      "alignment": "not_applicable",
+      "scale_mm": null,
+      "width": 640,
+      "height": 480,
+      "hardware_sync": false,
+      "temporal_status": "not_applicable",
+      "distance_allowed": false,
+      "host_gap_ms": null,
+      "timestamps": {
+        "depth_host_us": 0,
+        "color_host_us": 0
+      },
+      "rgb_intrinsic": {},
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 0,
+      "file": "frame-0000.npz",
+      "source": "uploaded_video",
+      "valid_ratio": 0.0,
+      "sha256": "16ae367fafa6eed8815adf52995fde999c28f3ab50cbb2dcd88684f722819a3c"
+    },
+    {
+      "has_depth": false,
+      "alignment": "not_applicable",
+      "scale_mm": null,
+      "width": 640,
+      "height": 480,
+      "hardware_sync": false,
+      "temporal_status": "not_applicable",
+      "distance_allowed": false,
+      "host_gap_ms": null,
+      "timestamps": {
+        "depth_host_us": 142857,
+        "color_host_us": 0
+      },
+      "rgb_intrinsic": {},
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 1,
+      "file": "frame-0001.npz",
+      "source": "uploaded_video",
+      "valid_ratio": 0.0,
+      "sha256": "244b2ffabf9df8c25afc76b5490eea5aa26ccd6e26dee1c4fad01f24aee31767"
+    },
+    {
+      "has_depth": false,
+      "alignment": "not_applicable",
+      "scale_mm": null,
+      "width": 640,
+      "height": 480,
+      "hardware_sync": false,
+      "temporal_status": "not_applicable",
+      "distance_allowed": false,
+      "host_gap_ms": null,
+      "timestamps": {
+        "depth_host_us": 285714,
+        "color_host_us": 0
+      },
+      "rgb_intrinsic": {},
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 2,
+      "file": "frame-0002.npz",
+      "source": "uploaded_video",
+      "valid_ratio": 0.0,
+      "sha256": "7a935e49f715bfb9fe54c02a1ec2bd2589234fac7d13bc3ccdb5e5c8954573cf"
+    },
+    {
+      "has_depth": false,
+      "alignment": "not_applicable",
+      "scale_mm": null,
+      "width": 640,
+      "height": 480,
+      "hardware_sync": false,
+      "temporal_status": "not_applicable",
+      "distance_allowed": false,
+      "host_gap_ms": null,
+      "timestamps": {
+        "depth_host_us": 428571,
+        "color_host_us": 0
+      },
+      "rgb_intrinsic": {},
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 3,
+      "file": "frame-0003.npz",
+      "source": "uploaded_video",
+      "valid_ratio": 0.0,
+      "sha256": "9e4047c1dcf0756a1b9ff512fb8b1d2fabdd176af091a75819829524f8504915"
+    },
+    {
+      "has_depth": false,
+      "alignment": "not_applicable",
+      "scale_mm": null,
+      "width": 640,
+      "height": 480,
+      "hardware_sync": false,
+      "temporal_status": "not_applicable",
+      "distance_allowed": false,
+      "host_gap_ms": null,
+      "timestamps": {
+        "depth_host_us": 571429,
+        "color_host_us": 0
+      },
+      "rgb_intrinsic": {},
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 4,
+      "file": "frame-0004.npz",
+      "source": "uploaded_video",
+      "valid_ratio": 0.0,
+      "sha256": "cbef822b7629184d92476fe2297079e82bd6334ec7392a1f13b9d19546610f9b"
+    },
+    {
+      "has_depth": false,
+      "alignment": "not_applicable",
+      "scale_mm": null,
+      "width": 640,
+      "height": 480,
+      "hardware_sync": false,
+      "temporal_status": "not_applicable",
+      "distance_allowed": false,
+      "host_gap_ms": null,
+      "timestamps": {
+        "depth_host_us": 714286,
+        "color_host_us": 0
+      },
+      "rgb_intrinsic": {},
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 5,
+      "file": "frame-0005.npz",
+      "source": "uploaded_video",
+      "valid_ratio": 0.0,
+      "sha256": "6ef1082a24505160a58d6937b1952c82677914322ce9dd19020208093ad15e94"
+    },
+    {
+      "has_depth": false,
+      "alignment": "not_applicable",
+      "scale_mm": null,
+      "width": 640,
+      "height": 480,
+      "hardware_sync": false,
+      "temporal_status": "not_applicable",
+      "distance_allowed": false,
+      "host_gap_ms": null,
+      "timestamps": {
+        "depth_host_us": 857143,
+        "color_host_us": 0
+      },
+      "rgb_intrinsic": {},
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 6,
+      "file": "frame-0006.npz",
+      "source": "uploaded_video",
+      "valid_ratio": 0.0,
+      "sha256": "4aaa1c0fd6290766e12555bd79e70e4711e3f1aa1ec05a2b16d4ae9aac541691"
+    },
+    {
+      "has_depth": false,
+      "alignment": "not_applicable",
+      "scale_mm": null,
+      "width": 640,
+      "height": 480,
+      "hardware_sync": false,
+      "temporal_status": "not_applicable",
+      "distance_allowed": false,
+      "host_gap_ms": null,
+      "timestamps": {
+        "depth_host_us": 1000000,
+        "color_host_us": 0
+      },
+      "rgb_intrinsic": {},
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 7,
+      "file": "frame-0007.npz",
+      "source": "uploaded_video",
+      "valid_ratio": 0.0,
+      "sha256": "ad9ad25104e4864b67913df834f2afcc52f878cb3911bf7ff837f9aa719218b6"
+    },
+    {
+      "has_depth": false,
+      "alignment": "not_applicable",
+      "scale_mm": null,
+      "width": 640,
+      "height": 480,
+      "hardware_sync": false,
+      "temporal_status": "not_applicable",
+      "distance_allowed": false,
+      "host_gap_ms": null,
+      "timestamps": {
+        "depth_host_us": 1142857,
+        "color_host_us": 0
+      },
+      "rgb_intrinsic": {},
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 8,
+      "file": "frame-0008.npz",
+      "source": "uploaded_video",
+      "valid_ratio": 0.0,
+      "sha256": "cb0d105ddcddce1fa64b5cc691728e9100d3a4fddd729fdccc1d3da5ad61afa8"
+    },
+    {
+      "has_depth": false,
+      "alignment": "not_applicable",
+      "scale_mm": null,
+      "width": 640,
+      "height": 480,
+      "hardware_sync": false,
+      "temporal_status": "not_applicable",
+      "distance_allowed": false,
+      "host_gap_ms": null,
+      "timestamps": {
+        "depth_host_us": 1285714,
+        "color_host_us": 0
+      },
+      "rgb_intrinsic": {},
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 9,
+      "file": "frame-0009.npz",
+      "source": "uploaded_video",
+      "valid_ratio": 0.0,
+      "sha256": "3bb0cd14f116362a4317bbc66edb376a2cd2f0b3fb739446dd0e180df4dd0a97"
+    },
+    {
+      "has_depth": false,
+      "alignment": "not_applicable",
+      "scale_mm": null,
+      "width": 640,
+      "height": 480,
+      "hardware_sync": false,
+      "temporal_status": "not_applicable",
+      "distance_allowed": false,
+      "host_gap_ms": null,
+      "timestamps": {
+        "depth_host_us": 1428571,
+        "color_host_us": 0
+      },
+      "rgb_intrinsic": {},
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 10,
+      "file": "frame-0010.npz",
+      "source": "uploaded_video",
+      "valid_ratio": 0.0,
+      "sha256": "0cd8a997b05e2cf4d6750d330f45aafee720297f1d25c7aeb4aed230a3ebff8d"
+    },
+    {
+      "has_depth": false,
+      "alignment": "not_applicable",
+      "scale_mm": null,
+      "width": 640,
+      "height": 480,
+      "hardware_sync": false,
+      "temporal_status": "not_applicable",
+      "distance_allowed": false,
+      "host_gap_ms": null,
+      "timestamps": {
+        "depth_host_us": 1571429,
+        "color_host_us": 0
+      },
+      "rgb_intrinsic": {},
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 11,
+      "file": "frame-0011.npz",
+      "source": "uploaded_video",
+      "valid_ratio": 0.0,
+      "sha256": "f14c4a76fd1b6c47cdb0dc752f2beff6ba8803ef889d55fd3ba4cdf7a7374231"
+    },
+    {
+      "has_depth": false,
+      "alignment": "not_applicable",
+      "scale_mm": null,
+      "width": 640,
+      "height": 480,
+      "hardware_sync": false,
+      "temporal_status": "not_applicable",
+      "distance_allowed": false,
+      "host_gap_ms": null,
+      "timestamps": {
+        "depth_host_us": 1714286,
+        "color_host_us": 0
+      },
+      "rgb_intrinsic": {},
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 12,
+      "file": "frame-0012.npz",
+      "source": "uploaded_video",
+      "valid_ratio": 0.0,
+      "sha256": "70852c3cea22dcf6ad1ca0f632e6a26229c24226bfe63344d3cba99d9edfb71d"
+    },
+    {
+      "has_depth": false,
+      "alignment": "not_applicable",
+      "scale_mm": null,
+      "width": 640,
+      "height": 480,
+      "hardware_sync": false,
+      "temporal_status": "not_applicable",
+      "distance_allowed": false,
+      "host_gap_ms": null,
+      "timestamps": {
+        "depth_host_us": 1857143,
+        "color_host_us": 0
+      },
+      "rgb_intrinsic": {},
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 13,
+      "file": "frame-0013.npz",
+      "source": "uploaded_video",
+      "valid_ratio": 0.0,
+      "sha256": "1ea138fc40e635047ccbff34b6f88beca8791c1b7ab65665b4276ab58bb5ee59"
+    },
+    {
+      "has_depth": false,
+      "alignment": "not_applicable",
+      "scale_mm": null,
+      "width": 640,
+      "height": 480,
+      "hardware_sync": false,
+      "temporal_status": "not_applicable",
+      "distance_allowed": false,
+      "host_gap_ms": null,
+      "timestamps": {
+        "depth_host_us": 2000000,
+        "color_host_us": 0
+      },
+      "rgb_intrinsic": {},
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 14,
+      "file": "frame-0014.npz",
+      "source": "uploaded_video",
+      "valid_ratio": 0.0,
+      "sha256": "357b92a45e6385b987c04f8cec0ef34a8bd076d25aee34f9192a2cdef34d9394"
+    },
+    {
+      "has_depth": false,
+      "alignment": "not_applicable",
+      "scale_mm": null,
+      "width": 640,
+      "height": 480,
+      "hardware_sync": false,
+      "temporal_status": "not_applicable",
+      "distance_allowed": false,
+      "host_gap_ms": null,
+      "timestamps": {
+        "depth_host_us": 2142857,
+        "color_host_us": 0
+      },
+      "rgb_intrinsic": {},
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 15,
+      "file": "frame-0015.npz",
+      "source": "uploaded_video",
+      "valid_ratio": 0.0,
+      "sha256": "5f9ff1c2c4752a4ff2d124e103c445a5b7d0c3e44eeabf48c79e27fb1ec2330a"
+    }
+  ],
+  "mode": "not_applicable",
+  "sdk_depth_mode": null,
+  "depth_fps_measured": 7.0,
+  "compatibility_resample": false,
+  "has_depth": false
+}

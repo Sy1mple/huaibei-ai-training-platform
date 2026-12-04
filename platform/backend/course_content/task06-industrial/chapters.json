@@ -1,0 +1,241 @@
+{
+  "task": 6,
+  "title": "产品质量检测系统搭建",
+  "chapter_count": 10,
+  "index_notebook": "06_产品质量检测系统搭建.ipynb",
+  "version": "4.0",
+  "chapters": [
+    {
+      "index": 0,
+      "id": "industrial-00",
+      "title": "产品质量检测需求与合格标准",
+      "goal": "将缺陷定义、检测区域、最小缺陷面积和放行规则写成配置。当前演示是表面缺陷的参考残差基线，不是已经训练的工业缺陷深度模型；实训3的人像分割不能当作产品缺陷模型。像素面积不等于平方毫米，物理尺寸需相机标定及几何条件。",
+      "notebook": "06_00_产品质量检测需求与合格标准.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/06/chapters/00/launch",
+      "sha256": "7e3ce5496d044541912b19c178675b0f2f6649d72b628504e54b62259a459384"
+    },
+    {
+      "index": 1,
+      "id": "industrial-01",
+      "title": "产品缺陷数据集整理与标注",
+      "goal": "使用带像素标注的公开KolektorSDD子集。按产品组kosNN划分，确保同一产品的不同视角不会跨训练、验证与测试集。标注用于评价与训练，不能在推理时读取测试标注来生成预测。",
+      "notebook": "06_01_产品缺陷数据集整理与标注.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/06/chapters/01/launch",
+      "sha256": "811cce4704f40dbed8ed578a4573bbe9062f494d36dcd9815d2b837a42a18bfa"
+    },
+    {
+      "index": 2,
+      "id": "industrial-02",
+      "title": "产品定位与检测区域提取",
+      "goal": "先明确工作区域，再提取缺陷，避免背景与产品边缘污染检测。示例用阈值和轮廓实现传统视觉定位，不声称已部署能识别所有工业产品的通用检测模型。ROI变化会影响判定阈值，需保留坐标与原图。",
+      "notebook": "06_02_产品定位与检测区域提取.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/06/chapters/02/launch",
+      "sha256": "7df4adc775cc2a3e8a9d429f8ddf1448b74a7942da5ccff21aeec091aa2ef078"
+    },
+    {
+      "index": 3,
+      "id": "industrial-03",
+      "title": "产品外观缺陷检测",
+      "goal": "使用训练集合格图像的中位参考与局部高通残差寻找异常。高通能减弱缓慢光照变化，但产品纹理变化仍会带来误报。保持参考、输入与输出分离，公开缺陷标签只能用于后续评估。",
+      "notebook": "06_03_产品外观缺陷检测.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/06/chapters/03/launch",
+      "sha256": "1647d8de71f04a71aea55960bb54d7dfe992df17070ca95df416a2a915d64a18"
+    },
+    {
+      "index": 4,
+      "id": "industrial-04",
+      "title": "产品缺陷区域分割与面积统计",
+      "goal": "把异常分数二值化，再用连通区域删除小噪点，得到缺陷候选掩码。缺陷框、像素面积和占比应同时保存。空掩码是有效的无候选结果；不能因此伪造一个缺陷框。",
+      "notebook": "06_04_产品缺陷区域分割与面积统计.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/06/chapters/04/launch",
+      "sha256": "8aff0c32f8e65f9b9f494bdd8ed9dd184fa22c0b736b28fdd71f09550bf7823b"
+    },
+    {
+      "index": 5,
+      "id": "industrial-05",
+      "title": "产品质量判定与参数调整",
+      "goal": "在验证集选择阈值和最小区域面积，最后才在测试集报告一次结果。指标包括误检、漏检、精确率、召回率和F1。不能使用测试标注挑出最好参数后再称为独立测试结果。",
+      "notebook": "06_05_产品质量判定与参数调整.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/06/chapters/05/launch",
+      "sha256": "d23dee263df91c8933eceef0cc47358dd1ff52f022b8fa8f465ecb451a35e3ba"
+    },
+    {
+      "index": 6,
+      "id": "industrial-06",
+      "title": "连续产品质量检测与结果统计",
+      "goal": "逐张输入建立产品检验记录，结果与产品编号绑定。该数据集不是流水线视频，示例是按序处理独立产品图片，不能宣称完成真实传送带测速或产品跟踪。实训5的产线接口后续可读取相同JSON结构。",
+      "notebook": "06_06_连续产品质量检测与结果统计.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/06/chapters/06/launch",
+      "sha256": "8745ee79f1373f27f9120483e639e825e4556e8ec49d92de8ac3a7a20fa7b17b"
+    },
+    {
+      "index": 7,
+      "id": "industrial-07",
+      "title": "产品质量检测误检漏检与分割评估",
+      "goal": "分类结果与像素分割结果分开评价。IoU适用于预测和标注在同一坐标系时；预测、标注均空时返回None，另记为无缺陷样本，避免用大量空白样本抬高平均IoU。",
+      "notebook": "06_07_产品质量检测误检漏检与分割评估.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/06/chapters/07/launch",
+      "sha256": "a704cd9c1b79d85f4e2db6c5f3ad559fc572288fd1a6b0854b39b5fa64dd31bd"
+    },
+    {
+      "index": 8,
+      "id": "industrial-08",
+      "title": "产品质检结果语音查询与播报",
+      "goal": "复用实训4和9的USB录音、真实唤醒、GPU识别与开发板播报接口。明确指令仅用于查询结果；识别错误不能改变产品判定。文件输入、文本测试与真实硬件唤醒分别记录来源，不混为一项通过。",
+      "notebook": "06_08_产品质检结果语音查询与播报.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/06/chapters/08/launch",
+      "sha256": "cc4b4a00b220220978678b251fa68915a6770f3358c79b36166140c8f2671769"
+    },
+    {
+      "index": 9,
+      "id": "industrial-09",
+      "title": "产品质量检测系统集成与运行",
+      "goal": "组合输入、参考基线、缺陷掩码、OK/NG、统计与语音查询，输出可复查报告。现场SDK采集不保证与公开数据同一产品和光照，必须重新建立合格参考并重新验证，不能直接宣称具有现场工业检验精度。",
+      "notebook": "06_09_产品质量检测系统集成与运行.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/06/chapters/09/launch",
+      "sha256": "594f6aa3488b0f5d903a71c1795379929fec25289e188b07075f5923ba8694d5"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "kernel": "python3",
+    "chapters": [
+      {
+        "index": 0,
+        "notebook": "06_00_产品质检需求与合格标准.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 3.34
+      },
+      {
+        "index": 1,
+        "notebook": "06_01_产品缺陷数据集与标注.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 2.17
+      },
+      {
+        "index": 2,
+        "notebook": "06_02_产品定位与检测区域提取.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 2.15
+      },
+      {
+        "index": 3,
+        "notebook": "06_03_产品外观异常检测.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 2.63
+      },
+      {
+        "index": 4,
+        "notebook": "06_04_缺陷区域分割与面积统计.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 2.66
+      },
+      {
+        "index": 5,
+        "notebook": "06_05_合格判定与验证集调参.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 9.94
+      },
+      {
+        "index": 6,
+        "notebook": "06_06_连续产品检测与结果统计.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 3.13
+      },
+      {
+        "index": 7,
+        "notebook": "06_07_质检误检漏检与分割评估.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 3.76
+      },
+      {
+        "index": 8,
+        "notebook": "06_08_质检语音查询与结果播报.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 2.45
+      },
+      {
+        "index": 9,
+        "notebook": "06_09_产品质量检测系统综合搭建.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 4.01
+      }
+    ],
+    "chapters_executed": 10
+  },
+  "capabilities": [
+    "product_roi",
+    "defect_segmentation_classical_baseline",
+    "quality_decision",
+    "evaluation",
+    "voice_query",
+    "board_tts"
+  ],
+  "limitations": [
+    "质检算法为传统参考残差基线，并非已训练工业缺陷DNN",
+    "现场产品需重新采集合格参考并验证",
+    "像素面积未标定为实际物理面积"
+  ],
+  "naming_revision": "2026-12-01-parameter-alignment",
+  "naming_basis": "用户提供的技术参数第12.1条及对应功能条款；标题不替代功能验收"
+}

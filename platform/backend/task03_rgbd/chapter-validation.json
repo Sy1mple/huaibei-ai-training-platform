@@ -1,0 +1,222 @@
+{
+  "status": "passed",
+  "chapters_executed": 14,
+  "kernel": "python3",
+  "scope": "两种深度输出模式分别执行14节Notebook；真实RGB-D识别和距离显示；学生独立题保持pending；未进行尺量精度标定",
+  "chapters": [
+    {
+      "index": 0,
+      "title": "深度摄像头采集与RGB-D数据认识",
+      "status": "passed",
+      "seconds": 3.04,
+      "notebook_sha256": "dc71f92a991043ab655c1f628f3ba4764d0d21eb6d762d5e54b64401fa29335b",
+      "code_cells": 9,
+      "valid_distance_records": 1,
+      "unknown_distance_records": 0,
+      "report": "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/00/实验结果/task03-0-practice-20261130-190854/report.json",
+      "videos": [],
+      "gifs": []
+    },
+    {
+      "index": 1,
+      "title": "RGB-D数据集整理与标注",
+      "status": "passed",
+      "seconds": 2.3,
+      "notebook_sha256": "0f61cc164f9c94bd1f18ac5ea5e6582b5d691aa6199efb23b06f8579ff85041e",
+      "code_cells": 9,
+      "valid_distance_records": 0,
+      "unknown_distance_records": 0,
+      "report": "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/01/实验结果/task03-1-practice-20261130-190856/report.json",
+      "videos": [],
+      "gifs": []
+    },
+    {
+      "index": 2,
+      "title": "RGB与深度配准及稳健测距",
+      "status": "passed",
+      "seconds": 2.32,
+      "notebook_sha256": "36a3470cb80130dfa587ba225ce6aefa523c02c70b0b434d90da5f6cffdb363e",
+      "code_cells": 9,
+      "valid_distance_records": 6,
+      "unknown_distance_records": 0,
+      "report": "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/02/实验结果/task03-2-practice-20261130-190859/report.json",
+      "videos": [],
+      "gifs": []
+    },
+    {
+      "index": 3,
+      "title": "图像目标分类与区域距离显示",
+      "status": "passed",
+      "seconds": 2.73,
+      "notebook_sha256": "2462c2ca2c0dff916022a19dac927f06d7b1f9db04b8630d95193b893aba1b85",
+      "code_cells": 9,
+      "valid_distance_records": 1,
+      "unknown_distance_records": 0,
+      "report": "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/03/实验结果/task03-3-practice-20261130-190901/report.json",
+      "videos": [],
+      "gifs": []
+    },
+    {
+      "index": 4,
+      "title": "视频目标分类与距离时序",
+      "status": "passed",
+      "seconds": 5.28,
+      "notebook_sha256": "7bd0de0a76f91368109df214b736344569fd239ed5fe1f8d2a626e3474d8f22e",
+      "code_cells": 9,
+      "valid_distance_records": 16,
+      "unknown_distance_records": 0,
+      "report": "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/04/实验结果/task03-4-practice-20261130-190904/report.json",
+      "videos": [
+        {
+          "file": "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/04/实验结果/task03-4-practice-20261130-190904/classification-distance.avi",
+          "decoded_frames": 16
+        }
+      ],
+      "gifs": [
+        "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/04/实验结果/task03-4-practice-20261130-190904/classification-preview.gif"
+      ]
+    },
+    {
+      "index": 5,
+      "title": "图像目标检测与逐物体测距",
+      "status": "passed",
+      "seconds": 2.88,
+      "notebook_sha256": "24f5c35c134d83364ffdcb181c5433a22fdf8d2aa311997d90768700f2b45289",
+      "code_cells": 9,
+      "valid_distance_records": 1,
+      "unknown_distance_records": 0,
+      "report": "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/05/实验结果/task03-5-practice-20261130-190909/report.json",
+      "videos": [],
+      "gifs": []
+    },
+    {
+      "index": 6,
+      "title": "视频目标检测与距离变化分析",
+      "status": "passed",
+      "seconds": 5.93,
+      "notebook_sha256": "4819212e701e32214da93d0d00479c2112c52da9a7603a32bfdfe23108ac71cc",
+      "code_cells": 9,
+      "valid_distance_records": 32,
+      "unknown_distance_records": 0,
+      "report": "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/06/实验结果/task03-6-practice-20261130-190912/report.json",
+      "videos": [
+        {
+          "file": "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/06/实验结果/task03-6-practice-20261130-190912/detection-distance.avi",
+          "decoded_frames": 16
+        }
+      ],
+      "gifs": [
+        "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/06/实验结果/task03-6-practice-20261130-190912/detection-preview.gif"
+      ]
+    },
+    {
+      "index": 7,
+      "title": "图像目标分割与前景距离",
+      "status": "passed",
+      "seconds": 2.75,
+      "notebook_sha256": "93bf3aa5d36cbe194ab03e148d662299f08f877655c17609bbf174f5491d8b60",
+      "code_cells": 9,
+      "valid_distance_records": 6,
+      "unknown_distance_records": 0,
+      "report": "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/07/实验结果/task03-7-practice-20261130-190918/report.json",
+      "videos": [],
+      "gifs": []
+    },
+    {
+      "index": 8,
+      "title": "视频目标分割与前景距离时序",
+      "status": "passed",
+      "seconds": 5.6,
+      "notebook_sha256": "90299dbabdd285809f99b9680b88af33040e8496d2a36f89314549822beff2a9",
+      "code_cells": 9,
+      "valid_distance_records": 16,
+      "unknown_distance_records": 0,
+      "report": "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/08/实验结果/task03-8-practice-20261130-190921/report.json",
+      "videos": [
+        {
+          "file": "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/08/实验结果/task03-8-practice-20261130-190921/segmentation-distance.avi",
+          "decoded_frames": 16
+        }
+      ],
+      "gifs": [
+        "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/08/实验结果/task03-8-practice-20261130-190921/segmentation-preview.gif"
+      ]
+    },
+    {
+      "index": 9,
+      "title": "人脸检测与人脸区域测距",
+      "status": "passed",
+      "seconds": 2.81,
+      "notebook_sha256": "54b7163b270d1e961a0ae5a2a0141fd73943aaf9f30c133bd5b306c1bc78563f",
+      "code_cells": 9,
+      "valid_distance_records": 7,
+      "unknown_distance_records": 0,
+      "report": "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/09/实验结果/task03-9-practice-20261130-190926/report.json",
+      "videos": [],
+      "gifs": []
+    },
+    {
+      "index": 10,
+      "title": "人体姿态检测与关键点深度",
+      "status": "passed",
+      "seconds": 3.74,
+      "notebook_sha256": "7131809cdc0fc02c2e2a2cdd49408d6bd0710767f83e9f7fb0a7b1a3342532fc",
+      "code_cells": 9,
+      "valid_distance_records": 12,
+      "unknown_distance_records": 2,
+      "report": "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/pose-1280/10/实验结果/task03-10-practice-20261130-191139/report.json",
+      "videos": [],
+      "gifs": []
+    },
+    {
+      "index": 11,
+      "title": "算法效果与深度测距评估",
+      "status": "passed",
+      "seconds": 2.88,
+      "notebook_sha256": "81cb61b945c218d12de49422f32d0acb8fc123012ca647dbbb5855a298f54193",
+      "code_cells": 9,
+      "valid_distance_records": 0,
+      "unknown_distance_records": 0,
+      "report": "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/11/实验结果/task03-11-practice-20261130-190932/report.json",
+      "videos": [],
+      "gifs": []
+    },
+    {
+      "index": 12,
+      "title": "性能测量与RGB-D鲁棒性实验",
+      "status": "passed",
+      "seconds": 3.59,
+      "notebook_sha256": "d8495e839290cb6a4147c6f1e628cf485b4845aaa6f2a134361df439bfde488a",
+      "code_cells": 9,
+      "valid_distance_records": 1,
+      "unknown_distance_records": 1,
+      "report": "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/12/实验结果/task03-12-practice-20261130-190935/report.json",
+      "videos": [],
+      "gifs": []
+    },
+    {
+      "index": 13,
+      "title": "综合项目：物体识别与距离可视化",
+      "status": "passed",
+      "seconds": 6.2,
+      "notebook_sha256": "7036112509a722250a0cca81ece9308d44f55dedca543000ee504550cb4bc5fc",
+      "code_cells": 9,
+      "valid_distance_records": 0,
+      "unknown_distance_records": 0,
+      "report": "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/13/实验结果/task03-13-practice-20261130-190939/report.json",
+      "videos": [
+        {
+          "file": "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/13/实验结果/task03-13-practice-20261130-190939/project-distance.avi",
+          "decoded_frames": 16
+        }
+      ],
+      "gifs": [
+        "/home/nvidia/ai-course/.course-upgrades/task03-acceptance-final/1280/13/实验结果/task03-13-practice-20261130-190939/project-preview.gif"
+      ]
+    }
+  ],
+  "mode_runs": {
+    "1280x1024@7": "14/14 passed",
+    "640x480@30_compatibility_output": "14/14 passed"
+  }
+}

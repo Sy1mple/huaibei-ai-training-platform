@@ -1,0 +1,264 @@
+{
+  "task": 7,
+  "title": "生产安全监控系统搭建",
+  "chapter_count": 11,
+  "index_notebook": "07_生产安全监控系统搭建.ipynb",
+  "version": "4.0",
+  "chapters": [
+    {
+      "index": 0,
+      "id": "industrial-00",
+      "title": "生产安全监控场景与规则设计",
+      "goal": "将监控目标、危险区域和告警确认规则写成配置。视觉推理提供人员框与姿态，业务规则决定是否告警。课堂系统不接真实设备急停，也不能作为未经认证的生产安全保障系统。",
+      "notebook": "07_00_生产安全监控场景与规则设计.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/07/chapters/00/launch",
+      "sha256": "7b1ec1a30103a2504695c258e222ccfa8c10c4279e1d5f9a89053e543df0c30a"
+    },
+    {
+      "index": 1,
+      "id": "industrial-01",
+      "title": "监控图像视频与RGB-D数据读取",
+      "goal": "默认使用公开TUM RGB-D连续帧，不访问电脑摄像头。上传普通图片可以正常检测，未提供深度时距离不适用。开发板SDK采集需手动点击，RGB-D两种模式分别使用，不把它们当彩色与深度分辨率组合。",
+      "notebook": "07_01_监控图像视频与RGB-D数据读取.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/07/chapters/01/launch",
+      "sha256": "73f753c12e51f968f91813860a46a1b07d7de92d6130ce5cd919e32822a2c82e"
+    },
+    {
+      "index": 2,
+      "id": "industrial-02",
+      "title": "人员检测与区域人数统计",
+      "goal": "复用实训3已经部署的TensorRT人员检测，不新增CPU回退。计数是当前帧可见人员检测数，不是唯一人员总数；没有身份跟踪不能宣称跨帧去重人数。",
+      "notebook": "07_02_人员检测与区域人数统计.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/07/chapters/02/launch",
+      "sha256": "e0beb33a597ea96dbdabf232f5c6f823429af24abd79fa53e1d3158bcebf0d92"
+    },
+    {
+      "index": 3,
+      "id": "industrial-03",
+      "title": "危险区域设置与人员进入检测",
+      "goal": "用多边形表达画面中的危险区域，示例取检测框底边中心作为脚部近似点。框与区域相交不等于脚部进入；透视、遮挡和框误差都会影响判断。像素区域不是自动标定的真实地面区域。",
+      "notebook": "07_03_危险区域设置与人员进入检测.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/07/chapters/03/launch",
+      "sha256": "c9dfccc8d1dc60ecdc0f08d2e6fe469e162c2da699bd68bf86cc8b7205e5512a"
+    },
+    {
+      "index": 4,
+      "id": "industrial-04",
+      "title": "人员距离读取与接近风险判断",
+      "goal": "用配准后的深度估计人员区域轴向Z。该值是人到摄像头的近似轴向距离，不能直接称为人到任意设备的欧氏距离。示例仅用于相机前方距离阈值告警；设备安全距离需额外三维标定。",
+      "notebook": "07_04_人员距离读取与接近风险判断.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/07/chapters/04/launch",
+      "sha256": "ce721ad020101ff353253f54faa88325a0c81a6ad6436eb7910b7dcac40cf1a9"
+    },
+    {
+      "index": 5,
+      "id": "industrial-05",
+      "title": "人体姿态检测与异常动作规则",
+      "goal": "复用实训3姿态模型输出关键点，先检查置信度和可见性，再计算几何特征。关键点或检测框长宽比只能作为可疑动作线索，不是训练并验证过的跌倒识别模型。",
+      "notebook": "07_05_人体姿态检测与异常动作规则.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/07/chapters/05/launch",
+      "sha256": "18387584d53c0c7c10c5cff22f91ad71b69e98fe64cde8897bc8514d060d2498"
+    },
+    {
+      "index": 6,
+      "id": "industrial-06",
+      "title": "连续监控告警确认与解除",
+      "goal": "区域级状态机连续2帧风险才启动，连续3帧明确安全才解除。未知距离或输入中断会重置连续计数，但不能把已有告警自动解除。这里不是目标跟踪；多人交替出现仍属于同一区域状态。",
+      "notebook": "07_06_连续监控告警确认与解除.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/07/chapters/06/launch",
+      "sha256": "ecce883bf9b3133d67f6cbefffc9321a3335df805bbe3f2625b6cfb9450db911"
+    },
+    {
+      "index": 7,
+      "id": "industrial-07",
+      "title": "安全告警截图与事件记录",
+      "goal": "保留输入、检测结果、区域、规则参数与事件状态，让告警可以复查。默认公开序列只有短时片段，不称为长期生产监控。未观察到真实告警时不能写入伪造的现场报警事件。",
+      "notebook": "07_07_安全告警截图与事件记录.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/07/chapters/07/launch",
+      "sha256": "b47b97ecc0b3d5a7c644a1fed56ca7eb22ed0cbd931caecf469440bf78e8f809"
+    },
+    {
+      "index": 8,
+      "id": "industrial-08",
+      "title": "安全监控结果语音查询与告警播报",
+      "goal": "结合实训4语音能力查询人员数量和告警状态，合成为音频后通过开发板按钮播报。语音不能直接关闭监控或强制解除未知状态。真实唤醒需要麦克风事件，文字命令测试另行标记。",
+      "notebook": "07_08_安全监控结果语音查询与告警播报.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/07/chapters/08/launch",
+      "sha256": "3e0b45219e21269cbddea50b6748f5f2e0cc329ef0c94194d78b21a53cf273c5"
+    },
+    {
+      "index": 9,
+      "id": "industrial-09",
+      "title": "安全监控误报漏报与规则评估",
+      "goal": "检测准确率、事件告警准确率和距离有效率是不同指标。没有人工逐帧或事件标注时只能做数据质量检查，不能声称监控准确率。教学标签单元测试要与实际模型结果明确分开。",
+      "notebook": "07_09_安全监控误报漏报与规则评估.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/07/chapters/09/launch",
+      "sha256": "4abd88dca89cdde2f1cd49fea8d255ddfdfa6f0c3653d6ac778390e3cf4162ea"
+    },
+    {
+      "index": 10,
+      "id": "industrial-10",
+      "title": "生产安全监控系统集成与运行",
+      "goal": "组合公开RGB-D或SDK输入、GPU人员检测、多边形区域、距离状态、连续确认、事件留档与语音查询。距离无效保留unknown，语音只读查询。默认短序列属于教学验收，不冒充全天运行和生产认证。",
+      "notebook": "07_10_生产安全监控系统集成与运行.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/07/chapters/10/launch",
+      "sha256": "09925085cd2c2acc6f758da31289b411a2f15c81fd3b9d885eebd1b3d6d30193"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "kernel": "python3",
+    "chapters": [
+      {
+        "index": 0,
+        "notebook": "07_00_生产场景与安全监控规则.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 4.27
+      },
+      {
+        "index": 1,
+        "notebook": "07_01_监控图片视频与RGB-D输入.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 2.72
+      },
+      {
+        "index": 2,
+        "notebook": "07_02_人员检测与区域人数统计.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 3.4
+      },
+      {
+        "index": 3,
+        "notebook": "07_03_危险区域划定与人员进入判断.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 3.22
+      },
+      {
+        "index": 4,
+        "notebook": "07_04_人员距离与接近风险判断.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 3.27
+      },
+      {
+        "index": 5,
+        "notebook": "07_05_人体姿态分析与异常动作规则.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 4.81
+      },
+      {
+        "index": 6,
+        "notebook": "07_06_连续帧确认与告警解除.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 3.53
+      },
+      {
+        "index": 7,
+        "notebook": "07_07_告警截图与事件留档.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 3.23
+      },
+      {
+        "index": 8,
+        "notebook": "07_08_安全监控语音查询与告警播报.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 3.36
+      },
+      {
+        "index": 9,
+        "notebook": "07_09_监控误报漏报与规则评估.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 3.18
+      },
+      {
+        "index": 10,
+        "notebook": "07_10_生产安全监控系统综合搭建.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "exercise": "pending",
+        "report": "incomplete",
+        "default_hardware": "blocked",
+        "seconds": 6.35
+      }
+    ],
+    "chapters_executed": 11
+  },
+  "capabilities": [
+    "gpu_person_detection",
+    "gpu_pose",
+    "rgbd_distance",
+    "danger_zone",
+    "temporal_alarm",
+    "event_video",
+    "voice_query",
+    "board_tts"
+  ],
+  "limitations": [
+    "距离为摄像头近似轴向Z，并非人员到任意机器的欧氏距离",
+    "姿态分析不等于经过训练验证的跌倒识别",
+    "默认短序列，不代表长时间生产验收"
+  ],
+  "naming_revision": "2026-12-01-parameter-alignment",
+  "naming_basis": "用户提供的技术参数第12.1条及对应功能条款；标题不替代功能验收"
+}

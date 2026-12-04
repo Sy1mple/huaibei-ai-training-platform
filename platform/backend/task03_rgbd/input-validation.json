@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "rgbd_notebooks": "14/14",
+  "ordinary_image_notebooks": "11/11",
+  "ordinary_video_notebooks": "3/3",
+  "upload_callbacks": "passed",
+  "paired_depth_round_trip": "exact",
+  "browser_ui_verification": "stopped_by_user",
+  "cells_per_notebook": 24,
+  "input_behavior": "普通图片/视频无深度时距离不适用，识别正常输出；RGB-D并排显示RGB、深度伪彩与7x7毫米数值，可下载配套ZIP"
+}

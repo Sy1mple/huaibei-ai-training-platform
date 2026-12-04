@@ -1,0 +1,199 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "task": 1,
+      "manifest": "passed",
+      "chapters": 10
+    },
+    {
+      "task": 2,
+      "manifest": "passed",
+      "chapters": 17
+    },
+    {
+      "task": 3,
+      "manifest": "passed",
+      "chapters": 14
+    },
+    {
+      "task": 4,
+      "manifest": "passed",
+      "chapters": 14
+    },
+    {
+      "task": 5,
+      "manifest": "passed",
+      "chapters": 12
+    },
+    {
+      "task": 6,
+      "manifest": "passed",
+      "chapters": 10
+    },
+    {
+      "task": 6,
+      "chapter": 0,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 6,
+      "chapter": 1,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 6,
+      "chapter": 2,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 6,
+      "chapter": 3,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 6,
+      "chapter": 4,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 6,
+      "chapter": 5,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 6,
+      "chapter": 6,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 6,
+      "chapter": 7,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 6,
+      "chapter": 8,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 6,
+      "chapter": 9,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 7,
+      "manifest": "passed",
+      "chapters": 11
+    },
+    {
+      "task": 7,
+      "chapter": 0,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 7,
+      "chapter": 1,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 7,
+      "chapter": 2,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 7,
+      "chapter": 3,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 7,
+      "chapter": 4,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 7,
+      "chapter": 5,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 7,
+      "chapter": 6,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 7,
+      "chapter": 7,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 7,
+      "chapter": 8,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 7,
+      "chapter": 9,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 7,
+      "chapter": 10,
+      "launch": "passed",
+      "content": "passed",
+      "integrity": "passed"
+    },
+    {
+      "task": 8,
+      "manifest": "passed",
+      "chapters": 10
+    },
+    {
+      "task": 9,
+      "manifest": "passed",
+      "chapters": 10
+    }
+  ],
+  "auth": "no_course_password",
+  "network": "localhost_and_lan"
+}

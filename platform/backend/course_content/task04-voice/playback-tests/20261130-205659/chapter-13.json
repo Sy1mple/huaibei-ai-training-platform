@@ -1,0 +1,7 @@
+{
+  "players": 1,
+  "callbacks": 1,
+  "volume_percent": 100,
+  "usb_target": true,
+  "public_input": true
+}

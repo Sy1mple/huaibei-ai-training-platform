@@ -1,0 +1,44 @@
+[
+  {
+    "id": "classification",
+    "source_sha256": "c0c3f76d93fa3fd6580652a45618618a220fced18babf65774ed169de0432ad5",
+    "engine_sha256": "b8fc70cf7d44873171890921301b1e32a7c5a710e5775fd10cd4595e46418698",
+    "device": "cuda:0",
+    "precision": "FP16 mixed"
+  },
+  {
+    "id": "detection",
+    "source_sha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+    "engine_sha256": "9d7fa50e1fb9d2d9173e457c39165f19fe8e513cb9a37b53eb4894562fcaedb7",
+    "device": "cuda:0",
+    "precision": "FP16 mixed"
+  },
+  {
+    "id": "segmentation",
+    "source_sha256": "552d8a984054e59b5d773d24b9b12022b22046ceb2bbc4c9aaeaceb36a9ddf24",
+    "engine_sha256": "4e6a3ab4bf5cc3fe65ac6bedb0d81d6d07fd13ad769e5c4cfb7f80569125bbe8",
+    "device": "cuda:0",
+    "precision": "FP16 mixed"
+  },
+  {
+    "id": "face",
+    "source_sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+    "engine_sha256": "47a49f19f24163ac0491a7629f538063a75f127b55a5c0debb4181487e7fd5b2",
+    "device": "cuda:0",
+    "precision": "FP16 mixed"
+  },
+  {
+    "id": "person",
+    "source_sha256": "47fd5599d6fa17608f03e0eb0ae230baa6e597d7e8a2c8199fe00abea55a701f",
+    "engine_sha256": "84aa0e2b48bb01a83d71f35a352c07a449c944be4c5af3e77c36b56c39894d60",
+    "device": "cuda:0",
+    "precision": "FP32"
+  },
+  {
+    "id": "pose",
+    "source_sha256": "9d89c599319a18fb7d2e28451a883476164543182bafca5f09eb2cf767ed2f3f",
+    "engine_sha256": "c1af890ff72cca373e1125c3c4debf52d8129ab9dd3c25edc83eec09729e5d4a",
+    "device": "cuda:0",
+    "precision": "FP32"
+  }
+]

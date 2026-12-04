@@ -1,0 +1,130 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "course": "01",
+      "chapter_count": 10,
+      "manifest": "passed"
+    },
+    {
+      "course": "02",
+      "chapter_count": 17,
+      "manifest": "passed"
+    },
+    {
+      "course": "03",
+      "chapter_count": 14,
+      "manifest": "passed"
+    },
+    {
+      "course": "04",
+      "chapter_count": 14,
+      "manifest": "passed"
+    },
+    {
+      "chapter": 0,
+      "launch": 303,
+      "view": 200,
+      "notebook": 200,
+      "cells": 23
+    },
+    {
+      "chapter": 1,
+      "launch": 303,
+      "view": 200,
+      "notebook": 200,
+      "cells": 23
+    },
+    {
+      "chapter": 2,
+      "launch": 303,
+      "view": 200,
+      "notebook": 200,
+      "cells": 23
+    },
+    {
+      "chapter": 3,
+      "launch": 303,
+      "view": 200,
+      "notebook": 200,
+      "cells": 23
+    },
+    {
+      "chapter": 4,
+      "launch": 303,
+      "view": 200,
+      "notebook": 200,
+      "cells": 23
+    },
+    {
+      "chapter": 5,
+      "launch": 303,
+      "view": 200,
+      "notebook": 200,
+      "cells": 23
+    },
+    {
+      "chapter": 6,
+      "launch": 303,
+      "view": 200,
+      "notebook": 200,
+      "cells": 23
+    },
+    {
+      "chapter": 7,
+      "launch": 303,
+      "view": 200,
+      "notebook": 200,
+      "cells": 26
+    },
+    {
+      "chapter": 8,
+      "launch": 303,
+      "view": 200,
+      "notebook": 200,
+      "cells": 23
+    },
+    {
+      "chapter": 9,
+      "launch": 303,
+      "view": 200,
+      "notebook": 200,
+      "cells": 23
+    },
+    {
+      "chapter": 10,
+      "launch": 303,
+      "view": 200,
+      "notebook": 200,
+      "cells": 23
+    },
+    {
+      "chapter": 11,
+      "launch": 303,
+      "view": 200,
+      "notebook": 200,
+      "cells": 23
+    },
+    {
+      "chapter": 12,
+      "launch": 303,
+      "view": 200,
+      "notebook": 200,
+      "cells": 23
+    },
+    {
+      "chapter": 13,
+      "launch": 303,
+      "view": 200,
+      "notebook": 200,
+      "cells": 23
+    },
+    {
+      "course": "05",
+      "chapter_count": 12,
+      "manifest": "passed"
+    }
+  ],
+  "voice_only_page": "passed",
+  "metadata": "passed"
+}

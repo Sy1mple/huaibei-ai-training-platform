@@ -1,0 +1,78 @@
+{
+  "task": 1,
+  "title": "智能边缘设备操作系统实训",
+  "sections": [
+    {
+      "section": 0,
+      "title": "Linux操作系统认识与命令执行",
+      "goal": "辨认当前用户、系统和目录，掌握 !、%%bash 与 Python 调用命令三种写法。",
+      "notebook": "01_00_Linux操作系统认识与命令执行.ipynb",
+      "cells": 12
+    },
+    {
+      "section": 1,
+      "title": "文件与目录操作",
+      "goal": "在自己的练习目录中使用 pwd、ls、mkdir、cp、mv、find，并区分相对路径和绝对路径。",
+      "notebook": "01_01_文件与目录操作.ipynb",
+      "cells": 12
+    },
+    {
+      "section": 2,
+      "title": "用户信息与文件权限管理",
+      "goal": "读懂 rwx 权限，使用 id、ls -l、chmod、stat 修改并验证自己文件的权限。",
+      "notebook": "01_02_用户信息与文件权限管理.ipynb",
+      "cells": 10
+    },
+    {
+      "section": 3,
+      "title": "文本查看检索与管道使用",
+      "goal": "使用 cat、head、tail、grep、wc、sort、uniq 从一份日志中提取信息。",
+      "notebook": "01_03_文本查看检索与管道使用.ipynb",
+      "cells": 10
+    },
+    {
+      "section": 4,
+      "title": "进程资源与NVMe存储查看",
+      "goal": "读取进程、CPU内存、磁盘与挂载信息，区分硬盘存在和分区已挂载。",
+      "notebook": "01_04_进程资源与NVMe存储查看.ipynb",
+      "cells": 12
+    },
+    {
+      "section": 5,
+      "title": "USB设备与摄像头麦克风信息读取",
+      "goal": "枚举USB设备、查看拓扑、识别厂商产品编号，并核对视频与录音节点。",
+      "notebook": "01_05_USB设备与摄像头麦克风信息读取.ipynb",
+      "cells": 11
+    },
+    {
+      "section": 6,
+      "title": "网卡信息与IP地址读取",
+      "goal": "读取网卡状态、MAC、IPv4地址、路由及DNS配置，辨认当前通信接口。",
+      "notebook": "01_06_网卡信息与IP地址读取.ipynb",
+      "cells": 11
+    },
+    {
+      "section": 7,
+      "title": "网络连通测试与故障排查",
+      "goal": "按照接口、路由、连通性、端口、域名的层次排查网络，而不是反复盲改IP。",
+      "notebook": "01_07_网络连通测试与故障排查.ipynb",
+      "cells": 9
+    },
+    {
+      "section": 8,
+      "title": "IPv4地址子网路由与网卡配置",
+      "goal": "计算网段与前缀，并在隔离网络环境中实际增删IP、启停接口和设置路由。",
+      "notebook": "01_08_IPv4地址子网路由与网卡配置.ipynb",
+      "cells": 10
+    },
+    {
+      "section": 9,
+      "title": "操作系统设备与网络综合实训",
+      "goal": "独立选择Linux命令，整理系统、NVMe、USB、网卡、路由和端口的实际状态。",
+      "notebook": "01_09_操作系统设备与网络综合实训.ipynb",
+      "cells": 8
+    }
+  ],
+  "naming_revision": "2026-12-01-parameter-alignment",
+  "naming_basis": "用户提供的技术参数第12.1条及对应功能条款；标题不替代功能验收"
+}

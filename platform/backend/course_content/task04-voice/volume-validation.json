@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "hardware_volume_percent": 100,
+  "channels": [
+    "left",
+    "right"
+  ],
+  "unmuted": true,
+  "all_task04_players_default": 100,
+  "slider_range": [
+    0,
+    100
+  ],
+  "sets_volume_before_playback": true,
+  "backup": "backups/task04-max-volume-20261130-204922"
+}

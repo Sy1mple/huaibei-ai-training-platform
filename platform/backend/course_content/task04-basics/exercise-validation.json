@@ -1,0 +1,171 @@
+[
+  {
+    "chapter": 0,
+    "status": "passed",
+    "checks": {
+      "设备状态判断": {
+        "status": "passed",
+        "details": {
+          "cases": 5
+        }
+      }
+    }
+  },
+  {
+    "chapter": 1,
+    "status": "passed",
+    "checks": {
+      "ROI裁剪": {
+        "status": "passed",
+        "details": {
+          "valid": 1,
+          "invalid": 4
+        }
+      }
+    }
+  },
+  {
+    "chapter": 2,
+    "status": "passed",
+    "checks": {
+      "预处理坐标还原": {
+        "status": "passed",
+        "details": {
+          "cases": 3
+        }
+      }
+    }
+  },
+  {
+    "chapter": 3,
+    "status": "passed",
+    "checks": {
+      "视频抽帧": {
+        "status": "passed",
+        "details": {
+          "cases": 6
+        }
+      }
+    }
+  },
+  {
+    "chapter": 4,
+    "status": "passed",
+    "checks": {
+      "数据集会话划分": {
+        "status": "passed",
+        "details": {
+          "cases": 3
+        }
+      }
+    }
+  },
+  {
+    "chapter": 5,
+    "status": "passed",
+    "checks": {
+      "深度统计": {
+        "status": "passed",
+        "details": {
+          "cases": 4
+        }
+      }
+    }
+  },
+  {
+    "chapter": 6,
+    "status": "passed",
+    "checks": {
+      "稳健ROI测距": {
+        "status": "passed",
+        "details": {
+          "cases": 5
+        }
+      }
+    }
+  },
+  {
+    "chapter": 7,
+    "status": "passed",
+    "checks": {
+      "点云反投影": {
+        "status": "passed",
+        "details": {
+          "cases": 5
+        }
+      }
+    }
+  },
+  {
+    "chapter": 8,
+    "status": "passed",
+    "checks": {
+      "PCM电平检查": {
+        "status": "passed",
+        "details": {
+          "cases": 4
+        }
+      }
+    }
+  },
+  {
+    "chapter": 9,
+    "status": "passed",
+    "checks": {
+      "音频分帧": {
+        "status": "passed",
+        "details": {
+          "cases": 6
+        }
+      }
+    }
+  },
+  {
+    "chapter": 10,
+    "status": "passed",
+    "checks": {
+      "声源角度差": {
+        "status": "passed",
+        "details": {
+          "cases": 5
+        }
+      }
+    }
+  },
+  {
+    "chapter": 11,
+    "status": "passed",
+    "checks": {
+      "时间戳匹配": {
+        "status": "passed",
+        "details": {
+          "cases": 5
+        }
+      }
+    }
+  },
+  {
+    "chapter": 12,
+    "status": "passed",
+    "checks": {
+      "检测结果后处理": {
+        "status": "passed",
+        "details": {
+          "cases": 4
+        }
+      }
+    }
+  },
+  {
+    "chapter": 13,
+    "status": "passed",
+    "checks": {
+      "综合质量门槛": {
+        "status": "passed",
+        "details": {
+          "cases": 4
+        }
+      }
+    }
+  }
+]

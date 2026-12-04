@@ -1,0 +1,289 @@
+[
+  {
+    "id": 1,
+    "title": "智能边缘设备操作系统实训",
+    "ui_group": "环境与设备",
+    "frontend_detail_route_proposed": "/training/01",
+    "notebook_launch_url": "/experiments/01",
+    "notebook_file_on_device": "/home/nvidia/ai-course/实验工作区/实验01/01_智能边缘设备操作系统实训.ipynb",
+    "tabs_proposed": [
+      "系统环境",
+      "网络与设备",
+      "Python 开发",
+      "校验与报告"
+    ],
+    "notebook_sections_existing": [
+      "实训任务1　智能边缘设备操作系统实训",
+      "0　准备环境与结果目录",
+      "1　检查运行环境",
+      "2　验证后端与在线 Python",
+      "实验拓展与校验"
+    ],
+    "rest_endpoints_existing": [
+      "GET /api/v2/health",
+      "GET /api/v2/devices"
+    ],
+    "result_panels": [
+      "系统信息、Python 版本、NVMe 与设备列表",
+      "命令结果、文件权限与运行报告"
+    ],
+    "implementation_limits": "系统命令、网络检查和文件权限实验目前在 Notebook 执行，没有远程任意命令 API。"
+  },
+  {
+    "id": 2,
+    "title": "智能边缘设备计算框架应用",
+    "ui_group": "框架与模型",
+    "frontend_detail_route_proposed": "/training/02",
+    "notebook_launch_url": "/experiments/02",
+    "notebook_file_on_device": "/home/nvidia/ai-course/实验工作区/实验02/02_智能边缘设备计算框架应用.ipynb",
+    "tabs_proposed": [
+      "框架环境",
+      "预训练模型",
+      "训练与保存",
+      "离线部署校验"
+    ],
+    "notebook_sections_existing": [
+      "实训任务2　智能边缘设备计算框架应用",
+      "0　准备环境与结果目录",
+      "1　查看框架与预训练模型",
+      "2　PaddlePaddle 训练、保存与重载校验",
+      "3　验证离线部署资产",
+      "实验拓展与校验"
+    ],
+    "rest_endpoints_existing": [
+      "GET /api/v2/models",
+      "POST /api/v2/inference"
+    ],
+    "result_panels": [
+      "框架实际可用状态和模型列表",
+      "训练损失、测试准确率、模型重载一致性和文件校验"
+    ],
+    "implementation_limits": "Paddle 训练在 Notebook；没有训练任务 API、模型转换 API 或模型上传部署 API。不要把页面按钮接到推理 API 后标成训练或优化。"
+  },
+  {
+    "id": 3,
+    "title": "智能边缘设备算法应用",
+    "ui_group": "视觉算法",
+    "frontend_detail_route_proposed": "/training/03",
+    "notebook_launch_url": "/experiments/03",
+    "notebook_file_on_device": "/home/nvidia/ai-course/实验工作区/实验03/03_智能边缘设备算法应用.ipynb",
+    "tabs_proposed": [
+      "数据集",
+      "图像分类",
+      "目标检测",
+      "目标分割",
+      "人脸检测",
+      "人体姿态",
+      "视频分析",
+      "校验与报告"
+    ],
+    "notebook_sections_existing": [
+      "实训任务3　智能边缘设备算法应用",
+      "0　准备环境与结果目录",
+      "1　数据集清单与输入格式",
+      "2　分类、检测、分割、人脸与姿态",
+      "3　视频分类、检测与分割",
+      "实验拓展与校验"
+    ],
+    "rest_endpoints_existing": [
+      "GET /api/v2/models",
+      "POST /api/v2/inference"
+    ],
+    "result_panels": [
+      "原图 / 结果图、分类 Top5、检测框和置信度",
+      "人像掩码、前景占比、人脸框、人体关键点、逐帧 JSON"
+    ],
+    "implementation_limits": "图像五类算法在同一 Notebook 第2节，视频三类在第3节。分类当前返回 Top5 标签，不返回分类置信度；不要虚构概率。分割仅人像，视频分类为逐帧物体分类。"
+  },
+  {
+    "id": 4,
+    "title": "智能边缘设备基础应用",
+    "ui_group": "传感器应用",
+    "frontend_detail_route_proposed": "/training/04",
+    "notebook_launch_url": "/experiments/04",
+    "notebook_file_on_device": "/home/nvidia/ai-course/实验工作区/实验04/04_智能边缘设备基础应用.ipynb",
+    "tabs_proposed": [
+      "RGB 相机",
+      "深度相机",
+      "全向麦克风",
+      "联合应用",
+      "校验与报告"
+    ],
+    "notebook_sections_existing": [
+      "实训任务4　智能边缘设备基础应用",
+      "0　准备环境与结果目录",
+      "1　相机图像采集与端侧检测",
+      "2　全向麦克风录音",
+      "3　深度数据与有效距离校验",
+      "实验拓展与校验"
+    ],
+    "rest_endpoints_existing": [
+      "GET /api/v2/devices",
+      "POST /api/v2/devices/capture",
+      "POST /api/v2/inference"
+    ],
+    "result_panels": [
+      "真实 RGB 图、检测结果、深度 .npy 与比例尺",
+      "录音 WAV、采样率、电平及有效深度统计"
+    ],
+    "implementation_limits": "RGB、深度和麦克风均采集开发板设备，不能拿浏览器客户端设备冒充。深度接口输出数组和 JSON，尚无深度伪彩图 API。"
+  },
+  {
+    "id": 5,
+    "title": "产品智能分拣系统搭建",
+    "ui_group": "智能分拣",
+    "frontend_detail_route_proposed": "/training/05",
+    "notebook_launch_url": "/experiments/05",
+    "notebook_file_on_device": "/home/nvidia/ai-course/实验工作区/实验05/05_产品智能分拣系统搭建.ipynb",
+    "tabs_proposed": [
+      "产品输入",
+      "分类与检测",
+      "料箱规则",
+      "视频分拣",
+      "结果统计"
+    ],
+    "notebook_sections_existing": [
+      "实训任务5　产品智能分拣系统搭建",
+      "0　准备环境与结果目录",
+      "1　预训练检测模型识别产品与类别",
+      "2　分拣决策与防重复执行",
+      "3　视频分拣实验",
+      "实验拓展与校验"
+    ],
+    "rest_endpoints_existing": [
+      "POST /api/v2/inference"
+    ],
+    "result_panels": [
+      "产品框、类别 ID、分数、料箱与人工复核结果",
+      "模拟动作、防重复结果和视频逐帧结果"
+    ],
+    "implementation_limits": "料箱规则和防重在 Notebook，没有专用分拣规则 API。实际机械执行机构未接入。跨帧跟踪去重未实现，不要展示为已有能力。"
+  },
+  {
+    "id": 6,
+    "title": "产品质量检测系统搭建",
+    "ui_group": "质量检测",
+    "frontend_detail_route_proposed": "/training/06",
+    "notebook_launch_url": "/experiments/06",
+    "notebook_file_on_device": "/home/nvidia/ai-course/实验工作区/实验06/06_产品质量检测系统搭建.ipynb",
+    "tabs_proposed": [
+      "参考图与样本",
+      "缺陷分割",
+      "质量判定",
+      "误漏检评估",
+      "校验与报告"
+    ],
+    "notebook_sections_existing": [
+      "实训任务6　产品质量检测系统搭建",
+      "0　准备环境与结果目录",
+      "1　图像分割基线与模型适用范围",
+      "2　质量缺陷分割与判定",
+      "3　真实工位验证与误漏检统计",
+      "实验拓展与校验"
+    ],
+    "rest_endpoints_existing": [],
+    "result_panels": [
+      "参考图、待测图、缺陷掩码、面积比例、OK/NG",
+      "有真实标注时的 IoU 和误漏检统计"
+    ],
+    "implementation_limits": "工业缺陷实验在 Notebook 使用差分基线。现有 segmentation API 是人像分割，不得接入后改名为工业缺陷检测。专用缺陷模型和前端差分 API 待补。"
+  },
+  {
+    "id": 7,
+    "title": "生产安全监控系统搭建",
+    "ui_group": "安全监控",
+    "frontend_detail_route_proposed": "/training/07",
+    "notebook_launch_url": "/experiments/07",
+    "notebook_file_on_device": "/home/nvidia/ai-course/实验工作区/实验07/07_生产安全监控系统搭建.ipynb",
+    "tabs_proposed": [
+      "视频 / 相机输入",
+      "人员与物体",
+      "人体姿态",
+      "警戒区与告警",
+      "事件记录"
+    ],
+    "notebook_sections_existing": [
+      "实训任务7　生产安全监控系统搭建",
+      "0　准备环境与结果目录",
+      "1　真实模型生成检测框与人体姿态",
+      "2　警戒区与安全规则",
+      "3　视频检测与告警持续性",
+      "实验拓展与校验"
+    ],
+    "rest_endpoints_existing": [
+      "POST /api/v2/inference",
+      "POST /api/v2/devices/capture"
+    ],
+    "result_panels": [
+      "真实检测框、姿态关键点、警戒区和告警事件",
+      "连续帧数、事件时间及输出证据"
+    ],
+    "implementation_limits": "区域判断和连续告警在 Notebook，没有持久化监控规则 API。姿态输出不等于已实现跌倒识别；实时流、推送和长时录像暂未实现。"
+  },
+  {
+    "id": 8,
+    "title": "产品票务管理系统搭建",
+    "ui_group": "票务管理",
+    "frontend_detail_route_proposed": "/training/08",
+    "notebook_launch_url": "/experiments/08",
+    "notebook_file_on_device": "/home/nvidia/ai-course/实验工作区/实验08/08_产品票务管理系统搭建.ipynb",
+    "tabs_proposed": [
+      "票据识读",
+      "票据登记",
+      "有效性校验",
+      "防重复核销",
+      "业务记录"
+    ],
+    "notebook_sections_existing": [
+      "实训任务8　产品票务管理系统搭建",
+      "0　准备环境与结果目录",
+      "1　票据生成与图像识读",
+      "2　事务核销与重复票验证",
+      "实验拓展与校验"
+    ],
+    "rest_endpoints_existing": [
+      "POST /api/v2/devices/capture"
+    ],
+    "result_panels": [
+      "二维码文本、票据编号、首次核销 / 重复核销结果",
+      "SQLite 核销记录和实验报告"
+    ],
+    "implementation_limits": "二维码解码和 SQLite 核销在 Notebook；尚无票据登记、查询、核销 REST API。当前 Notebook 不含 OCR，不把票面文字识读显示成已上线。"
+  },
+  {
+    "id": 9,
+    "title": "智能客户服务系统搭建",
+    "ui_group": "语音客服",
+    "frontend_detail_route_proposed": "/training/09",
+    "notebook_launch_url": "/experiments/09",
+    "notebook_file_on_device": "/home/nvidia/ai-course/实验工作区/实验09/09_智能客户服务系统搭建.ipynb",
+    "tabs_proposed": [
+      "音频设备",
+      "远场唤醒",
+      "语音识别",
+      "FAQ 问答",
+      "语音播报",
+      "降噪对照",
+      "校验与报告"
+    ],
+    "notebook_sections_existing": [
+      "实训任务9　智能客户服务系统搭建",
+      "0　准备环境与结果目录",
+      "离线语音模型检查",
+      "1　真实麦克风唤醒与声源角度",
+      "2　中文语音识别与业务问句",
+      "3　自然语言 FAQ 与答复",
+      "4　降噪增强与同源对照",
+      "实验拓展与校验"
+    ],
+    "rest_endpoints_existing": [
+      "POST /api/v2/speech",
+      "POST /api/v2/devices/capture"
+    ],
+    "result_panels": [
+      "唤醒成功 / 超时、声源角度、真实录音、识别文本",
+      "FAQ 命中 / 转人工、播报 WAV、原始与处理音频对照"
+    ],
+    "implementation_limits": "FAQ 与噪声门在 Notebook，没有独立 REST 接口。唤醒接口单次监听1–30秒，不是持续监听服务；连续对话需前端编排，不能标为后台已持续运行。"
+  }
+]

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.log
+*.part
+*.tar.gz
+*.run
+*.zip
+distributor/release/addons/
+distributor/release/*.sh
+.ssh/
+credentials.json
+devices.csv
+connections.json

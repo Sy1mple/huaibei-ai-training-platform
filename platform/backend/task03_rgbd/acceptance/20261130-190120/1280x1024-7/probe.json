@@ -1,0 +1,60 @@
+{
+  "mode": "1280x1024@7",
+  "folder": "/home/nvidia/ai-course/backend/task03_rgbd/acceptance/20261130-190120/1280x1024-7",
+  "fps": 6.948831332912192,
+  "compatibility": false,
+  "objects": [
+    {
+      "class_id": 0,
+      "score": 0.5661132335662842,
+      "box": [
+        299.5021057128906,
+        3.8070640563964844,
+        522.0603942871094,
+        98.50543594360352
+      ],
+      "label": "person",
+      "distance": {
+        "valid_pixels": 0,
+        "region_pixels": 7392,
+        "valid_ratio": 0.0,
+        "z_m": null,
+        "spread_m": null,
+        "unit": "m",
+        "metric": "optical_axis_Z",
+        "temporal_status": "host_approximate",
+        "status": "invalid_depth"
+      }
+    }
+  ],
+  "roi": {
+    "valid_pixels": 0,
+    "region_pixels": 307200,
+    "valid_ratio": 0.0,
+    "z_m": null,
+    "spread_m": null,
+    "unit": "m",
+    "metric": "optical_axis_Z",
+    "temporal_status": "host_approximate",
+    "status": "invalid_depth"
+  },
+  "classification": {
+    "top5": [
+      "mouse",
+      "screwdriver",
+      "pool table",
+      "vacuum",
+      "paintbrush"
+    ]
+  },
+  "segmentation": {
+    "foreground_ratio": 0.13363606770833333
+  },
+  "face": {
+    "faces": []
+  },
+  "pose": {
+    "person_count": 0,
+    "poses": 0
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "backup": "/home/nvidia/ai-course/backups/task03-parameter-titles-20261130-205142",
+  "renamed": [
+    {
+      "index": 3,
+      "old_title": "图像目标分类与区域距离显示",
+      "title": "图像目标分类",
+      "old_notebook": "03_03_图像目标分类与区域距离显示.ipynb",
+      "notebook": "03_03_图像目标分类.ipynb"
+    },
+    {
+      "index": 4,
+      "old_title": "视频目标分类与距离时序",
+      "title": "视频目标分类",
+      "old_notebook": "03_04_视频目标分类与距离时序.ipynb",
+      "notebook": "03_04_视频目标分类.ipynb"
+    },
+    {
+      "index": 5,
+      "old_title": "图像目标检测与逐物体测距",
+      "title": "图像目标检测",
+      "old_notebook": "03_05_图像目标检测与逐物体测距.ipynb",
+      "notebook": "03_05_图像目标检测.ipynb"
+    },
+    {
+      "index": 6,
+      "old_title": "视频目标检测与距离变化分析",
+      "title": "视频目标检测",
+      "old_notebook": "03_06_视频目标检测与距离变化分析.ipynb",
+      "notebook": "03_06_视频目标检测.ipynb"
+    },
+    {
+      "index": 7,
+      "old_title": "图像目标分割与前景距离",
+      "title": "图像目标分割",
+      "old_notebook": "03_07_图像目标分割与前景距离.ipynb",
+      "notebook": "03_07_图像目标分割.ipynb"
+    },
+    {
+      "index": 8,
+      "old_title": "视频目标分割与前景距离时序",
+      "title": "视频目标分割",
+      "old_notebook": "03_08_视频目标分割与前景距离时序.ipynb",
+      "notebook": "03_08_视频目标分割.ipynb"
+    },
+    {
+      "index": 9,
+      "old_title": "人脸检测与人脸区域测距",
+      "title": "人脸检测",
+      "old_notebook": "03_09_人脸检测与人脸区域测距.ipynb",
+      "notebook": "03_09_人脸检测.ipynb"
+    },
+    {
+      "index": 10,
+      "old_title": "人体姿态检测与关键点深度",
+      "title": "姿态检测",
+      "old_notebook": "03_10_人体姿态检测与关键点深度.ipynb",
+      "notebook": "03_10_姿态检测.ipynb"
+    }
+  ],
+  "notebooks_checked": 45,
+  "executable_cells": "unchanged"
+}

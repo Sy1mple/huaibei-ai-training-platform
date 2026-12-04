@@ -1,0 +1,66 @@
+{
+  "task": "classification",
+  "source": "gpu-smoke.avi",
+  "fps": 5.0,
+  "processed": 3,
+  "frames": [
+    {
+      "task": "classification",
+      "width": 640,
+      "height": 480,
+      "device": "cuda:0",
+      "runtime": "TensorRT",
+      "cpu_fallback": false,
+      "top5": [
+        "punching bag",
+        "kimono",
+        "cash machine",
+        "bow tie",
+        "barbell"
+      ],
+      "elapsed_ms": 7.03,
+      "output": "gpu-video-classification/frame-000000.jpg",
+      "frame": 0,
+      "time_ms": 0.0
+    },
+    {
+      "task": "classification",
+      "width": 640,
+      "height": 480,
+      "device": "cuda:0",
+      "runtime": "TensorRT",
+      "cpu_fallback": false,
+      "top5": [
+        "punching bag",
+        "kimono",
+        "cash machine",
+        "bow tie",
+        "barbershop"
+      ],
+      "elapsed_ms": 6.92,
+      "output": "gpu-video-classification/frame-000001.jpg",
+      "frame": 1,
+      "time_ms": 200.0
+    },
+    {
+      "task": "classification",
+      "width": 640,
+      "height": 480,
+      "device": "cuda:0",
+      "runtime": "TensorRT",
+      "cpu_fallback": false,
+      "top5": [
+        "punching bag",
+        "cash machine",
+        "bow tie",
+        "barbershop",
+        "kimono"
+      ],
+      "elapsed_ms": 6.89,
+      "output": "gpu-video-classification/frame-000002.jpg",
+      "frame": 2,
+      "time_ms": 400.0
+    }
+  ],
+  "classification_scope": "frame-wise object classification; not temporal action recognition"
+}

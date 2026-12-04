@@ -1,0 +1,31 @@
+{
+  "has_depth": false,
+  "alignment": "not_applicable",
+  "scale_mm": null,
+  "width": 640,
+  "height": 480,
+  "hardware_sync": false,
+  "temporal_status": "not_applicable",
+  "distance_allowed": false,
+  "host_gap_ms": null,
+  "timestamps": {
+    "depth_host_us": 2142857,
+    "color_host_us": 0
+  },
+  "rgb_intrinsic": {},
+  "rgb_distortion": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "index": 15,
+  "file": "frame-0015.npz",
+  "source": "uploaded_video",
+  "valid_ratio": 0.0,
+  "sha256": "5f9ff1c2c4752a4ff2d124e103c445a5b7d0c3e44eeabf48c79e27fb1ec2330a"
+}

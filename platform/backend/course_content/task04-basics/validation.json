@@ -1,0 +1,134 @@
+{
+  "task": 4,
+  "status": "passed",
+  "chapters": [
+    {
+      "index": 0,
+      "notebook": "04_00_设备清单与可复现采集环境.ipynb",
+      "status": "passed",
+      "cells": 20,
+      "student_exercise_status": "pending",
+      "report_status": "incomplete",
+      "seconds": 4.59
+    },
+    {
+      "index": 1,
+      "notebook": "04_01_RGB采集解码与颜色空间.ipynb",
+      "status": "passed",
+      "cells": 22,
+      "student_exercise_status": "pending",
+      "report_status": "incomplete",
+      "seconds": 4.17
+    },
+    {
+      "index": 2,
+      "notebook": "04_02_图像预处理与采集质量评价.ipynb",
+      "status": "passed",
+      "cells": 20,
+      "student_exercise_status": "pending",
+      "report_status": "incomplete",
+      "seconds": 3.51
+    },
+    {
+      "index": 3,
+      "notebook": "04_03_视频采样与延迟丢帧分析.ipynb",
+      "status": "passed",
+      "cells": 20,
+      "student_exercise_status": "pending",
+      "report_status": "incomplete",
+      "seconds": 3.18
+    },
+    {
+      "index": 4,
+      "notebook": "04_04_采集数据集与标注清单.ipynb",
+      "status": "passed",
+      "cells": 20,
+      "student_exercise_status": "pending",
+      "report_status": "incomplete",
+      "seconds": 2.64
+    },
+    {
+      "index": 5,
+      "notebook": "04_05_深度原始值单位与有效掩码.ipynb",
+      "status": "passed",
+      "cells": 22,
+      "student_exercise_status": "pending",
+      "report_status": "incomplete",
+      "seconds": 4.03
+    },
+    {
+      "index": 6,
+      "notebook": "04_06_深度ROI测距与稳定告警.ipynb",
+      "status": "passed",
+      "cells": 20,
+      "student_exercise_status": "pending",
+      "report_status": "incomplete",
+      "seconds": 2.67
+    },
+    {
+      "index": 7,
+      "notebook": "04_07_相机内参与深度点云基础.ipynb",
+      "status": "passed",
+      "cells": 20,
+      "student_exercise_status": "pending",
+      "report_status": "incomplete",
+      "seconds": 3.59
+    },
+    {
+      "index": 8,
+      "notebook": "04_08_麦克风录音与PCM质量检查.ipynb",
+      "status": "passed",
+      "cells": 22,
+      "student_exercise_status": "pending",
+      "report_status": "incomplete",
+      "seconds": 2.84
+    },
+    {
+      "index": 9,
+      "notebook": "04_09_音频分帧频谱与活动检测.ipynb",
+      "status": "passed",
+      "cells": 20,
+      "student_exercise_status": "pending",
+      "report_status": "incomplete",
+      "seconds": 3.04
+    },
+    {
+      "index": 10,
+      "notebook": "04_10_语音唤醒事件与声源角度.ipynb",
+      "status": "passed",
+      "cells": 22,
+      "student_exercise_status": "pending",
+      "report_status": "incomplete",
+      "seconds": 2.62
+    },
+    {
+      "index": 11,
+      "notebook": "04_11_多传感器时间对齐与联动状态机.ipynb",
+      "status": "passed",
+      "cells": 20,
+      "student_exercise_status": "pending",
+      "report_status": "incomplete",
+      "seconds": 2.74
+    },
+    {
+      "index": 12,
+      "notebook": "04_12_采集图像与端侧GPU推理闭环.ipynb",
+      "status": "passed",
+      "cells": 20,
+      "student_exercise_status": "pending",
+      "report_status": "incomplete",
+      "seconds": 4.07
+    },
+    {
+      "index": 13,
+      "notebook": "04_13_综合实训多传感器采集与验收报告.ipynb",
+      "status": "passed",
+      "cells": 20,
+      "student_exercise_status": "pending",
+      "report_status": "incomplete",
+      "seconds": 2.68
+    }
+  ],
+  "scope": "示例逐节独立执行，学生练习保持pending；现场硬件另见hardware-validation.json",
+  "chapters_executed": 14
+}

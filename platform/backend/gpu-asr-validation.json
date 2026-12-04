@@ -1,0 +1,15 @@
+{
+  "text": "Chanvin 跑行 跑行",
+  "engine": "Whisper.cpp CUDA / tiny multilingual",
+  "device": "cuda:0",
+  "cpu_fallback": false,
+  "source": "/home/nvidia/ai-course/backend/validation/09_智能客户服务系统搭建/实验结果/v2-20261130-160703/asr-test.wav",
+  "gpu_evidence": [
+    "ggml_cuda_init: found 1 CUDA devices (Total VRAM: 3589 MiB):",
+    "whisper_model_load:        CUDA0 total size =    77.11 MB",
+    "whisper_backend_init_gpu: device 0: CUDA0 (type: 2)",
+    "whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)",
+    "whisper_backend_init_gpu: using CUDA0 backend",
+    "system_info: n_threads = 2 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16,f8_e4m3-f8_e4m3 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | "
+  ]
+}

@@ -1,0 +1,173 @@
+.service-subheading, .service-audio-title {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: #53698a;
+  font-size: 12px;
+}
+
+.service-subheading {
+  margin: 8px 0 12px;
+}
+
+.service-form, .service-select {
+  display: grid;
+  gap: 12px;
+  margin: 14px 0;
+}
+
+.service-form {
+  padding: 14px;
+  border: 1px solid #dce6f3;
+  border-radius: 7px;
+  background: #f9fbfe;
+}
+
+.service-form label, .service-select {
+  display: grid;
+  min-width: 0;
+  gap: 6px;
+  color: #465d7c;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.service-grid .wide {
+  grid-column: span 2;
+}
+
+.service-form input, .service-form textarea, .service-form select, .service-select select {
+  width: 100%;
+  min-height: 36px;
+  padding: 7px 9px;
+  border: 1px solid #d3deec;
+  border-radius: 5px;
+  background: #fff;
+  color: #1f3554;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.service-form textarea {
+  resize: vertical;
+}
+
+.service-form label.service-file {
+  display: inline-flex;
+  position: relative;
+  align-items: center;
+  cursor: pointer;
+}
+
+.service-form .service-file input {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.service-table td, .service-table th {
+  white-space: normal;
+  vertical-align: top;
+}
+
+.service-table td small {
+  display: block;
+  margin-top: 3px;
+  color: #586d8d;
+}
+
+.service-table td:first-child code {
+  white-space: nowrap;
+}
+
+.service-section {
+  margin: 18px 0 8px;
+}
+
+.service-receipt {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin: 12px 0;
+  padding: 12px;
+  border: 1px solid #dce6f3;
+  border-radius: 7px;
+  background: #f3f8ff;
+}
+
+.service-receipt p {
+  flex: 1 1 100%;
+  margin: 0;
+  line-height: 1.7;
+}
+
+.service-candidates {
+  display: grid;
+  gap: 4px;
+  margin: 0 0 14px;
+}
+
+.service-candidates div {
+  display: grid;
+  grid-template-columns: 74px 1fr auto;
+  gap: 8px;
+  align-items: center;
+  padding: 6px 10px;
+  background: #f7f9fd;
+  font-size: 12px;
+}
+
+.service-audio-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 12px;
+}
+
+.service-audio-card {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid #dce6f3;
+  border-radius: 7px;
+}
+
+.service-audio-title strong {
+  color: #203858;
+}
+
+.service-audio-card canvas {
+  width: 100%;
+  height: 46px;
+  border-radius: 4px;
+}
+
+.service-audio-card audio {
+  width: 100%;
+  height: 42px;
+}
+
+.service-reply {
+  margin: 14px 0;
+}
+
+@media (max-width: 680px) {
+  .service-grid, .service-audio-grid {
+    grid-template-columns: minmax(0,1fr);
+  }
+  .service-grid .wide {
+    grid-column: auto;
+  }
+  .service-table {
+    min-width: 430px;
+  }
+}

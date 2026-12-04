@@ -1,0 +1,11 @@
+{
+  "paddle": {
+    "python": "../../../runtime/paddle/python.exe"
+  },
+  "torch": {
+    "python": ""
+  },
+  "tensorflow": {
+    "python": ""
+  }
+}

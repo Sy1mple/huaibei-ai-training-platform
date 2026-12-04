@@ -1,0 +1,47 @@
+{
+    "define_macros": [],
+    "edge_affine_relu_ext.so": "47f8487daf7b281a436b384d009c4c46",
+    "extra_compile_args": {
+        "cxx": [
+            "-O2",
+            "-w",
+            "-DPADDLE_WITH_CUSTOM_KERNEL"
+        ],
+        "nvcc": [
+            "-O2",
+            "-gencode=arch=compute_87,code=sm_87",
+            "-w",
+            "-DPADDLE_WITH_CUSTOM_KERNEL"
+        ]
+    },
+    "extra_link_args": [
+        "-Wl,--no-as-needed",
+        "-l:libpaddle.so",
+        "-Wl,--as-needed",
+        "-lcudart"
+    ],
+    "include_dirs": [
+        "/home/nvidia/ai-course/.venv-paddle-gpu/lib/python3.10/site-packages/paddle/include",
+        "/home/nvidia/ai-course/.venv-paddle-gpu/lib/python3.10/site-packages/paddle/include/third_party",
+        "/home/nvidia/ai-course/.venv-paddle-gpu/lib/python3.10/site-packages/paddle/include/paddle/phi/api/include/compat",
+        "/home/nvidia/ai-course/.venv-paddle-gpu/lib/python3.10/site-packages/paddle/include/paddle/phi/api/include/compat/torch/csrc/api/include",
+        "/usr/local/cuda/include/",
+        "/usr/local/cuda/include/nvtx3",
+        "/usr/include/python3.10"
+    ],
+    "library_dirs": [
+        "/home/nvidia/ai-course/.venv-paddle-gpu/lib/python3.10/site-packages/paddle/libs",
+        "/usr/local/cuda/lib64",
+        "/home/nvidia/ai-course/.venv-paddle-gpu/lib/python3.10/site-packages/paddle/base"
+    ],
+    "runtime_library_dirs": [
+        "/home/nvidia/ai-course/.venv-paddle-gpu/lib/python3.10/site-packages/paddle/libs",
+        "/usr/local/cuda/lib64",
+        "/home/nvidia/ai-course/.venv-paddle-gpu/lib/python3.10/site-packages/paddle/base"
+    ],
+    "sources": [
+        "/home/nvidia/ai-course/backend/task02_gpu/affine_relu.cc",
+        "/home/nvidia/ai-course/backend/task02_gpu/affine_relu.cu"
+    ],
+    "undef_macros": []
+}

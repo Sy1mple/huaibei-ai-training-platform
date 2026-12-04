@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "cells": 35,
+  "kernel": "paddle-gpu",
+  "report": "/home/nvidia/ai-course/backend/validation/task02-v3/实验结果/task02-v3-20261130-171542/report.json",
+  "record_sections": 16
+}

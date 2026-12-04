@@ -1,0 +1,8 @@
+* text=auto
+*.py text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.cmd text eol=crlf
+# These files participate in SHA-256 verification. Preserve their exact bytes.
+distributor/release/*.json -text
+SHA256SUMS.txt text eol=lf

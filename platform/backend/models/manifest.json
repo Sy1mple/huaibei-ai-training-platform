@@ -1,0 +1,68 @@
+[
+  {
+    "id": "classification",
+    "filename": "image_classification_mobilenetv2_2022apr.onnx",
+    "wrapper": "mobilenet.py",
+    "source": "https://github.com/opencv/opencv_zoo/tree/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/image_classification_mobilenet",
+    "commit": "48b10fa505aeb51fbd127fc60a5c660040e823b7",
+    "sha256": "c0c3f76d93fa3fd6580652a45618618a220fced18babf65774ed169de0432ad5",
+    "bytes": 13964571,
+    "runtime": "OpenCV DNN / ONNX",
+    "scope": "classification"
+  },
+  {
+    "id": "detection",
+    "filename": "object_detection_yolox_2022nov.onnx",
+    "wrapper": "yolox.py",
+    "source": "https://github.com/opencv/opencv_zoo/tree/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/object_detection_yolox",
+    "commit": "48b10fa505aeb51fbd127fc60a5c660040e823b7",
+    "sha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+    "bytes": 35858002,
+    "runtime": "OpenCV DNN / ONNX",
+    "scope": "detection"
+  },
+  {
+    "id": "segmentation",
+    "filename": "human_segmentation_pphumanseg_2023mar.onnx",
+    "wrapper": "pphumanseg.py",
+    "source": "https://github.com/opencv/opencv_zoo/tree/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/human_segmentation_pphumanseg",
+    "commit": "48b10fa505aeb51fbd127fc60a5c660040e823b7",
+    "sha256": "552d8a984054e59b5d773d24b9b12022b22046ceb2bbc4c9aaeaceb36a9ddf24",
+    "bytes": 6163938,
+    "runtime": "OpenCV DNN / ONNX",
+    "scope": "person foreground only"
+  },
+  {
+    "id": "face",
+    "filename": "face_detection_yunet_2023mar.onnx",
+    "wrapper": "yunet.py",
+    "source": "https://github.com/opencv/opencv_zoo/tree/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/face_detection_yunet",
+    "commit": "48b10fa505aeb51fbd127fc60a5c660040e823b7",
+    "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+    "bytes": 232589,
+    "runtime": "OpenCV DNN / ONNX",
+    "scope": "face"
+  },
+  {
+    "id": "person",
+    "filename": "person_detection_mediapipe_2023mar.onnx",
+    "wrapper": "mp_persondet.py",
+    "source": "https://github.com/opencv/opencv_zoo/tree/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/person_detection_mediapipe",
+    "commit": "48b10fa505aeb51fbd127fc60a5c660040e823b7",
+    "sha256": "47fd5599d6fa17608f03e0eb0ae230baa6e597d7e8a2c8199fe00abea55a701f",
+    "bytes": 11990159,
+    "runtime": "OpenCV DNN / ONNX",
+    "scope": "person"
+  },
+  {
+    "id": "pose",
+    "filename": "pose_estimation_mediapipe_2023mar.onnx",
+    "wrapper": "mp_pose.py",
+    "source": "https://github.com/opencv/opencv_zoo/tree/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/pose_estimation_mediapipe",
+    "commit": "48b10fa505aeb51fbd127fc60a5c660040e823b7",
+    "sha256": "9d89c599319a18fb7d2e28451a883476164543182bafca5f09eb2cf767ed2f3f",
+    "bytes": 5557238,
+    "runtime": "OpenCV DNN / ONNX",
+    "scope": "pose"
+  }
+]

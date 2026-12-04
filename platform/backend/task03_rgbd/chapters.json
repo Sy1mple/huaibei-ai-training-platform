@@ -1,0 +1,419 @@
+{
+  "task": 3,
+  "version": "3.1",
+  "title": "智能边缘设备算法应用",
+  "index_notebook": "03_智能边缘设备算法应用.ipynb",
+  "chapter_count": 14,
+  "input": "real_depth_camera_rgbd",
+  "depth_modes": [
+    "1280x1024@7",
+    "640x480@30"
+  ],
+  "chapters": [
+    {
+      "index": 0,
+      "id": "camera",
+      "title": "深度摄像头采集与RGB-D数据读取",
+      "goal": "用指定的两种深度模式采集、检查并保存可追溯的RGB-D序列。",
+      "notebook": "03_00_深度摄像头采集与RGB-D数据读取.ipynb",
+      "launch_url": "/api/v2/courses/03/chapters/00/launch",
+      "cells": 24,
+      "code_cells": 10,
+      "prerequisites": [],
+      "sha256": "84e08f0259ef4f8a42433552e38a2919090562ff35d78e7bb96450de2073a805"
+    },
+    {
+      "index": 1,
+      "id": "dataset",
+      "title": "RGB-D数据集整理与标注",
+      "goal": "把真实采集序列整理成有分组、标签和完整性检查的数据集。",
+      "notebook": "03_01_RGB-D数据集整理与标注.ipynb",
+      "launch_url": "/api/v2/courses/03/chapters/01/launch",
+      "cells": 24,
+      "code_cells": 10,
+      "prerequisites": [],
+      "sha256": "dc33870a87c94947cdf9b8a6ec8b83d4ea06adc2f18b6f7c4fad6da13834dc2f"
+    },
+    {
+      "index": 2,
+      "id": "geometry",
+      "title": "RGB与深度配准及目标测距",
+      "goal": "理解标定投影，比较不同区域策略对物体距离的影响。",
+      "notebook": "03_02_RGB与深度配准及目标测距.ipynb",
+      "launch_url": "/api/v2/courses/03/chapters/02/launch",
+      "cells": 24,
+      "code_cells": 10,
+      "prerequisites": [],
+      "sha256": "8b118d49df99d03e1156e4a7691e1f57facdae9dbe19ae92dd0deb5b72151d48"
+    },
+    {
+      "index": 3,
+      "id": "image-classification",
+      "title": "图像目标分类",
+      "goal": "在摄像头RGB图上分类，将选定ROI的距离与类别一起显示。",
+      "notebook": "03_03_图像目标分类.ipynb",
+      "launch_url": "/api/v2/courses/03/chapters/03/launch",
+      "cells": 24,
+      "code_cells": 10,
+      "prerequisites": [],
+      "sha256": "c56e4d0b4a08d10d99b13572cdc5a9ececec3e2b68f7d518507d4d83f984a082"
+    },
+    {
+      "index": 4,
+      "id": "video-classification",
+      "title": "视频目标分类",
+      "goal": "对真实RGB-D序列逐帧分类，生成带区域距离的视频与时序记录。",
+      "notebook": "03_04_视频目标分类.ipynb",
+      "launch_url": "/api/v2/courses/03/chapters/04/launch",
+      "cells": 24,
+      "code_cells": 10,
+      "prerequisites": [],
+      "sha256": "3af4af647ab918a2a652a0f1ad02717eaaea9777bbfd5b282e809dc6895da4dc"
+    },
+    {
+      "index": 5,
+      "id": "image-detection",
+      "title": "图像目标检测",
+      "goal": "物体检测实训：对每个检测框独立估计距离，在RGB结果图上显示类别、分数和距离。",
+      "notebook": "03_05_图像目标检测.ipynb",
+      "launch_url": "/api/v2/courses/03/chapters/05/launch",
+      "cells": 24,
+      "code_cells": 10,
+      "prerequisites": [],
+      "sha256": "de966a8a80f5e69382822a981fd4c40ebef6ab6720ebd43db8c982df1882bdc3"
+    },
+    {
+      "index": 6,
+      "id": "video-detection",
+      "title": "视频目标检测",
+      "goal": "物体检测实训：逐帧检测RGB-D视频中的物体，导出距离叠加视频与变化记录。",
+      "notebook": "03_06_视频目标检测.ipynb",
+      "launch_url": "/api/v2/courses/03/chapters/06/launch",
+      "cells": 24,
+      "code_cells": 10,
+      "prerequisites": [],
+      "sha256": "22db6584f4f554b4a91b1da6c7793dce2174caf21a25f34eb9f47b1702a7f257"
+    },
+    {
+      "index": 7,
+      "id": "image-segmentation",
+      "title": "图像目标分割",
+      "goal": "将人像前景掩码与深度结合，显示前景覆盖率、距离和分布。",
+      "notebook": "03_07_图像目标分割.ipynb",
+      "launch_url": "/api/v2/courses/03/chapters/07/launch",
+      "cells": 24,
+      "code_cells": 10,
+      "prerequisites": [],
+      "sha256": "0754db374b43b5da55e7573d406d10bb97dc71374ce2dc79175518d80e5e3bbb"
+    },
+    {
+      "index": 8,
+      "id": "video-segmentation",
+      "title": "视频目标分割",
+      "goal": "逐帧分割真实RGB-D视频，观察前景掩码和距离随时间变化。",
+      "notebook": "03_08_视频目标分割.ipynb",
+      "launch_url": "/api/v2/courses/03/chapters/08/launch",
+      "cells": 24,
+      "code_cells": 10,
+      "prerequisites": [],
+      "sha256": "b910f1720d3074149f587b942efb7d5186859da2bb1db4d0e47905d236431b96"
+    },
+    {
+      "index": 9,
+      "id": "face",
+      "title": "人脸检测",
+      "goal": "检测摄像头画面中的人脸和关键点，为每张人脸显示区域距离。",
+      "notebook": "03_09_人脸检测.ipynb",
+      "launch_url": "/api/v2/courses/03/chapters/09/launch",
+      "cells": 24,
+      "code_cells": 10,
+      "prerequisites": [],
+      "sha256": "01c14290c6027285c2214d762c9b361a02f395411c4edac5772513f52c41a192"
+    },
+    {
+      "index": 10,
+      "id": "pose",
+      "title": "姿态检测",
+      "goal": "为可信的人体关键点采样深度，区分二维角度与三维空间信息。",
+      "notebook": "03_10_姿态检测.ipynb",
+      "launch_url": "/api/v2/courses/03/chapters/10/launch",
+      "cells": 24,
+      "code_cells": 10,
+      "prerequisites": [],
+      "sha256": "44b967d352959bd94bcd605462bf788a1b467335d737a117128b34bd25d8772c"
+    },
+    {
+      "index": 11,
+      "id": "evaluation",
+      "title": "算法效果与深度测距评估",
+      "goal": "分别评价语义结果、深度可用率和实测距离误差，避免指标混淆。",
+      "notebook": "03_11_算法效果与深度测距评估.ipynb",
+      "launch_url": "/api/v2/courses/03/chapters/11/launch",
+      "cells": 24,
+      "code_cells": 10,
+      "prerequisites": [],
+      "sha256": "975b7955b929519c240ff47d5e848829e470fd26992d1f4af7cb9e06d47a44ed"
+    },
+    {
+      "index": 12,
+      "id": "robustness",
+      "title": "算法运行性能与RGB-D适应性测试",
+      "goal": "区分推理耗时、深度刷新和视频吞吐，定位弱光、遮挡与无效深度问题。",
+      "notebook": "03_12_算法运行性能与RGB-D适应性测试.ipynb",
+      "launch_url": "/api/v2/courses/03/chapters/12/launch",
+      "cells": 24,
+      "code_cells": 10,
+      "prerequisites": [],
+      "sha256": "8df8d04af8743b1eee30757396989d75e1fa4940889e84d5719c66de6391413a"
+    },
+    {
+      "index": 13,
+      "id": "project",
+      "title": "物体检测与距离显示综合实训",
+      "goal": "组合真实RGB-D输入、语义识别、逐物体距离、状态规则和可复查报告。",
+      "notebook": "03_13_物体检测与距离显示综合实训.ipynb",
+      "launch_url": "/api/v2/courses/03/chapters/13/launch",
+      "cells": 24,
+      "code_cells": 10,
+      "prerequisites": [],
+      "sha256": "836cd6b03b98f7e3a2feb0f362e0ed722d5f94de3c018355bb755241e788bd7f"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "chapters_executed": 14,
+    "kernel": "python3",
+    "scope": "TUM公开配套RGB-D连续序列14节通过；加载公开示例摄像头调用0次；切换四种模式清除文字/图片/下载链接回归通过",
+    "chapters": [
+      {
+        "index": 0,
+        "title": "深度摄像头采集与RGB-D数据认识",
+        "status": "passed",
+        "seconds": 3.42,
+        "notebook_sha256": "69083f4e2cfd194eec53003fd8e1e135e42322ed770b6ca5794ddf384f71be28",
+        "code_cells": 10,
+        "valid_distance_records": 1,
+        "unknown_distance_records": 0,
+        "report": "/home/nvidia/ai-course/.course-upgrades/task03-public-final/00/实验结果/task03-0-practice-20261130-194951/report.json",
+        "videos": [],
+        "gifs": []
+      },
+      {
+        "index": 1,
+        "title": "RGB-D数据集整理与标注",
+        "status": "passed",
+        "seconds": 2.69,
+        "notebook_sha256": "ce2ae968cc64698e6278d345d052425eedcf577f4c7f65459d097dd7d18ee75a",
+        "code_cells": 10,
+        "valid_distance_records": 0,
+        "unknown_distance_records": 0,
+        "report": "/home/nvidia/ai-course/.course-upgrades/task03-public-final/01/实验结果/task03-1-practice-20261130-194954/report.json",
+        "videos": [],
+        "gifs": []
+      },
+      {
+        "index": 2,
+        "title": "RGB与深度配准及稳健测距",
+        "status": "passed",
+        "seconds": 2.81,
+        "notebook_sha256": "9152d5540029dabff90e3ff5413d157cd966aec1f81e5c34fe56157c353ce5c0",
+        "code_cells": 10,
+        "valid_distance_records": 6,
+        "unknown_distance_records": 0,
+        "report": "/home/nvidia/ai-course/.course-upgrades/task03-public-final/02/实验结果/task03-2-practice-20261130-194957/report.json",
+        "videos": [],
+        "gifs": []
+      },
+      {
+        "index": 3,
+        "title": "图像目标分类",
+        "status": "passed",
+        "seconds": 3.1,
+        "notebook_sha256": "1889ae5d18a0f08178ad797718c1052a7e3f841eba6957851a46dcf7a1b58c4b",
+        "code_cells": 10,
+        "valid_distance_records": 1,
+        "unknown_distance_records": 0,
+        "report": "/home/nvidia/ai-course/.course-upgrades/task03-public-final/03/实验结果/task03-3-practice-20261130-194959/report.json",
+        "videos": [],
+        "gifs": []
+      },
+      {
+        "index": 4,
+        "title": "视频目标分类",
+        "status": "passed",
+        "seconds": 12.42,
+        "notebook_sha256": "a7bea7d65d252a51b7ec7a9221903a48c6433b60e349bbe406477b4e84a940ee",
+        "code_cells": 10,
+        "valid_distance_records": 24,
+        "unknown_distance_records": 0,
+        "report": "/home/nvidia/ai-course/.course-upgrades/task03-public-final/04/实验结果/task03-4-practice-20261130-195003/report.json",
+        "videos": [
+          {
+            "file": "/home/nvidia/ai-course/.course-upgrades/task03-public-final/04/实验结果/task03-4-practice-20261130-195003/classification-distance.avi",
+            "decoded_frames": 24
+          }
+        ],
+        "gifs": [
+          "/home/nvidia/ai-course/.course-upgrades/task03-public-final/04/实验结果/task03-4-practice-20261130-195003/classification-preview.gif"
+        ]
+      },
+      {
+        "index": 5,
+        "title": "图像目标检测",
+        "status": "passed",
+        "seconds": 3.4,
+        "notebook_sha256": "4e48a8e20ac735e13dc327c07793fca4b6155d815c0ab6f00376406339d896ea",
+        "code_cells": 10,
+        "valid_distance_records": 10,
+        "unknown_distance_records": 1,
+        "report": "/home/nvidia/ai-course/.course-upgrades/task03-public-final/05/实验结果/task03-5-practice-20261130-195015/report.json",
+        "videos": [],
+        "gifs": []
+      },
+      {
+        "index": 6,
+        "title": "视频目标检测",
+        "status": "passed",
+        "seconds": 12.61,
+        "notebook_sha256": "989d29ba44db637913e895ce59d2f9acb9a48b723ce561ae3c19b475a99eaa2c",
+        "code_cells": 10,
+        "valid_distance_records": 251,
+        "unknown_distance_records": 12,
+        "report": "/home/nvidia/ai-course/.course-upgrades/task03-public-final/06/实验结果/task03-6-practice-20261130-195018/report.json",
+        "videos": [
+          {
+            "file": "/home/nvidia/ai-course/.course-upgrades/task03-public-final/06/实验结果/task03-6-practice-20261130-195018/detection-distance.avi",
+            "decoded_frames": 24
+          }
+        ],
+        "gifs": [
+          "/home/nvidia/ai-course/.course-upgrades/task03-public-final/06/实验结果/task03-6-practice-20261130-195018/detection-preview.gif"
+        ]
+      },
+      {
+        "index": 7,
+        "title": "图像目标分割",
+        "status": "passed",
+        "seconds": 3.12,
+        "notebook_sha256": "db9af51ec95e49af8a630061161772d30edb9535b9d441891a17bc6983c988fa",
+        "code_cells": 10,
+        "valid_distance_records": 7,
+        "unknown_distance_records": 0,
+        "report": "/home/nvidia/ai-course/.course-upgrades/task03-public-final/07/实验结果/task03-7-practice-20261130-195031/report.json",
+        "videos": [],
+        "gifs": []
+      },
+      {
+        "index": 8,
+        "title": "视频目标分割",
+        "status": "passed",
+        "seconds": 12.11,
+        "notebook_sha256": "49df0faad1f8177a4cdbbc22873e298cc76cb866816596dfedf1302e9af8dfd8",
+        "code_cells": 10,
+        "valid_distance_records": 24,
+        "unknown_distance_records": 0,
+        "report": "/home/nvidia/ai-course/.course-upgrades/task03-public-final/08/实验结果/task03-8-practice-20261130-195034/report.json",
+        "videos": [
+          {
+            "file": "/home/nvidia/ai-course/.course-upgrades/task03-public-final/08/实验结果/task03-8-practice-20261130-195034/segmentation-distance.avi",
+            "decoded_frames": 24
+          }
+        ],
+        "gifs": [
+          "/home/nvidia/ai-course/.course-upgrades/task03-public-final/08/实验结果/task03-8-practice-20261130-195034/segmentation-preview.gif"
+        ]
+      },
+      {
+        "index": 9,
+        "title": "人脸检测",
+        "status": "passed",
+        "seconds": 3.13,
+        "notebook_sha256": "263c3e91922151fac91a1b811a402b3923ce8f723d4b34faff8e20312a104549",
+        "code_cells": 10,
+        "valid_distance_records": 20,
+        "unknown_distance_records": 0,
+        "report": "/home/nvidia/ai-course/.course-upgrades/task03-public-final/09/实验结果/task03-9-practice-20261130-195046/report.json",
+        "videos": [],
+        "gifs": []
+      },
+      {
+        "index": 10,
+        "title": "姿态检测",
+        "status": "passed",
+        "seconds": 3.29,
+        "notebook_sha256": "76f44b0c3b755cb42ec02399715c9dcb45303f1579ac10d18b4ea1a0f51cbde8",
+        "code_cells": 10,
+        "valid_distance_records": 23,
+        "unknown_distance_records": 1,
+        "report": "/home/nvidia/ai-course/.course-upgrades/task03-public-final/10/实验结果/task03-10-practice-20261130-195049/report.json",
+        "videos": [],
+        "gifs": []
+      },
+      {
+        "index": 11,
+        "title": "算法效果与深度测距评估",
+        "status": "passed",
+        "seconds": 3.23,
+        "notebook_sha256": "28f81e5a0e45027ac33d7690906ff43f1a74b3016e44f9bf7689f262fa758b67",
+        "code_cells": 10,
+        "valid_distance_records": 0,
+        "unknown_distance_records": 0,
+        "report": "/home/nvidia/ai-course/.course-upgrades/task03-public-final/11/实验结果/task03-11-practice-20261130-195053/report.json",
+        "videos": [],
+        "gifs": []
+      },
+      {
+        "index": 12,
+        "title": "性能测量与RGB-D鲁棒性实验",
+        "status": "passed",
+        "seconds": 4.14,
+        "notebook_sha256": "1e19468a8684246fe6a127354d0fa3bfa71b8feef3d58ec6b2a81852eaad4cfb",
+        "code_cells": 10,
+        "valid_distance_records": 1,
+        "unknown_distance_records": 1,
+        "report": "/home/nvidia/ai-course/.course-upgrades/task03-public-final/12/实验结果/task03-12-practice-20261130-195056/report.json",
+        "videos": [],
+        "gifs": []
+      },
+      {
+        "index": 13,
+        "title": "综合项目：物体识别与距离可视化",
+        "status": "passed",
+        "seconds": 12.63,
+        "notebook_sha256": "d360b9ea3c33c8932d01ac9072406bb016673c18c6042b66ad9f740d95556bcb",
+        "code_cells": 10,
+        "valid_distance_records": 0,
+        "unknown_distance_records": 0,
+        "report": "/home/nvidia/ai-course/.course-upgrades/task03-public-final/13/实验结果/task03-13-practice-20261130-195100/report.json",
+        "videos": [
+          {
+            "file": "/home/nvidia/ai-course/.course-upgrades/task03-public-final/13/实验结果/task03-13-practice-20261130-195100/project-distance.avi",
+            "decoded_frames": 24
+          }
+        ],
+        "gifs": [
+          "/home/nvidia/ai-course/.course-upgrades/task03-public-final/13/实验结果/task03-13-practice-20261130-195100/project-preview.gif"
+        ]
+      }
+    ]
+  },
+  "camera_validation": {
+    "modes_captured": [
+      "1280x1024@7",
+      "640x480@30"
+    ],
+    "mode_640x480": "explicit_course_resample_from_sdk_640x400_30",
+    "scene_status": "real_person_detection_face_segmentation_pose_distance_verified",
+    "distance_calibration": "independent_ruler_reference_pending",
+    "acceptance_report": "distance-acceptance.json"
+  },
+  "input_modes": [
+    "camera",
+    "ordinary_image",
+    "ordinary_video",
+    "matched_rgbd"
+  ],
+  "default_sample": "TUM RGB-D / freiburg3_sitting_static (public files; no device access)",
+  "naming_revision": "2026-12-01-parameter-alignment",
+  "naming_basis": "用户提供的技术参数第12.1条及对应功能条款；标题不替代功能验收"
+}

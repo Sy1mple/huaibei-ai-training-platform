@@ -1,0 +1,10 @@
+{
+  "task": 5,
+  "status": "deployed",
+  "version": "6.0-stepbuild",
+  "backup": "/home/nvidia/ai-course/.course-backups/task05-stepbuild-20261130-214916",
+  "chapters": 12,
+  "interface_language": "zh-CN",
+  "integration_only_last": true,
+  "preview": "/course-assets/task05-stepbuild/lesson.html?scene=example-11"
+}

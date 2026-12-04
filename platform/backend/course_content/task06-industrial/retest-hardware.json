@@ -1,0 +1,14 @@
+{
+  "task": 6,
+  "time": "2026-12-01 09:51:56",
+  "camera": {
+    "capture": "passed",
+    "source": "modified_camera_sdk",
+    "shape": [
+      480,
+      640
+    ],
+    "valid_depth_ratio": 0.47786783854166665,
+    "defect_accuracy": "not_scored_on_unmatched_scene"
+  }
+}

@@ -1,0 +1,7 @@
+TUM RGB-D 数据集：freiburg3_sitting_static。
+来源：https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download
+格式：https://cvg.cit.tum.de/data/datasets/rgbd-dataset/file_formats
+作者：J. Sturm, N. Engelhard, F. Endres, W. Burgard, D. Cremers
+许可：CC BY 4.0
+本课程选取24对连续RGB与深度帧，PNG深度每单位0.2毫米；RGB与深度由数据集作者预配准。保留原文件名、哈希与时间戳。
+这些是下载的公开素材，不是本机电脑或开发板现场采集。

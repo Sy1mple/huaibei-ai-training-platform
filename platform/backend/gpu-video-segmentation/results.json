@@ -1,0 +1,48 @@
+{
+  "task": "segmentation",
+  "source": "gpu-smoke.avi",
+  "fps": 5.0,
+  "processed": 3,
+  "frames": [
+    {
+      "task": "segmentation",
+      "width": 640,
+      "height": 480,
+      "device": "cuda:0",
+      "runtime": "TensorRT",
+      "cpu_fallback": false,
+      "foreground_ratio": 0.28689453125,
+      "elapsed_ms": 32.91,
+      "output": "gpu-video-segmentation/frame-000000.jpg",
+      "frame": 0,
+      "time_ms": 0.0
+    },
+    {
+      "task": "segmentation",
+      "width": 640,
+      "height": 480,
+      "device": "cuda:0",
+      "runtime": "TensorRT",
+      "cpu_fallback": false,
+      "foreground_ratio": 0.2831315104166667,
+      "elapsed_ms": 33.3,
+      "output": "gpu-video-segmentation/frame-000001.jpg",
+      "frame": 1,
+      "time_ms": 200.0
+    },
+    {
+      "task": "segmentation",
+      "width": 640,
+      "height": 480,
+      "device": "cuda:0",
+      "runtime": "TensorRT",
+      "cpu_fallback": false,
+      "foreground_ratio": 0.2865234375,
+      "elapsed_ms": 33.25,
+      "output": "gpu-video-segmentation/frame-000002.jpg",
+      "frame": 2,
+      "time_ms": 400.0
+    }
+  ],
+  "classification_scope": "frame-wise object classification; not temporal action recognition"
+}

@@ -1,0 +1,39 @@
+实训任务5：产品智能分拣系统搭建
+
+入口：http://192.168.1.105:8777/training/05
+12节，每节一份独立Notebook，共252个单元格、120个代码单元格。
+每节均内含完整可编辑的Python仿真与HTML三维绘制源码，直接从上到下运行。
+无需Unity编辑器，不依赖CDN或Notebook扩展。使用Canvas三维几何轴测投影，不是Unity项目。
+
+操作：
+1. 打开任意小节的“做实验”，选择Python 3内核。
+2. 从第一格开始执行。代码会在实验结果/task05-节号/时间下生成文件。
+3. “生成并运行本节三维产线”单元格在Notebook内显示交互视图。
+4. 使用播放、暂停、时间滑块、倍速、视角和重置控件。
+5. 修改完整源码、工位配置或分拣规则，重新运行生成新的产线记录。
+6. 完成独立题与观察，提交Notebook、line-scene.json、line-3d.html和report.json。
+如重新打开的保存输出被Notebook标记为不可信，重新执行本节显示单元格生成新输出。
+
+模型接口（尚未接入任何实训3模型）：
+ReservedModel.predict(frame_bgr, context)
+输入：H×W×3 uint8 BGR；context包括product_id、captured_at、source，不包含truth。
+当前输出：product_id、status=not_connected、label=None、score=None、source与reason。
+未来成功输出：product_id、status=ok、label、score（0～1）、source=model。
+适配器应把未来实训3模型的输出转换为明确的业务类别，再映射料箱；当前不假定预训练模型会输出红绿蓝类别。
+接口错误、ID错配、非法置信度、未接入或低置信度均转review，不把仿真真值冒充预测。
+ManualDebugModel仅消费显式手工观察表，名称与source均注明manual_debug，不是AI推理。
+没有真实机械臂、PLC或驱动器接入，所有gate事件均为simulated_only。
+
+测试：
+- validation.json：12/12小节在开发板独立内核执行通过，均生成嵌入iframe、场景JSON和HTML。
+- 默认学生代码未实现显示pending，报告保持incomplete，不把示例运行算作学生完成。
+- test_runtime.py：9项核心测试通过，覆盖默认复核、手工分流、ID与分数校验、标签隔离、离散越线、错误处置、脚本注入转义、配置拒绝与数量守恒。
+- viewer-validation.json：导出HTML的真实JavaScript通过Canvas/DOM契约测试，覆盖播放、暂停、时间拖动、旋转和重置；所有绘图坐标有限，无外链脚本资源。
+- http-validation.json：12个启动入口303，Notebook内容和Jupyter页面200，非法章节404。
+- catalog-validation.json：实训1～5目录数量、链接、搜索和筛选测试通过。
+- 实训1～4原有目录与后端健康检查正常。
+当前没有可用的浏览器连接，因此未宣称完成真实浏览器的视觉验收；HTML交互已做代码执行测试。
+
+远端源目录：/home/nvidia/ai-course/backend/course_content/task05-line
+实验区：/home/nvidia/ai-course/实验工作区/实验05
+部署备份路径见deployment.json。已移除实训5辅助面板旧的直接模型推理入口，页面明确模型未接入。

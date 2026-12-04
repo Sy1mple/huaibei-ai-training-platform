@@ -1,0 +1,107 @@
+{
+  "status": "passed",
+  "kernel": "python3",
+  "chapters": [
+    {
+      "index": 0,
+      "notebook": "08_00_票务业务流程与数据库设计.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "student_exercise": "pending",
+      "report": "incomplete",
+      "hardware_default": "blocked",
+      "seconds": 2.46
+    },
+    {
+      "index": 1,
+      "notebook": "08_01_票券创建与二维码生成.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "student_exercise": "pending",
+      "report": "incomplete",
+      "hardware_default": "blocked",
+      "seconds": 2.09
+    },
+    {
+      "index": 2,
+      "notebook": "08_02_图片扫码与摄像头SDK采集.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "student_exercise": "pending",
+      "report": "incomplete",
+      "hardware_default": "blocked",
+      "seconds": 2.02
+    },
+    {
+      "index": 3,
+      "notebook": "08_03_票券有效期与场次校验.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "student_exercise": "pending",
+      "report": "incomplete",
+      "hardware_default": "blocked",
+      "seconds": 2.02
+    },
+    {
+      "index": 4,
+      "notebook": "08_04_票券核销与重复核销拦截.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "student_exercise": "pending",
+      "report": "incomplete",
+      "hardware_default": "blocked",
+      "seconds": 2.01
+    },
+    {
+      "index": 5,
+      "notebook": "08_05_并发核销与事务处理.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "student_exercise": "pending",
+      "report": "incomplete",
+      "hardware_default": "blocked",
+      "seconds": 2.34
+    },
+    {
+      "index": 6,
+      "notebook": "08_06_票券作废与操作记录.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "student_exercise": "pending",
+      "report": "incomplete",
+      "hardware_default": "blocked",
+      "seconds": 2.02
+    },
+    {
+      "index": 7,
+      "notebook": "08_07_票务语音查询与结果播报.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "student_exercise": "pending",
+      "report": "incomplete",
+      "hardware_default": "blocked",
+      "seconds": 2.05
+    },
+    {
+      "index": 8,
+      "notebook": "08_08_票务统计与异常情况测试.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "student_exercise": "pending",
+      "report": "incomplete",
+      "hardware_default": "blocked",
+      "seconds": 2.05
+    },
+    {
+      "index": 9,
+      "notebook": "08_09_产品票务管理系统综合搭建.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "student_exercise": "pending",
+      "report": "incomplete",
+      "hardware_default": "blocked",
+      "seconds": 2.06
+    }
+  ],
+  "chapters_executed": 10
+}

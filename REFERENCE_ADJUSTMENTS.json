@@ -1,0 +1,24 @@
+{
+  "ARM64-reference.zip": {
+    "upstream_sha256": "abe516a9eda7197c4f6e1af8b7c04366efe45785634166cb07bd8147cb61e557",
+    "upstream_bytes": 55958669,
+    "sha256": "ddc26d466ce091252b6186b2d371ac2531e8ec9e2af70ed3c69869a4b3dbeae3",
+    "bytes": 49760614,
+    "removed_paths": [
+      "robot_voice_control-4ad898e22cc21dc376951a318c720e36c6cacc5b/lib/x64/libmsc.so",
+      "robot_voice_control-4ad898e22cc21dc376951a318c720e36c6cacc5b/lib/x86/libmsc.so"
+    ]
+  },
+  "M2_SDK-source.zip": {
+    "upstream_sha256": "825ccc5ee84cebbbea5096f476d409fe1b4e66caf851ce5dbbd180b624af6c6d",
+    "upstream_bytes": 18298604,
+    "sha256": "5f3dfda37b646f9784b8321afe20cf1b297ba425764e7bc5d526c6b9590114d5",
+    "bytes": 11405935,
+    "removed_paths": [
+      "M2_SDK-3a1c6f7a9b4ab6b6bf7e7e83263cdc2f2f2331b3/offline_mic/libs/x64/libmsc.so",
+      "M2_SDK-3a1c6f7a9b4ab6b6bf7e7e83263cdc2f2f2331b3/星火SDK/SparkChain_Linux_SDK_2.0.0_rc1/libs/libSparkChain.so",
+      "M2_SDK-3a1c6f7a9b4ab6b6bf7e7e83263cdc2f2f2331b3/星火SDK/SparkChain_Linux_SDK_2.0.0_rc1/llm/online_llm/chat/123.py",
+      "M2_SDK-3a1c6f7a9b4ab6b6bf7e7e83263cdc2f2f2331b3/星火SDK/SparkChain_Linux_SDK_2.0.0_rc1/llm/online_llm/chat/chat.cpp"
+    ]
+  }
+}

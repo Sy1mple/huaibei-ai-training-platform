@@ -1,0 +1,10 @@
+{
+  "id": "whisper-tiny-multilingual-cuda",
+  "source": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-tiny.bin",
+  "sha256": "be07e048e1e599ad46341c8d2a135645097a538221678b7acdd1b1919c6e1b21",
+  "runtime_source": "https://github.com/ggml-org/whisper.cpp",
+  "runtime_commit": "9f255e3bcee6300e98c70815cb2b6ff95b30135a",
+  "device": "cuda:0",
+  "cpu_fallback": false,
+  "validation": "CUDA execution confirmed; recognition accuracy not independently evaluated"
+}

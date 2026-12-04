@@ -1,0 +1,8 @@
+[Unit]
+Description=Restore Diantuo display names after camera hotplug
+[Timer]
+OnBootSec=3s
+OnUnitInactiveSec=5s
+AccuracySec=1s
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "kernel": "python3",
+  "chapters": [
+    {
+      "index": 0,
+      "notebook": "07_00_生产场景与安全监控规则.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 3.73
+    },
+    {
+      "index": 1,
+      "notebook": "07_01_监控图片视频与RGB-D输入.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 2.76
+    },
+    {
+      "index": 2,
+      "notebook": "07_02_人员检测与区域人数统计.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 3.45
+    },
+    {
+      "index": 3,
+      "notebook": "07_03_危险区域划定与人员进入判断.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 3.23
+    },
+    {
+      "index": 4,
+      "notebook": "07_04_人员距离与接近风险判断.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 3.21
+    },
+    {
+      "index": 5,
+      "notebook": "07_05_人体姿态分析与异常动作规则.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 4.75
+    },
+    {
+      "index": 6,
+      "notebook": "07_06_连续帧确认与告警解除.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 3.46
+    },
+    {
+      "index": 7,
+      "notebook": "07_07_告警截图与事件留档.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 3.25
+    },
+    {
+      "index": 8,
+      "notebook": "07_08_安全监控语音查询与告警播报.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 3.77
+    },
+    {
+      "index": 9,
+      "notebook": "07_09_监控误报漏报与规则评估.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 3.2
+    },
+    {
+      "index": 10,
+      "notebook": "07_10_生产安全监控系统综合搭建.ipynb",
+      "status": "passed",
+      "cells": 23,
+      "exercise": "pending",
+      "report": "incomplete",
+      "default_hardware": "blocked",
+      "seconds": 5.89
+    }
+  ],
+  "chapters_executed": 11
+}

@@ -1,0 +1,135 @@
+.inspection-reference {
+  margin: 20px 0;
+  max-width: 380px;
+}
+
+.inspection-reference img,
+.evidence-picture img {
+  display: block;
+  width: 100%;
+  object-fit: contain;
+  border-radius: 6px;
+  background: #eef2f7;
+}
+
+.inspection-reference figcaption,
+.evidence-picture figcaption {
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.inspection-upload {
+  display: grid;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.inspection-evidence {
+  margin: 20px 0;
+}
+
+.inspection-evidence h4,
+.inspection-title {
+  margin: 18px 0 10px;
+  font-size: 14px;
+}
+
+.evidence-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.evidence-picture {
+  margin: 0;
+  min-width: 0;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.evidence-picture img {
+  aspect-ratio: 3 / 2;
+  image-rendering: pixelated;
+}
+
+.inspection-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: end;
+  margin: 14px 0;
+}
+
+.inspection-form label {
+  color: #586d86;
+  font-size: 12px;
+  display: grid;
+  gap: 5px;
+}
+
+.inspection-form label.inspection-checkbox {
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+}
+
+.inspection-form input:not([type=checkbox]),
+.inspection-form select {
+  max-width: 100%;
+  width: 148px;
+  min-height: 36px;
+  border: 1px solid #dce4ef;
+  border-radius: 5px;
+  background: white;
+  color: #354862;
+  font-size: 12px;
+  padding: 7px;
+}
+
+.inspection-form input[type=file] {
+  width: 186px;
+}
+
+.inspection-roi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  flex-basis: 100%;
+}
+
+.inspection-roi input:not([type=checkbox]) {
+  width: 90px;
+}
+
+.inspection-details,
+.inspection-upload-list details {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 12px;
+  margin-top: 16px;
+}
+
+.inspection-details summary,
+.inspection-upload-list summary {
+  cursor: pointer;
+  font-size: 13px;
+  color: #34537a;
+}
+
+.inspection-table {
+  min-width: 530px;
+}
+
+.inspection-table td small {
+  display: block;
+  color: var(--muted);
+  margin-top: 4px;
+  font-size: 11px;
+}
+
+@media (max-width: 760px) {
+  .evidence-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

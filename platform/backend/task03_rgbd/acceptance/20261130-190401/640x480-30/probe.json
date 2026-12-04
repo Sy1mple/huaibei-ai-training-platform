@@ -1,0 +1,41 @@
+{
+  "mode": "640x480@30",
+  "folder": "/home/nvidia/ai-course/backend/task03_rgbd/acceptance/20261130-190401/640x480-30",
+  "fps": 28.990437021174614,
+  "quality": {
+    "valid_depth_frames": 16,
+    "paired_frames": 16,
+    "status": "usable_approximate"
+  },
+  "objects": [],
+  "roi": {
+    "valid_pixels": 91361,
+    "region_pixels": 307200,
+    "valid_ratio": 0.2973990885416667,
+    "z_m": 0.945677978515625,
+    "spread_m": 1.0597281646728516,
+    "unit": "m",
+    "metric": "optical_axis_Z",
+    "temporal_status": "host_approximate",
+    "status": "ok_approximate"
+  },
+  "classification": {
+    "top5": [
+      "iPod",
+      "quilt",
+      "television",
+      "wardrobe",
+      "space heater"
+    ]
+  },
+  "segmentation": {
+    "foreground_ratio": 0.006611328125
+  },
+  "face": {
+    "faces": []
+  },
+  "pose": {
+    "person_count": 0,
+    "poses": 0
+  }
+}

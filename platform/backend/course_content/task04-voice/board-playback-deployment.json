@@ -1,0 +1,38 @@
+{
+  "backup": "/home/nvidia/ai-course/backups/task04-board-playback-20261130-203317",
+  "changed": [
+    "backend/course_content/task04-voice/notebooks/04_04_语音增强与有界自动增益.ipynb",
+    "backend/course_content/task04-voice/notebooks/04_05_降噪增强的效果评估与失败分析.ipynb",
+    "backend/course_content/task04-voice/notebooks/04_00_USB语音设备与SDK通道认识.ipynb",
+    "backend/course_content/task04-voice/notebooks/04_02_语音质量检查与活动分段.ipynb",
+    "backend/course_content/task04-voice/notebooks/04_08_离线GPU语音识别与文本校验.ipynb",
+    "backend/course_content/task04-voice/notebooks/04_11_语音合成与USB音频播报.ipynb",
+    "backend/course_content/task04-voice/notebooks/04_03_语音降噪与谱减算法.ipynb",
+    "backend/course_content/task04-voice/notebooks/04_01_USB录音与PCM音频格式.ipynb",
+    "backend/course_content/task04-voice/notebooks/04_12_语音输入到对话回答的完整实验.ipynb",
+    "backend/notebooks/04_04_语音增强与有界自动增益.ipynb",
+    "backend/notebooks/04_05_降噪增强的效果评估与失败分析.ipynb",
+    "backend/notebooks/04_00_USB语音设备与SDK通道认识.ipynb",
+    "backend/notebooks/04_02_语音质量检查与活动分段.ipynb",
+    "backend/notebooks/04_08_离线GPU语音识别与文本校验.ipynb",
+    "backend/notebooks/04_11_语音合成与USB音频播报.ipynb",
+    "backend/notebooks/04_03_语音降噪与谱减算法.ipynb",
+    "backend/notebooks/04_01_USB录音与PCM音频格式.ipynb",
+    "backend/notebooks/04_12_语音输入到对话回答的完整实验.ipynb",
+    "实验工作区/实验04/04_04_语音增强与有界自动增益.ipynb",
+    "实验工作区/实验04/04_05_降噪增强的效果评估与失败分析.ipynb",
+    "实验工作区/实验04/04_00_USB语音设备与SDK通道认识.ipynb",
+    "实验工作区/实验04/04_02_语音质量检查与活动分段.ipynb",
+    "实验工作区/实验04/04_08_离线GPU语音识别与文本校验.ipynb",
+    "实验工作区/实验04/04_11_语音合成与USB音频播报.ipynb",
+    "实验工作区/实验04/04_03_语音降噪与谱减算法.ipynb",
+    "实验工作区/实验04/04_09_语音远程唤醒与任务状态查询.ipynb",
+    "实验工作区/实验04/04_01_USB录音与PCM音频格式.ipynb",
+    "实验工作区/实验04/04_12_语音输入到对话回答的完整实验.ipynb"
+  ],
+  "playback": {
+    "target": "board_usb",
+    "device": "plughw:CARD=Device,DEV=0",
+    "autoplay": false
+  }
+}

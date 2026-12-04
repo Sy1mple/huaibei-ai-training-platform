@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "source": "modified_camera_sdk",
+  "frames": 6,
+  "people": 0,
+  "person_distances": [],
+  "device": "cuda:0",
+  "depth_valid_ratios": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "distance_acceptance": "not_verified_on_current_scene"
+}

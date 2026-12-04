@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "ordinary_image": "/home/nvidia/ai-course/backend/task03_rgbd/input-validation/20261130-192600/ordinary-image",
+  "ordinary_video": "/home/nvidia/ai-course/backend/task03_rgbd/input-validation/20261130-192600/ordinary-video",
+  "paired_input": "/home/nvidia/ai-course/backend/task03_rgbd/input-validation/20261130-192600/paired-import",
+  "ui_upload_callbacks": "image and RGB-D passed",
+  "rgbd_arrays": "exact round trip",
+  "unknown_depth": "not_applicable without blocking recognition",
+  "reference_z_m": 1.5014937744140624
+}

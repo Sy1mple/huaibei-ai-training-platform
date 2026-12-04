@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "chapters": [
+    {
+      "index": 0,
+      "notebook": "03_00_深度摄像头采集与RGB-D数据认识.ipynb",
+      "source": "public_rgbd_dataset",
+      "default_dataset": "/home/nvidia/ai-course/backend/task03_rgbd/public_examples/tum_sitting_static",
+      "saved_outputs_cleared": 0
+    },
+    {
+      "index": 1,
+      "notebook": "03_01_RGB-D数据集整理与标注.ipynb",
+      "source": "public_rgbd_dataset",
+      "default_dataset": "/home/nvidia/ai-course/backend/task03_rgbd/public_examples/tum_sitting_static",
+      "saved_outputs_cleared": 0
+    },
+    {
+      "index": 2,
+      "notebook": "03_02_RGB与深度配准及稳健测距.ipynb",
+      "source": "public_rgbd_dataset",
+      "default_dataset": "/home/nvidia/ai-course/backend/task03_rgbd/public_examples/tum_sitting_static",
+      "saved_outputs_cleared": 0
+    },
+    {
+      "index": 3,
+      "notebook": "03_03_图像目标分类与区域距离显示.ipynb",
+      "source": "public_rgbd_dataset",
+      "default_dataset": "/home/nvidia/ai-course/backend/task03_rgbd/public_examples/tum_sitting_static",
+      "saved_outputs_cleared": 0
+    },
+    {
+      "index": 4,
+      "notebook": "03_04_视频目标分类与距离时序.ipynb",
+      "source": "public_rgbd_dataset",
+      "default_dataset": "/home/nvidia/ai-course/backend/task03_rgbd/public_examples/tum_sitting_static",
+      "saved_outputs_cleared": 0
+    },
+    {
+      "index": 5,
+      "notebook": "03_05_图像目标检测与逐物体测距.ipynb",
+      "source": "public_rgbd_dataset",
+      "default_dataset": "/home/nvidia/ai-course/backend/task03_rgbd/public_examples/tum_sitting_static",
+      "saved_outputs_cleared": 0
+    },
+    {
+      "index": 6,
+      "notebook": "03_06_视频目标检测与距离变化分析.ipynb",
+      "source": "public_rgbd_dataset",
+      "default_dataset": "/home/nvidia/ai-course/backend/task03_rgbd/public_examples/tum_sitting_static",
+      "saved_outputs_cleared": 0
+    },
+    {
+      "index": 7,
+      "notebook": "03_07_图像目标分割与前景距离.ipynb",
+      "source": "public_rgbd_dataset",
+      "default_dataset": "/home/nvidia/ai-course/backend/task03_rgbd/public_examples/tum_sitting_static",
+      "saved_outputs_cleared": 0
+    },
+    {
+      "index": 8,
+      "notebook": "03_08_视频目标分割与前景距离时序.ipynb",
+      "source": "public_rgbd_dataset",
+      "default_dataset": "/home/nvidia/ai-course/backend/task03_rgbd/public_examples/tum_sitting_static",
+      "saved_outputs_cleared": 0
+    },
+    {
+      "index": 9,
+      "notebook": "03_09_人脸检测与人脸区域测距.ipynb",
+      "source": "public_rgbd_dataset",
+      "default_dataset": "/home/nvidia/ai-course/backend/task03_rgbd/public_examples/tum_sitting_static",
+      "saved_outputs_cleared": 7
+    },
+    {
+      "index": 10,
+      "notebook": "03_10_人体姿态检测与关键点深度.ipynb",
+      "source": "public_rgbd_dataset",
+      "default_dataset": "/home/nvidia/ai-course/backend/task03_rgbd/public_examples/tum_sitting_static",
+      "saved_outputs_cleared": 7
+    },
+    {
+      "index": 11,
+      "notebook": "03_11_算法效果与深度测距评估.ipynb",
+      "source": "public_rgbd_dataset",
+      "default_dataset": "/home/nvidia/ai-course/backend/task03_rgbd/public_examples/tum_sitting_static",
+      "saved_outputs_cleared": 0
+    },
+    {
+      "index": 12,
+      "notebook": "03_12_性能测量与RGB-D鲁棒性实验.ipynb",
+      "source": "public_rgbd_dataset",
+      "default_dataset": "/home/nvidia/ai-course/backend/task03_rgbd/public_examples/tum_sitting_static",
+      "saved_outputs_cleared": 0
+    },
+    {
+      "index": 13,
+      "notebook": "03_13_综合项目：物体识别与距离可视化.ipynb",
+      "source": "public_rgbd_dataset",
+      "default_dataset": "/home/nvidia/ai-course/backend/task03_rgbd/public_examples/tum_sitting_static",
+      "saved_outputs_cleared": 0
+    }
+  ],
+  "default_prepare_execution": "14/14 passed",
+  "camera_calls": 0,
+  "backup": "/home/nvidia/ai-course/.course-backups/task03-all-public-audit-20261130-195843"
+}

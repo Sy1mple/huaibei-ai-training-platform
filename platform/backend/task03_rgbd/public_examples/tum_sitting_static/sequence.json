@@ -1,0 +1,1267 @@
+{
+  "version": "3.2",
+  "source": "public_rgbd_dataset",
+  "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+  "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+  "format_reference": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/file_formats",
+  "count": 24,
+  "frames": [
+    {
+      "index": 0,
+      "file": "frame-0000.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845696.406019.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845696.406034.png",
+      "original_rgb_sha256": "77e6ba6d5e983e03e987b557ca0a77c1c26bf550061c50aeb04b1fdab331a749",
+      "original_depth_sha256": "6401406223a0a9d878bc8c697d9bdd4fc8ed275166a0d711735f1e71b386603a",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.015020370483398438,
+      "timestamps": {
+        "color_host_us": 1341845696406019,
+        "depth_host_us": 1341845696406034
+      },
+      "valid_ratio": 0.6427734375,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "b7d718e73994d99d48e7b433a674329fd3f29ae40b009b540cc4d2aef1985d25"
+    },
+    {
+      "index": 1,
+      "file": "frame-0001.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845696.437910.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845696.437961.png",
+      "original_rgb_sha256": "02de90f62dc810192fa0fde8cdc14893f71defc21216b85c39d45046db860943",
+      "original_depth_sha256": "2fb5965db2d980c3f202b09271704e2c638c686f432c61aa71652669e2875636",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.051021575927734375,
+      "timestamps": {
+        "color_host_us": 1341845696437910,
+        "depth_host_us": 1341845696437961
+      },
+      "valid_ratio": 0.64921875,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "6399e4671922bd0d63082b736e89993432ce2fd0b30825298dbd38ba50628eb1"
+    },
+    {
+      "index": 2,
+      "file": "frame-0002.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845696.473667.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845696.474401.png",
+      "original_rgb_sha256": "bed8b81ccc8c25ffaa47f8e78d7e813b62d2e64c18eec0a70fe0d131007fec3d",
+      "original_depth_sha256": "b3ba943f231c2b66474b639428880e4668ee6280cc4f895900a02803b5081b5f",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.7340908050537109,
+      "timestamps": {
+        "color_host_us": 1341845696473667,
+        "depth_host_us": 1341845696474401
+      },
+      "valid_ratio": 0.6491438802083334,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "b7a7457142a850321ab2ea7c0f75aaccd75a7f8e010bb00e035e9e1ddda32d2d"
+    },
+    {
+      "index": 3,
+      "file": "frame-0003.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845696.505801.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845696.505830.png",
+      "original_rgb_sha256": "4d1e4ad6b54e64dafa3fe71d4dd73f0da9f2d96b7450648aa3b5c1cd244d9d81",
+      "original_depth_sha256": "efb783655c9a3866a88c6ce62429712df854e9d22928ed5080e91db0d61140dc",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.029087066650390625,
+      "timestamps": {
+        "color_host_us": 1341845696505801,
+        "depth_host_us": 1341845696505830
+      },
+      "valid_ratio": 0.6542252604166666,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "68c7cf26e7554c93d2e0683e4000da05ac647cebd1166f3200fb8344ab0726a4"
+    },
+    {
+      "index": 4,
+      "file": "frame-0004.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845696.537879.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845696.537893.png",
+      "original_rgb_sha256": "a1e18145c56db2960c20f4fc9d82e7a4a2b6befdf46c6b4c707346734d387a6d",
+      "original_depth_sha256": "1454cb5fe9154d4f05f7d049937bed9c80d40159aa07ed6be4bd39921c2a26f9",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.014066696166992188,
+      "timestamps": {
+        "color_host_us": 1341845696537879,
+        "depth_host_us": 1341845696537893
+      },
+      "valid_ratio": 0.6552897135416667,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "faf4eead61bc579e029444b7262bdf5922e962ce583ca7f57c88946101b33a36"
+    },
+    {
+      "index": 5,
+      "file": "frame-0005.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845696.573790.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845696.573803.png",
+      "original_rgb_sha256": "b5af15ba354d41c84e881903be1256633076d9a3d6427d0d71101ff541558ae2",
+      "original_depth_sha256": "94ee20d334b1e61b0afcd39869670f63bb4ab6ba83f372e8323cd2f2897ea774",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.012874603271484375,
+      "timestamps": {
+        "color_host_us": 1341845696573790,
+        "depth_host_us": 1341845696573803
+      },
+      "valid_ratio": 0.65234375,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "0893c8d96de20fef1f6f7fdb24e092e142e3ee32cbb5cc41b3a0925bb5f5d7f9"
+    },
+    {
+      "index": 6,
+      "file": "frame-0006.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845696.611644.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845696.611660.png",
+      "original_rgb_sha256": "4525e58f25648d82b846a92f409043c56c596f6fccc184d95e8548d7d577823a",
+      "original_depth_sha256": "450348bed0cef3d9858fe03fa9ca27eb3995d24cc4e8fff2db07340596d8baed",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.015974044799804688,
+      "timestamps": {
+        "color_host_us": 1341845696611644,
+        "depth_host_us": 1341845696611660
+      },
+      "valid_ratio": 0.652109375,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "4f7cedfe6da4a6d46429de4526173930f2c0478f37f46a29d7df243e276fce30"
+    },
+    {
+      "index": 7,
+      "file": "frame-0007.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845696.648592.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845696.648732.png",
+      "original_rgb_sha256": "371fa0bcd120e3e484dc6f8fdf31c0b7d2a779098fe305693ebf687241927dba",
+      "original_depth_sha256": "23abb3aeaf6e258b0d0da1f0f567bb063d36420ff647d8f40c878d9dacf56ca7",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.1399517059326172,
+      "timestamps": {
+        "color_host_us": 1341845696648592,
+        "depth_host_us": 1341845696648732
+      },
+      "valid_ratio": 0.653642578125,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "c938e9d2551b4eeebcc96151a6f78e304f4e623fdcd27b913a203a730be701e0"
+    },
+    {
+      "index": 8,
+      "file": "frame-0008.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845696.705640.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845696.705658.png",
+      "original_rgb_sha256": "ef0c8c86eb4d4215989a93ea2bdb398e77c963a100245727c9cb0a38b48d3b09",
+      "original_depth_sha256": "cb57c901eff8ddb55040009491aaf143a41b940114cdff070ab186772d680387",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.017881393432617188,
+      "timestamps": {
+        "color_host_us": 1341845696705640,
+        "depth_host_us": 1341845696705658
+      },
+      "valid_ratio": 0.6615657552083334,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "6cdfd4cbcbe30457169d77b549bc2d310bed08b3ae4c594ae82eacba70616f09"
+    },
+    {
+      "index": 9,
+      "file": "frame-0009.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845696.741801.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845696.741818.png",
+      "original_rgb_sha256": "1cd5cf1b3ed0994b1c83b33dc002fd7f32c79d034f852448b547397dde61cd5d",
+      "original_depth_sha256": "80a9b32f589057d1cc43076b9396a3a2bb3405d73986b79b3f2caebdc4df0a1f",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.016927719116210938,
+      "timestamps": {
+        "color_host_us": 1341845696741801,
+        "depth_host_us": 1341845696741818
+      },
+      "valid_ratio": 0.664267578125,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "1e8985dcb310c92fb5b9ec622589d230ff62e8a1bae25c211183f770e71c6d2e"
+    },
+    {
+      "index": 10,
+      "file": "frame-0010.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845696.773765.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845696.774015.png",
+      "original_rgb_sha256": "a98e0ba48431aa2c448d1d017bd1b5404bdb6eb233dd087422e4ab5ca60b1236",
+      "original_depth_sha256": "f3485430e4cc451ae5405f83fbc68f3fceeed9bf79521b6d7d7c87d78b2d73c1",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.2498626708984375,
+      "timestamps": {
+        "color_host_us": 1341845696773765,
+        "depth_host_us": 1341845696774015
+      },
+      "valid_ratio": 0.662412109375,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "2614db13d09a0b84dc1555eb5f876cf2912223591de270d83338c5e43ea497c8"
+    },
+    {
+      "index": 11,
+      "file": "frame-0011.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845696.805698.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845696.805726.png",
+      "original_rgb_sha256": "51ba8074991d0fbf101ec70452f048af22fe96e4b96f19b24c5b96788fc50c12",
+      "original_depth_sha256": "84f7302b485aa3baf7d9e6f42924a0d091b422425d41ee963dfa5f3b29ea5c3c",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.028133392333984375,
+      "timestamps": {
+        "color_host_us": 1341845696805698,
+        "depth_host_us": 1341845696805726
+      },
+      "valid_ratio": 0.6597200520833333,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "f972df3c3dd704d0ff24c6ef98c52ca41eb5297b19b8f2f0950850f026714109"
+    },
+    {
+      "index": 12,
+      "file": "frame-0012.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845696.841908.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845696.841922.png",
+      "original_rgb_sha256": "e8bb88d807b9c1ddab9afd450abb7e52fc9ca061363890f4985d782b286911f8",
+      "original_depth_sha256": "1b2a794a6fe01ab6f522f4b0d05993c7f6558d7b50356a63920bb3efea964257",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.014066696166992188,
+      "timestamps": {
+        "color_host_us": 1341845696841908,
+        "depth_host_us": 1341845696841922
+      },
+      "valid_ratio": 0.6669563802083334,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "5b101a5748af97153d5c8b3f0bd289ff7cfbad58f0a591e5b393734d7bfa3535"
+    },
+    {
+      "index": 13,
+      "file": "frame-0013.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845696.873637.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845696.873644.png",
+      "original_rgb_sha256": "7cb0586de2c86f1b50bb107e03f9c362a63b70a2fd6a872227c63a31ff0fdbfb",
+      "original_depth_sha256": "699f062bee5d433aff0ae490760dc88b27942f08537d50e1ee954de57c3c4ad2",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.007152557373046875,
+      "timestamps": {
+        "color_host_us": 1341845696873637,
+        "depth_host_us": 1341845696873644
+      },
+      "valid_ratio": 0.6630143229166666,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "19731756d9350ff908484a3fd6c7e695aaf40de61064b429b4280f72ca188626"
+    },
+    {
+      "index": 14,
+      "file": "frame-0014.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845696.905693.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845696.905699.png",
+      "original_rgb_sha256": "6a4fea97f18cc42aad57d07e05abed485270c7ec3d579a9c23ee864d4375ee01",
+      "original_depth_sha256": "5a0787f7753e73c8cc92d3fc04c9b0a0e48407ec37753573e549b76f5f999137",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.0059604644775390625,
+      "timestamps": {
+        "color_host_us": 1341845696905693,
+        "depth_host_us": 1341845696905699
+      },
+      "valid_ratio": 0.6295247395833333,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "178bfc8a6bc20aec3cd2b0b8cebab2544d6cd3417286fd8de1f879a6e9344b25"
+    },
+    {
+      "index": 15,
+      "file": "frame-0015.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845696.941841.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845696.941918.png",
+      "original_rgb_sha256": "998ef3a7285bfea5543c12d461399a381d8305625299789b50b699ed31bbef95",
+      "original_depth_sha256": "39141918ec9f98c3779025b9716ac5a892804a102a9eea4e4bf19dd7db47ad0d",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.07700920104980469,
+      "timestamps": {
+        "color_host_us": 1341845696941841,
+        "depth_host_us": 1341845696941918
+      },
+      "valid_ratio": 0.6578059895833334,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "c8122425a287062c082efd590f61ffb64208ba46a7c2f11d5f79fe976c7ee723"
+    },
+    {
+      "index": 16,
+      "file": "frame-0016.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845696.973560.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845696.973618.png",
+      "original_rgb_sha256": "d817c52997911f4ef0a51af0aef314cec9d14d7fa5ca1031bf1030601eb25ea4",
+      "original_depth_sha256": "6f7c44e685e2a5c29ce25e0e90e0c5fda4e5ed683baaee858264b2ce666b174d",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.05793571472167969,
+      "timestamps": {
+        "color_host_us": 1341845696973560,
+        "depth_host_us": 1341845696973618
+      },
+      "valid_ratio": 0.6609212239583333,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "aa2483145c3f65501127d577eefcfd6167ee1b39be96e5b19bd38e30a172671f"
+    },
+    {
+      "index": 17,
+      "file": "frame-0017.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845697.009723.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845697.010396.png",
+      "original_rgb_sha256": "ff1b55dff9c808ef2ee9281a979bf4582b942ad007fd005c5f9644b470b5b33c",
+      "original_depth_sha256": "8222a76ae92e50d45e27a26fab0469e48fb6672706e7147bf2390477b6f09ad8",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.6730556488037109,
+      "timestamps": {
+        "color_host_us": 1341845697009723,
+        "depth_host_us": 1341845697010396
+      },
+      "valid_ratio": 0.6682779947916667,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "7e82d71557f1d79ca2f48ff970ac8c4caff6d291adbd1820454508cef5c6946a"
+    },
+    {
+      "index": 18,
+      "file": "frame-0018.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845697.041678.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845697.042528.png",
+      "original_rgb_sha256": "a33ef31b9386794e4bf054a8af8c7fb70a5fb712dcae1f1bc718f035b42c78dd",
+      "original_depth_sha256": "6f5d924c49497de74c6e7998377d4895e63bb66d43f2cd6fb2d90746fb476bfd",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.8499622344970703,
+      "timestamps": {
+        "color_host_us": 1341845697041678,
+        "depth_host_us": 1341845697042528
+      },
+      "valid_ratio": 0.6705794270833333,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "fc949b5fb592b1fb3093e7f6ee445eead551f7b9574f17d8621f152e7b32e5fb"
+    },
+    {
+      "index": 19,
+      "file": "frame-0019.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845697.073636.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845697.073650.png",
+      "original_rgb_sha256": "63deac9b6e3a0be8393278f13e5b9bd4305180b1fc06a59abb605994c5f4d700",
+      "original_depth_sha256": "e3a67085cd5e5a23ad276792d6d8baf30509953b2f9b07e74dae84e2ffdb3291",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.013828277587890625,
+      "timestamps": {
+        "color_host_us": 1341845697073636,
+        "depth_host_us": 1341845697073650
+      },
+      "valid_ratio": 0.6709993489583334,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "88e7057047da50b44758ca02d0b115dffe6b823c58bd9339e0620f81d277d29a"
+    },
+    {
+      "index": 20,
+      "file": "frame-0020.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845697.109770.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845697.109778.png",
+      "original_rgb_sha256": "47668faf3c6fdd87a38062a53f0cfee93c32436cbeb787a3c8ea516f8e845d0a",
+      "original_depth_sha256": "ac1eb8088310cc3f863dbed23158d1a733c053209fb5092b0ccb977267b33267",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.007867813110351562,
+      "timestamps": {
+        "color_host_us": 1341845697109770,
+        "depth_host_us": 1341845697109778
+      },
+      "valid_ratio": 0.6745833333333333,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "db7f9f4ce7245ba8e1293cd435ab351b7b9d5f21d9ade5aaf06ed8763203b5dd"
+    },
+    {
+      "index": 21,
+      "file": "frame-0021.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845697.141787.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845697.142457.png",
+      "original_rgb_sha256": "9c3fc8fc6feaec52ebe7875a1e6d03555bf2d9e30cb877541b1db3d1770ea086",
+      "original_depth_sha256": "c3f66151033fbc5872bf3406a6c661658ffdaf6aacdcd211a70eb3f48ada8df1",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.6699562072753906,
+      "timestamps": {
+        "color_host_us": 1341845697141787,
+        "depth_host_us": 1341845697142457
+      },
+      "valid_ratio": 0.6626953125,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "a2eb228685385eb3940d5bfd26a6c0b4c1ea45a96554cd306860a50eb1857a32"
+    },
+    {
+      "index": 22,
+      "file": "frame-0022.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845697.173791.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845697.174008.png",
+      "original_rgb_sha256": "10091713925852b32911983e0cf5123ae98e4777c78d3443fde2b8732defe71f",
+      "original_depth_sha256": "1d470d437d50995489784346c6f765ac5616f7af8f325ec26615ed816396c190",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.21696090698242188,
+      "timestamps": {
+        "color_host_us": 1341845697173791,
+        "depth_host_us": 1341845697174008
+      },
+      "valid_ratio": 0.6654850260416667,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "d53cfbf64cb39703a4dd95588de9122f7a2a25b881a628765d29af502e5c01c6"
+    },
+    {
+      "index": 23,
+      "file": "frame-0023.npz",
+      "source": "public_rgbd_dataset",
+      "has_depth": true,
+      "dataset_name": "TUM RGB-D / freiburg3_sitting_static",
+      "source_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download",
+      "original_rgb_file": "rgbd_dataset_freiburg3_sitting_static/rgb/1341845697.209803.png",
+      "original_depth_file": "rgbd_dataset_freiburg3_sitting_static/depth/1341845697.209819.png",
+      "original_rgb_sha256": "dcb672e22eb8ebd0c7e9ab4baee7fa5ebb22f42cb7787bd31bc5276c8295dbb1",
+      "original_depth_sha256": "ce364919117c7f989dd75b3d75d73de22ef6004c6e18b5ecf0278421c2368b70",
+      "alignment": "rgb_aligned",
+      "scale_mm": 0.2,
+      "width": 640,
+      "height": 480,
+      "raw_depth_shape": [
+        480,
+        640
+      ],
+      "aligned_shape": [
+        480,
+        640
+      ],
+      "hardware_sync": false,
+      "temporal_status": "dataset_timestamp_associated",
+      "distance_allowed": true,
+      "host_gap_ms": 0.015974044799804688,
+      "timestamps": {
+        "color_host_us": 1341845697209803,
+        "depth_host_us": 1341845697209819
+      },
+      "valid_ratio": 0.6760384114583333,
+      "rgb_intrinsic": {
+        "fx": 535.4,
+        "fy": 539.2,
+        "cx": 320.1,
+        "cy": 247.6,
+        "width": 640,
+        "height": 480
+      },
+      "rgb_distortion": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "fd37f3cdf84f4145374cf2106b02031b1cdf3f6df157bda685e3fff2615e93c6"
+    }
+  ],
+  "mode": "TUM_RGBD_registered",
+  "depth_fps_measured": 28.614617092879314,
+  "sdk_depth_mode": null,
+  "compatibility_resample": false,
+  "provenance": "Downloaded official public dataset; no local or board camera access.",
+  "authors": "J. Sturm, N. Engelhard, F. Endres, W. Burgard, D. Cremers",
+  "license": "CC BY 4.0",
+  "archive_sha256": "6239d4b7f6edcab719b51c76434acdc238d03dad666758b51e6046992a7c3914",
+  "association": "unique nearest RGB/depth timestamps, gap below 20 ms; pre-registered by dataset authors"
+}

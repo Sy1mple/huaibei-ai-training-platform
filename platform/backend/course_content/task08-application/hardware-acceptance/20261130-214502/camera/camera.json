@@ -1,0 +1,21 @@
+{
+  "capture": "passed",
+  "source": "modified_camera_sdk",
+  "image": "/home/nvidia/ai-course/backend/course_content/task08-application/hardware-acceptance/20261130-214502/camera/sdk-camera-1796046303124924276/qr-input.png",
+  "scan": {
+    "status": "unreadable",
+    "code": null,
+    "ticket_status": null,
+    "ticket": null,
+    "event": {
+      "id": 1,
+      "operation": "scan",
+      "status": "unreadable",
+      "code": null,
+      "method": "image",
+      "time": "2026-11-30T13:45:05.248+00:00",
+      "session_name": null,
+      "race_id": null
+    }
+  }
+}

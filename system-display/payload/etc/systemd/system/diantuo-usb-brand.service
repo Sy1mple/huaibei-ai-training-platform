@@ -1,0 +1,10 @@
+[Unit]
+StartLimitIntervalSec=0
+Description=Persistent Diantuo camera sysfs display names
+After=systemd-udevd.service systemd-udev-trigger.service
+Before=ai-course-backend.service ai-course.service
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /opt/diantuo/sysfs-branding/apply.py
+[Install]
+WantedBy=multi-user.target

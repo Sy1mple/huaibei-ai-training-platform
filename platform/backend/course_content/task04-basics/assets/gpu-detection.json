@@ -1,0 +1,11 @@
+{
+  "task": "detection",
+  "width": 640,
+  "height": 480,
+  "device": "cuda:0",
+  "runtime": "TensorRT",
+  "cpu_fallback": false,
+  "detections": [],
+  "elapsed_ms": 404.08,
+  "output": "/home/nvidia/ai-course/backend/runs/14df157da3b54bf791be653e3b045c75/output.jpg"
+}

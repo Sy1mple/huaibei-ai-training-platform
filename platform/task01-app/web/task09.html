@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>任务9 · 智能客户服务系统搭建</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/task02.css">
+  <link rel="stylesheet" href="/task03.css">
+  <link rel="stylesheet" href="/task09.css">
+  <script src="/shared.js" defer></script>
+  <script src="/board-audio.js?v=volume-20261201095520"></script>
+<script src="/task09.js?v=volume-20261201095520" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="人工智能开发验证单元首页"><span class="brand-mark">AI</span><span>人工智能开发验证单元<small>人工智能边缘设备应用</small></span></a>
+    <div class="topbar-right"><span id="host-label">正在连接本地服务</span><span class="topbar-divider"></span><span class="avatar">学</span><span>学生实训</span></div>
+  </header>
+  <aside class="sidebar">
+    <div class="nav-section">课程工作台</div>
+    <button class="nav-item selected" data-view="lab" disabled><span class="nav-icon" data-icon="book"></span>课程实训</button>
+    <button class="nav-item" data-view="records" disabled><span class="nav-icon" data-icon="history"></span>实验记录<span id="record-count" class="nav-count">0</span></button>
+    <div class="sidebar-course"><span>当前课程</span><strong>人工智能边缘设备应用</strong><a class="course-task-link" href="/">任务 1<small>智能边缘设备操作系统实训</small></a><a class="course-task-link" href="/task02">任务 2<small>智能边缘设备计算框架应用</small></a><a class="course-task-link" href="/task03">任务 3<small>智能边缘设备算法应用</small></a><a class="course-task-link" href="/task04">任务 4<small>智能边缘设备基础应用</small></a><a class="course-task-link" href="/task05">任务 5<small>产品智能分拣系统搭建</small></a><a class="course-task-link" href="/task06">任务 6<small>产品质量检测系统搭建</small></a><a class="course-task-link" href="/task07">任务 7<small>生产安全监控系统搭建</small></a><a class="course-task-link" href="/task08">任务 8<small>产品票务管理系统搭建</small></a><a class="course-task-link active" href="/task09">任务 9<small>智能客户服务系统搭建</small></a></div>
+    <div class="sidebar-bottom"><span class="nav-icon" data-icon="server"></span><div>本地客服实训<small id="sidebar-host">等待服务信息</small></div></div>
+  </aside>
+  <main>
+    <div class="breadcrumb">课程实训<span>/</span>人工智能边缘设备应用<span>/</span><strong>任务 9</strong></div>
+    <nav class="mobile-nav" aria-label="工作台导航"><button class="selected" data-view="lab" disabled>课程实训</button><button data-view="records" disabled>实验记录</button></nav>
+    <nav class="mobile-tasks" aria-label="实训任务切换"><a href="/">任务1 操作系统</a><a href="/task02">任务2 计算框架</a><a href="/task03">任务3 算法应用</a><a href="/task04">任务4 基础应用</a><a href="/task05">任务5 智能分拣</a><a href="/task06">任务6 质量检测</a><a href="/task07">任务7 安全监控</a><a href="/task08">任务8 票务管理</a><a class="active" href="/task09">任务9 智能客服</a></nav>
+    <section class="task-heading">
+      <div><div class="heading-top"><span class="task-label">实训任务 9</span><span id="task-status" class="badge neutral">未提交</span></div><h1>智能客户服务系统搭建</h1><p>维护产品知识库，验证语音唤醒、中文转写、问答与答复播报。</p></div>
+      <div class="heading-actions"><a class="button" href="/courses">课程总览</a><a class="button primary" href="/experiments/09" target="_blank" rel="noopener">做实验</a><a class="button" href="/downloads/task09_scripts.zip"><span data-icon="download"></span>实训脚本</a><a class="button" id="export-report" href="/api/task09/export"><span data-icon="export"></span>导出报告</a></div>
+    </section>
+    <div class="stats-row">
+      <div class="stat"><div class="stat-icon blue" data-icon="checklist"></div><div><span>实训进度</span><strong id="stat-progress">0 <small>/ 6 步</small></strong></div><div class="mini-progress"><i id="mini-progress"></i></div></div>
+      <div class="stat"><div class="stat-icon teal" data-icon="monitor"></div><div><span>知识库条目</span><strong id="stat-checks">0 <small>条</small></strong></div></div>
+      <div class="stat"><div class="stat-icon violet" data-icon="terminal"></div><div><span>语音验证</span><strong class="stat-text" id="stat-commands">待运行</strong></div></div>
+      <div class="stat"><div class="stat-icon slate" data-icon="save"></div><div><span>实验状态</span><strong class="stat-text" id="stat-save">正在加载</strong><small id="save-time">—</small></div></div>
+    </div>
+    <div id="lab-view" class="lab-layout">
+      <section class="panel steps-panel"><div class="panel-heading"><h2>任务步骤</h2><span id="steps-count">0 / 6</span></div><nav id="step-list" aria-label="实训步骤"></nav><div class="step-guide"><div class="guide-label">本步验收</div><p id="step-criteria"></p></div><div class="step-footer"><span data-icon="save"></span>操作与草稿自动保存在本机服务</div></section>
+      <div class="workspace-column">
+        <section class="panel instruction-panel"><div class="instruction-title"><span id="instruction-number">01</span><h2 id="instruction-title">任务说明</h2><span id="step-state" class="badge neutral">待完成</span></div><p id="instruction-text"></p></section>
+        <section class="panel work-panel"><div class="work-tabs" role="tablist" aria-label="实训工作区"><button role="tab" data-tab="knowledge" disabled>知识库</button><button role="tab" data-tab="query" disabled>文本问答</button><button role="tab" data-tab="capture" disabled>语音采样</button><button role="tab" data-tab="voice" disabled>唤醒与答复</button><button role="tab" data-tab="compare" disabled>降噪对照</button><button role="tab" data-tab="report" disabled>实验报告</button></div><div id="work-content"><p class="muted">正在载入本组实训记录…</p></div></section>
+        <div class="step-navigation"><button class="button" id="previous-step" disabled><span data-icon="chevron-left"></span>上一步</button><span id="step-position">第 1 步，共 6 步</span><button class="button primary" id="next-step" disabled>下一步<span data-icon="chevron-right"></span></button></div>
+      </div>
+    </div>
+    <section id="records-view" class="panel" hidden><div class="panel-heading"><h2>实验记录</h2><span>当前浏览器会话</span></div><div id="records-content"></div></section>
+    <footer class="page-footer"><span>人工智能边缘设备应用</span><span>任务 9　智能客户服务</span></footer>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <dialog id="check-dialog"><div class="dialog-heading"><h2 id="dialog-title"></h2><button class="icon-button" id="close-dialog" aria-label="关闭">×</button></div><div id="dialog-meta"></div><pre id="dialog-output"></pre></dialog>
+</body>
+</html>

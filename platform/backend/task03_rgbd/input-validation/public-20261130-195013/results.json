@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "public_source": "TUM RGB-D / freiburg3_sitting_static",
+  "camera_calls_on_sample": 0,
+  "automatic_preview_calls": 0,
+  "cleared_on_modes": [
+    "camera",
+    "media",
+    "rgbd",
+    "sample"
+  ],
+  "outputs_cleared": [
+    "text",
+    "image",
+    "download"
+  ],
+  "old_widget_closed": true
+}

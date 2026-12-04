@@ -1,0 +1,18 @@
+{
+  "source_files": 1385,
+  "recognized_secret_matches": [],
+  "notebook_outputs_removed_in_git_source": true,
+  "binary_snapshot_sha256": "015d3c94b938650c833b7c66f0b540929a8087940a192250b9406bfdd5aa345b",
+  "third_party_binary_publication": "explicitly authorized by the user on 2026-12-04",
+  "runtime_file_scan_limit_bytes": 33554432,
+  "environment_baseline": "Orin Nano Super / L4T 36.5.2 / TensorRT 10.3.0 / CUDA 12.6",
+  "board_smoke_checks": [
+    "strict preflight passed",
+    "modified SDK 1022 file checksums passed",
+    "real SDK staged install and CDLL load passed",
+    "Linux transactional success/rollback sandbox passed"
+  ],
+  "public_reference_adjustments": "REFERENCE_ADJUSTMENTS.json",
+  "literal_password_candidates_in_git_source": [],
+  "arm64_microphone_runtime_key_check": "no embedded private-key matches"
+}

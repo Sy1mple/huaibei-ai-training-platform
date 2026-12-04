@@ -1,0 +1,65 @@
+[
+  {
+    "course": "01",
+    "chapters": 10,
+    "links": "passed",
+    "search": "passed",
+    "status_filter": "passed"
+  },
+  {
+    "course": "02",
+    "chapters": 17,
+    "links": "passed",
+    "search": "passed",
+    "status_filter": "passed"
+  },
+  {
+    "course": "03",
+    "chapters": 14,
+    "links": "passed",
+    "search": "passed",
+    "status_filter": "passed"
+  },
+  {
+    "course": "04",
+    "chapters": 14,
+    "links": "passed",
+    "search": "passed",
+    "status_filter": "passed"
+  },
+  {
+    "course": "05",
+    "chapters": 12,
+    "links": "passed",
+    "search": "passed",
+    "status_filter": "passed"
+  },
+  {
+    "course": "06",
+    "chapters": 10,
+    "links": "passed",
+    "search": "passed",
+    "status_filter": "passed"
+  },
+  {
+    "course": "07",
+    "chapters": 11,
+    "links": "passed",
+    "search": "passed",
+    "status_filter": "passed"
+  },
+  {
+    "course": "08",
+    "chapters": 10,
+    "links": "passed",
+    "search": "passed",
+    "status_filter": "passed"
+  },
+  {
+    "course": "09",
+    "chapters": 10,
+    "links": "passed",
+    "search": "passed",
+    "status_filter": "passed"
+  }
+]

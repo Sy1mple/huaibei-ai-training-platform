@@ -1,0 +1,229 @@
+{
+  "task": 9,
+  "title": "智能客户服务系统搭建",
+  "chapter_count": 10,
+  "index_notebook": "09_智能客户服务系统搭建.ipynb",
+  "version": "4.0",
+  "chapters": [
+    {
+      "index": 0,
+      "id": "application-00",
+      "title": "客户服务场景与知识库整理",
+      "goal": "知识库由问题、别名和答案组成，需要稳定ID和版本。原始资料应经人工核对；本课使用平台已有产品FAQ，不把示例答案当成所有产品的真实售后承诺。",
+      "notebook": "09_00_客户服务场景与知识库整理.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/09/chapters/00/launch",
+      "sha256": "1f98ee111ebfc3295feb0dc394797e09e051ca3e2d259c838eefeda2b2decdca"
+    },
+    {
+      "index": 1,
+      "id": "application-01",
+      "title": "自然语言处理与知识检索",
+      "goal": "复用已有service_runner检索模块，返回候选、分数、阈值和知识版本。相似度不是答案正确概率。当前为离线检索，不宣称部署了生成式大模型。",
+      "notebook": "09_01_自然语言处理与知识检索.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/09/chapters/01/launch",
+      "sha256": "caed2e6be9987ac18326f5068370ac5cb6d1e37b25c99b2e8c51f019b1ce9785"
+    },
+    {
+      "index": 2,
+      "id": "application-02",
+      "title": "语音识别",
+      "goal": "默认公开语音文件经已部署Whisper CUDA引擎转写。USB录音必须显式开启，经过16kHz单声道PCM16标准化后再识别。保留错误文本，不用固定问题替换转写并宣称识别成功。",
+      "notebook": "09_02_语音识别.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/09/chapters/02/launch",
+      "sha256": "0c65e69a529f84384fe3d58d4d7b01bcebc2db697317c1fc143edcbda41eff27"
+    },
+    {
+      "index": 3,
+      "id": "application-03",
+      "title": "语音唤醒与限时监听",
+      "goal": "USB麦克风唤醒词为小微小微，串口事件与ASR文字是不同通道。教学协议帧用于解析练习，不能当成真实唤醒。未收到事件显示not_observed，保留现场待验收状态。",
+      "notebook": "09_03_语音唤醒与限时监听.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/09/chapters/03/launch",
+      "sha256": "65bc1bea0ec71a3f7360788881487ebd3b912447feba35dddfc5b20e5f985204"
+    },
+    {
+      "index": 4,
+      "id": "application-04",
+      "title": "语音降噪与语音增强",
+      "goal": "复用实训4软件处理模块，对同一公开语音添加可复现噪声，分别比较降噪与增强。只降低能量不能证明语音质量改善；没有干净参考的现场音频不能填写有参考SNR。",
+      "notebook": "09_04_语音降噪与语音增强.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/09/chapters/04/launch",
+      "sha256": "b3814aed8a451a9d5c52ef9e13d7a4ff3c79b9338da0f2221930c3d355bc640f"
+    },
+    {
+      "index": 5,
+      "id": "application-05",
+      "title": "语音智能对话",
+      "goal": "对话基于FAQ检索和有限上下文，支持重复上一回答和退出。未知问题转交人工并清除旧上下文，避免无关提问误用上一话题。此处不是开放域生成式对话。",
+      "notebook": "09_05_语音智能对话.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/09/chapters/05/launch",
+      "sha256": "144cca7644e0b32f0a12bef9884226efdc889270a20721069e1bb95bc1c54961"
+    },
+    {
+      "index": 6,
+      "id": "application-06",
+      "title": "客户服务回答与语音播报",
+      "goal": "回答先显示文字，再合成为WAV。Notebook试听在浏览器播放，开发板USB扬声器播放需明确开启。当前是本地espeak合成，并非神经网络TTS。",
+      "notebook": "09_06_客户服务回答与语音播报.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/09/chapters/06/launch",
+      "sha256": "21763f74c5236951fdb16d307d16511326338301cc4fee625374da3916eb6693"
+    },
+    {
+      "index": 7,
+      "id": "application-07",
+      "title": "未知问题识别与转人工处理",
+      "goal": "知识库没有覆盖的问题必须明确转人工，不能编造产品承诺。转交记录包含原始问题、识别文本、候选分数和原因。本课只在本地生成待处理工单，不向外部发送消息。",
+      "notebook": "09_07_未知问题识别与转人工处理.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/09/chapters/07/launch",
+      "sha256": "45cb35d932c1382fcceeec8138012453ee727f21abc3489b50d9752295186b72"
+    },
+    {
+      "index": 8,
+      "id": "application-08",
+      "title": "客户服务效果评估与对话记录",
+      "goal": "分别评价ASR文本、检索命中、转人工和播报，不能用一个总体成功率掩盖某环节失败。评价数据必须有人工标签，同义问句与未知问题应分开统计。",
+      "notebook": "09_08_客户服务效果评估与对话记录.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/09/chapters/08/launch",
+      "sha256": "62a54979acdae7b169c19c9ff6672652f0828597a4b32d46264baff288943993"
+    },
+    {
+      "index": 9,
+      "id": "application-09",
+      "title": "智能客户服务系统集成与运行",
+      "goal": "完整流程为文件或USB麦克风输入、语音识别、知识检索、对话状态、文字显示与语音合成。默认公开音频未必是客服问题，转人工是合理结果；不能修改原始转写来制造演示成功。",
+      "notebook": "09_09_智能客户服务系统集成与运行.ipynb",
+      "cells": 23,
+      "code_cells": 9,
+      "launch_url": "/api/v2/courses/09/chapters/09/launch",
+      "sha256": "fc4433905a53ef3dfdce73a22efd47a7c32e44f80feac2ca8aa03ee7d228c9e2"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "kernel": "python3",
+    "chapters": [
+      {
+        "index": 0,
+        "notebook": "09_00_客服场景与知识库整理.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise": "pending",
+        "report": "incomplete",
+        "hardware_default": "blocked",
+        "seconds": 2.38
+      },
+      {
+        "index": 1,
+        "notebook": "09_01_文字提问与知识检索.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise": "pending",
+        "report": "incomplete",
+        "hardware_default": "blocked",
+        "seconds": 1.92
+      },
+      {
+        "index": 2,
+        "notebook": "09_02_语音识别.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise": "pending",
+        "report": "incomplete",
+        "hardware_default": "blocked",
+        "seconds": 5.29
+      },
+      {
+        "index": 3,
+        "notebook": "09_03_语音唤醒与限时监听.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise": "pending",
+        "report": "incomplete",
+        "hardware_default": "blocked",
+        "seconds": 1.89
+      },
+      {
+        "index": 4,
+        "notebook": "09_04_语音降噪与语音增强.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise": "pending",
+        "report": "incomplete",
+        "hardware_default": "blocked",
+        "seconds": 3.46
+      },
+      {
+        "index": 5,
+        "notebook": "09_05_语音智能对话.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise": "pending",
+        "report": "incomplete",
+        "hardware_default": "blocked",
+        "seconds": 1.9
+      },
+      {
+        "index": 6,
+        "notebook": "09_06_客服回答与语音播报.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise": "pending",
+        "report": "incomplete",
+        "hardware_default": "blocked",
+        "seconds": 2.01
+      },
+      {
+        "index": 7,
+        "notebook": "09_07_未知问题与转人工处理.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise": "pending",
+        "report": "incomplete",
+        "hardware_default": "blocked",
+        "seconds": 1.9
+      },
+      {
+        "index": 8,
+        "notebook": "09_08_客服效果评估与对话记录.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise": "pending",
+        "report": "incomplete",
+        "hardware_default": "blocked",
+        "seconds": 1.91
+      },
+      {
+        "index": 9,
+        "notebook": "09_09_智能客户服务系统综合搭建.ipynb",
+        "status": "passed",
+        "cells": 23,
+        "student_exercise": "pending",
+        "report": "incomplete",
+        "hardware_default": "blocked",
+        "seconds": 5.39
+      }
+    ],
+    "chapters_executed": 10
+  },
+  "audio_output": "explicit_board_usb_speaker",
+  "naming_revision": "2026-12-01-parameter-alignment",
+  "naming_basis": "用户提供的技术参数第12.1条及对应功能条款；标题不替代功能验收"
+}

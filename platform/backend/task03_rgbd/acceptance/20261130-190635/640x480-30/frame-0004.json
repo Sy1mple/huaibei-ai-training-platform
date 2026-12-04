@@ -1,0 +1,67 @@
+{
+  "index": 4,
+  "file": "frame-0004.npz",
+  "source": "real_depth_camera",
+  "alignment": "sdk_calibrated_projection",
+  "mode": "640x480@30",
+  "requested_depth_mode": [
+    640,
+    480,
+    30
+  ],
+  "sdk_depth_mode": [
+    640,
+    400,
+    30
+  ],
+  "compatibility_resample": true,
+  "color_mode": [
+    640,
+    480,
+    30
+  ],
+  "raw_depth_shape": [
+    480,
+    640
+  ],
+  "aligned_shape": [
+    480,
+    640
+  ],
+  "hardware_sync": false,
+  "temporal_status": "host_approximate",
+  "pairing": "nearest_host_arrival",
+  "host_gap_ms": 24.066,
+  "distance_allowed": true,
+  "timestamps": {
+    "color_host_us": 1796036796534914,
+    "depth_host_us": 1796036796558980,
+    "color_device_us": 0,
+    "depth_device_us": 1796036796558980
+  },
+  "color_frame_index": 7,
+  "depth_frame_index": 11,
+  "scale_mm": 1.0,
+  "width": 640,
+  "height": 480,
+  "rgb_intrinsic": {
+    "fx": 453.8150329589844,
+    "fy": 453.8150329589844,
+    "cx": 327.0227355957031,
+    "cy": 240.34474182128906,
+    "width": 640,
+    "height": 480
+  },
+  "rgb_distortion": [
+    0.03585703670978546,
+    -0.05759885534644127,
+    0.00038107484579086304,
+    0.0001941287482623011,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "valid_ratio": 0.6971451822916667,
+  "sha256": "49fc69abbc1bef2d65cb5584256b3e3f490ccc8bca9e02b5819084c9dfb4e9d4"
+}

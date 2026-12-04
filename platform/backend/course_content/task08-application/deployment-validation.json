@@ -1,0 +1,174 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "course": "01",
+      "manifest": "passed",
+      "chapters": 10
+    },
+    {
+      "course": "02",
+      "manifest": "passed",
+      "chapters": 17
+    },
+    {
+      "course": "03",
+      "manifest": "passed",
+      "chapters": 14
+    },
+    {
+      "course": "04",
+      "manifest": "passed",
+      "chapters": 14
+    },
+    {
+      "course": "05",
+      "manifest": "passed",
+      "chapters": 12
+    },
+    {
+      "course": "08",
+      "manifest": "passed",
+      "chapters": 10
+    },
+    {
+      "task": "08",
+      "chapter": 0,
+      "launch": "passed",
+      "notebook": "passed"
+    },
+    {
+      "task": "08",
+      "chapter": 1,
+      "launch": "passed",
+      "notebook": "passed"
+    },
+    {
+      "task": "08",
+      "chapter": 2,
+      "launch": "passed",
+      "notebook": "passed"
+    },
+    {
+      "task": "08",
+      "chapter": 3,
+      "launch": "passed",
+      "notebook": "passed"
+    },
+    {
+      "task": "08",
+      "chapter": 4,
+      "launch": "passed",
+      "notebook": "passed"
+    },
+    {
+      "task": "08",
+      "chapter": 5,
+      "launch": "passed",
+      "notebook": "passed"
+    },
+    {
+      "task": "08",
+      "chapter": 6,
+      "launch": "passed",
+      "notebook": "passed"
+    },
+    {
+      "task": "08",
+      "chapter": 7,
+      "launch": "passed",
+      "notebook": "passed"
+    },
+    {
+      "task": "08",
+      "chapter": 8,
+      "launch": "passed",
+      "notebook": "passed"
+    },
+    {
+      "task": "08",
+      "chapter": 9,
+      "launch": "passed",
+      "notebook": "passed"
+    },
+    {
+      "course": "09",
+      "manifest": "passed",
+      "chapters": 10
+    },
+    {
+      "task": "09",
+      "chapter": 0,
+      "launch": "passed",
+      "notebook": "passed"
+    },
+    {
+      "task": "09",
+      "chapter": 1,
+      "launch": "passed",
+      "notebook": "passed"
+    },
+    {
+      "task": "09",
+      "chapter": 2,
+      "launch": "passed",
+      "notebook": "passed"
+    },
+    {
+      "task": "09",
+      "chapter": 3,
+      "launch": "passed",
+      "notebook": "passed"
+    },
+    {
+      "task": "09",
+      "chapter": 4,
+      "launch": "passed",
+      "notebook": "passed"
+    },
+    {
+      "task": "09",
+      "chapter": 5,
+      "launch": "passed",
+      "notebook": "passed"
+    },
+    {
+      "task": "09",
+      "chapter": 6,
+      "launch": "passed",
+      "notebook": "passed"
+    },
+    {
+      "task": "09",
+      "chapter": 7,
+      "launch": "passed",
+      "notebook": "passed"
+    },
+    {
+      "task": "09",
+      "chapter": 8,
+      "launch": "passed",
+      "notebook": "passed"
+    },
+    {
+      "task": "09",
+      "chapter": 9,
+      "launch": "passed",
+      "notebook": "passed"
+    },
+    {
+      "atomic_redemption_vs_cancellation": "passed",
+      "trials": 12
+    },
+    {
+      "input_switches": 60,
+      "persistent_options": "passed",
+      "camera_auto_start": false
+    }
+  ],
+  "physical_hardware": "not_run",
+  "sdk_paths": {
+    "task08": "rgbd_lab.capture_sequence -> modified camera SDK",
+    "task09": "microphone_smoke USB audio + device serial protocol; speech CUDA and local TTS"
+  }
+}

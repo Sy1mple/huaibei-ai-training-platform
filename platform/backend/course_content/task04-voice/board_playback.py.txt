@@ -1,0 +1,36 @@
+def board_audio(data=None,rate=None,filename=None,normalize=False):
+    """Manual playback on the board's USB speaker; never create browser audio."""
+    import ipywidgets as w
+    import subprocess,tempfile
+    if filename is not None:
+        sample_rate,samples=read_audio(filename)
+    else:
+        sample_rate=int(rate or 16000)
+        samples=np.asarray(data,dtype=np.float32).copy()
+    if samples.ndim!=1 or not samples.size or not np.isfinite(samples).all():
+        raise ValueError('播放音频必须为非空、单声道、有限数值数组')
+    duration=len(samples)/sample_rate
+    if not 8000<=sample_rate<=96000 or duration>30:
+        raise ValueError('开发板播放支持8～96kHz、不超过30秒的音频')
+    device='plughw:CARD=Device,DEV=0'
+    play=w.Button(description='开发板播放',icon='play',button_style='info')
+    status=w.Output()
+    heading=w.HTML(f'开发板 USB 扬声器 · {duration:.2f} 秒')
+    def clicked(_):
+        play.disabled=True;status.outputs=();status.send_state('outputs')
+        with status:
+            try:
+                with tempfile.TemporaryDirectory(prefix='voice-board-play-') as folder:
+                    wav=write_audio(Path(folder)/'playback.wav',samples,sample_rate)
+                    print('正在从开发板 USB 扬声器播放…',flush=True)
+                    subprocess.run(['aplay','-q','-D',device,str(wav)],check=True,
+                                   capture_output=True,text=True,timeout=duration+5)
+                print('开发板播放完成。')
+            except subprocess.CalledProcessError as error:
+                print('开发板播放未完成：'+error.stderr[-500:])
+            except Exception as error:
+                print('开发板播放未完成：'+str(error))
+            finally:play.disabled=False
+    play.on_click(clicked)
+    return w.VBox([heading,play,status])
+

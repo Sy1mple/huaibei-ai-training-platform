@@ -1,0 +1,128 @@
+{
+  "software": [
+    {
+      "name": "public_source_hash_and_dsp_boundaries",
+      "status": "passed"
+    },
+    {
+      "name": "random_serial_fragmentation_and_checksum",
+      "status": "passed"
+    },
+    {
+      "name": "dialogue_context_reset_and_handoff",
+      "status": "passed"
+    },
+    {
+      "name": "input_mode_switch_clears_output_without_recording",
+      "status": "passed"
+    }
+  ],
+  "hardware": {
+    "usb_recording": {
+      "channel_status": "passed",
+      "signal_quality": "near_silence",
+      "metadata": {
+        "rate": 16000,
+        "channels": 1,
+        "sample_width": 2,
+        "frames": 48000,
+        "file": "/home/nvidia/ai-course/backend/course_content/task04-voice/acceptance-usb-recording.wav",
+        "duration": 3.0,
+        "peak": 1280,
+        "rms": 10.41,
+        "dbfs": -69.96,
+        "nonzero_samples": 19582,
+        "clipped_samples": 0
+      },
+      "signal": {
+        "samples": 48000,
+        "duration_s": 3.0,
+        "rms": 0.00031766307512037014,
+        "peak": 0.0390625,
+        "dbfs": -69.9606652850405,
+        "clipped_ratio": 0.0
+      }
+    },
+    "remote_listen_request": {
+      "status": "passed",
+      "job": {
+        "id": "109bd513783a4101ab46b5252cc80b38",
+        "status": "completed",
+        "result": {
+          "port": "/dev/serial/by-id/usb-WCH.CN_USB_Single_Serial_0004-if00",
+          "opened": true,
+          "bytes_received": 407,
+          "sample_hex": "5b32303337352e3537373937395d2073797372713a205379735271203a2048454c50203a206c6f676c6576656c28302d3929207265626f6f7428622920637261",
+          "frames": [
+            {
+              "command": 1,
+              "message_id": 40716,
+              "payload_bytes": 4,
+              "checksum_ok": true
+            },
+            {
+              "command": 1,
+              "message_id": 40717,
+              "payload_bytes": 4,
+              "checksum_ok": true
+            },
+            {
+              "command": 1,
+              "message_id": 40718,
+              "payload_bytes": 4,
+              "checksum_ok": true
+            },
+            {
+              "command": 1,
+              "message_id": 40719,
+              "payload_bytes": 4,
+              "checksum_ok": true
+            }
+          ],
+          "status": "data_received",
+          "detected": false,
+          "wake_word": "小微小微"
+        }
+      }
+    },
+    "real_wake": {
+      "status": "not_observed",
+      "result": {
+        "port": "/dev/serial/by-id/usb-WCH.CN_USB_Single_Serial_0004-if00",
+        "opened": true,
+        "bytes_received": 407,
+        "sample_hex": "5b32303337352e3537373937395d2073797372713a205379735271203a2048454c50203a206c6f676c6576656c28302d3929207265626f6f7428622920637261",
+        "frames": [
+          {
+            "command": 1,
+            "message_id": 40716,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 40717,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 40718,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          },
+          {
+            "command": 1,
+            "message_id": 40719,
+            "payload_bytes": 4,
+            "checksum_ok": true
+          }
+        ],
+        "status": "data_received",
+        "detected": false,
+        "wake_word": "小微小微"
+      }
+    }
+  },
+  "speaker_playback": "not_run"
+}

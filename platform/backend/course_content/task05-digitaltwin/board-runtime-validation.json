@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "url": "http://192.168.1.105:8777/course-assets/task05-digitaltwin/notebook.html",
+  "engine": "Tuanjie WebGL",
+  "source": "KiskuAryan/DigitalTwinUnity",
+  "checks": {
+    "engine_loaded": true,
+    "default_review": true,
+    "pause_stops_flow": true,
+    "json_export": true,
+    "reset": true
+  },
+  "page_errors": [],
+  "console_errors": [],
+  "initial_state": {
+    "engine": "Tuanjie",
+    "sourceProject": "KiskuAryan/DigitalTwinUnity",
+    "sessionId": "preview",
+    "modelConnected": false,
+    "isRunning": true,
+    "isJammed": false,
+    "spawned": 2,
+    "review": 0,
+    "passed": 0,
+    "rejected": 0,
+    "events": []
+  },
+  "running_state": {
+    "engine": "Tuanjie",
+    "sourceProject": "KiskuAryan/DigitalTwinUnity",
+    "sessionId": "preview",
+    "modelConnected": false,
+    "isRunning": true,
+    "isJammed": false,
+    "spawned": 6,
+    "review": 2,
+    "passed": 0,
+    "rejected": 0,
+    "events": [
+      {
+        "productId": "WP-60001",
+        "type": "inspection",
+        "decision": "review",
+        "status": "not_connected",
+        "source": "reserved_adapter",
+        "time": 6.440000057220459
+      },
+      {
+        "productId": "WP-60002",
+        "type": "inspection",
+        "decision": "review",
+        "status": "not_connected",
+        "source": "reserved_adapter",
+        "time": 8.880999565124512
+      },
+      {
+        "productId": "WP-60003",
+        "type": "inspection",
+        "decision": "review",
+        "status": "not_connected",
+        "source": "reserved_adapter",
+        "time": 11.319999694824219
+      },
+      {
+        "productId": "WP-60001",
+        "type": "completed",
+        "decision": "review",
+        "status": "not_connected",
+        "source": "reserved_adapter",
+        "time": 13.04800033569336
+      },
+      {
+        "productId": "WP-60004",
+        "type": "inspection",
+        "decision": "review",
+        "status": "not_connected",
+        "source": "reserved_adapter",
+        "time": 13.758999824523926
+      },
+      {
+        "productId": "WP-60002",
+        "type": "completed",
+        "decision": "review",
+        "status": "not_connected",
+        "source": "reserved_adapter",
+        "time": 15.442000389099121
+      }
+    ]
+  }
+}

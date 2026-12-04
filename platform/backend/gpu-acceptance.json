@@ -1,0 +1,22 @@
+{
+  "vision_models": "all six engines TensorRT CUDA",
+  "image_tasks": [
+    "classification",
+    "detection",
+    "segmentation",
+    "face",
+    "pose"
+  ],
+  "video_tasks": [
+    "classification",
+    "detection",
+    "segmentation"
+  ],
+  "asr": "Whisper.cpp CUDA / tiny multilingual",
+  "cpu_fallback": false,
+  "gpu_unavailable": "fails before inference",
+  "paddle_gpu_training": "configured and validated: forward/backward/convolution/save/reload",
+  "hardware_capture": "not rerun in default notebook validation",
+  "asr_accuracy": "not independently evaluated",
+  "paddle_gpu_kernel": "paddle-gpu"
+}
